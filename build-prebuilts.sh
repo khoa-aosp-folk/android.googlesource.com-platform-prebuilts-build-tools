@@ -59,6 +59,7 @@ if [ -n ${build_go} ]; then
     rm -rf ${GO_OUT}
     mkdir -p ${GO_OUT}
     cp -a ${TOP}/toolchain/go/* ${GO_OUT}/
+    echo "go1.7beta2" $BUILD_NUMBER >${GO_OUT}/VERSION
     (
         cd ${GO_OUT}/src
         export GOROOT_BOOTSTRAP=${TOP}/prebuilts/go/${OS}-x86
@@ -78,7 +79,7 @@ if [ -n "${DIST_DIR}" ]; then
 
     if [ -n ${build_soong} ]; then
         cp ${SOONG_HOST_OUT}/build-prebuilts.zip ${DIST_DIR}/
-	cp ${SOONG_OUT}/.bootstrap/docs/soong_build.html ${DIST_DIR}/
+        cp ${SOONG_OUT}/.bootstrap/docs/soong_build.html ${DIST_DIR}/
     fi
     if [ -n ${build_go} ]; then
         cp ${GO_OUT}/go.zip ${DIST_DIR}/
