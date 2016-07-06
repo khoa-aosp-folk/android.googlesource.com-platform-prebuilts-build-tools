@@ -34,6 +34,24 @@
       "revId": "a17ce145890eb3d3db90b5c2c0e2981a71de51ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5db89ed4_6edd931c",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2016-07-06T20:29:46Z",
+      "side": 1,
+      "message": "Yeah, good point. I\u0027ll just manually create it during the merge (and call it out in the commit message).",
+      "parentUuid": "5db89ed4_2ea8fb8b",
+      "revId": "a17ce145890eb3d3db90b5c2c0e2981a71de51ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
