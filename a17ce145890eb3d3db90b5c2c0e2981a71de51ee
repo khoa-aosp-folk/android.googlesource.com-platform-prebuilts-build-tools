@@ -16,6 +16,24 @@
       "revId": "a17ce145890eb3d3db90b5c2c0e2981a71de51ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5db89ed4_2ea8fb8b",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2016-07-06T20:28:05Z",
+      "side": 1,
+      "message": "Also, I think this is probably only a problem for builds off the go master branch.  Once it gets a release branch (in the rc phase?), I think the VERSION file will reappear.",
+      "parentUuid": "5db89ed4_d3864c2f",
+      "revId": "a17ce145890eb3d3db90b5c2c0e2981a71de51ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
