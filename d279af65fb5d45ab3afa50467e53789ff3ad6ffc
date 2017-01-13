@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "63ca3d70_1f51af77",
+        "filename": "manifest.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2017-01-13T21:19:51Z",
+      "side": 1,
+      "message": "I\u0027ve been updating this revision-locked manifest when I do build-tools updates as well.",
+      "revId": "d279af65fb5d45ab3afa50467e53789ff3ad6ffc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
