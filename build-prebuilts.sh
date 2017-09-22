@@ -54,11 +54,37 @@ EOF
         zip2zip
         ziptime
     )
-    SOONG_ASAN_BINARIES=( acp ckati ijar makeparallel ninja ziptime )
-    build/soong/soong_ui.bash --make-mode --skip-make ${SOONG_BINARIES[@]/#/${SOONG_HOST_OUT}/bin/} ${SOONG_HOST_OUT}/nativetest64/ninja_test/ninja_test
+    SOONG_ASAN_BINARIES=(
+        acp
+        ckati
+        ijar
+        makeparallel
+        ninja
+        ziptime
+    )
+    SOONG_JAVA_LIBRARIES=(
+        desugar
+        dx
+        d8
+    )
+    SOONG_JAVA_WRAPPERS=(
+        dx
+        d8
+    )
+
+    binaries=$(for i in "${SOONG_BINARIES[@]}"; do echo ${SOONG_HOST_OUT}/bin/${i}; done)
+    jars=$(for i in "${SOONG_JAVA_LIBRARIES[@]}"; do echo ${SOONG_HOST_OUT}/framework/${i}.jar; done)
+    wrappers=$(for i in "${SOONG_JAVA_WRAPPERS[@]}"; do echo ${SOONG_HOST_OUT}/bin/${i}; done)
+
+    build/soong/soong_ui.bash --make-mode --skip-make \
+        ${binaries} \
+        ${wrappers} \
+        ${jars} \
+        ${SOONG_HOST_OUT}/nativetest64/ninja_test/ninja_test
     ${SOONG_HOST_OUT}/nativetest64/ninja_test/ninja_test
-    mkdir -p ${SOONG_OUT}/dist/bin
-    cp ${SOONG_BINARIES[@]/#/${SOONG_HOST_OUT}/bin/} ${SOONG_OUT}/dist/bin/
+    mkdir -p ${SOONG_OUT}/dist/bin ${SOONG_OUT}/dist/framework
+    cp ${binaries} ${wrappers} ${SOONG_OUT}/dist/bin/
+    cp ${jars} ${SOONG_OUT}/dist/framework/
     cp -R ${SOONG_HOST_OUT}/lib* ${SOONG_OUT}/dist/
 
     if [[ $OS == "linux" ]]; then
@@ -73,10 +99,12 @@ EOF
 }
 EOF
         rm -rf ${SOONG_HOST_OUT}
-        build/soong/soong_ui.bash --make-mode --skip-make ${SOONG_ASAN_BINARIES[@]/#/${SOONG_HOST_OUT}/bin/} ${SOONG_HOST_OUT}/nativetest64/ninja_test/ninja_test
+        build/soong/soong_ui.bash --make-mode --skip-make \
+            ${binaries} \
+            ${SOONG_HOST_OUT}/nativetest64/ninja_test/ninja_test
         ${SOONG_HOST_OUT}/nativetest64/ninja_test/ninja_test
         mkdir -p ${SOONG_OUT}/dist/asan/bin
-        cp ${SOONG_ASAN_BINARIES[@]/#/${SOONG_HOST_OUT}/bin/} ${SOONG_OUT}/dist/asan/bin/
+        cp ${binaries} ${SOONG_OUT}/dist/asan/bin/
         cp -R ${SOONG_HOST_OUT}/lib* ${SOONG_OUT}/dist/asan/
     fi
 
