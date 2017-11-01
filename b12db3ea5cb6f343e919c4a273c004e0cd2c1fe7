@@ -1,0 +1,9 @@
+Code-Review+2: Yohann Roussel <yroussel@google.com>
+Code-Review+2: Colin Cross <ccross@android.com>
+Verified+1: Yohann Roussel <yroussel@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Alan Leung <acleung@google.com>
+Submitted-at: Wed, 01 Nov 2017 23:28:50 +0000
+Reviewed-on: https://android-review.googlesource.com/510415
+Project: platform/prebuilts/build-tools
+Branch: refs/heads/master
