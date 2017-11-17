@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6d550fa0_b9e6ca57",
+        "filename": "manifest.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2017-11-17T22:14:15Z",
+      "side": 1,
+      "message": "We should remove this, we don\u0027t build it any more.",
+      "revId": "65167bb03fd3217d892d8aaddad9a304d8df9bda",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
