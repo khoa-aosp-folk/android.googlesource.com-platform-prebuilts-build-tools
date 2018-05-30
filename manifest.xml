@@ -38,6 +38,7 @@
   <project name="platform/external/clang" path="external/clang" revision="4083c7505ffbdec9338f19e1288043efa87b9694" upstream="master" />
   <project name="platform/external/compiler-rt" path="external/compiler-rt" revision="b15c2d44ddcf3c19ea6d33e29d9089b50ed05320" upstream="master" />
   <project name="platform/external/dagger2" path="external/dagger2" revision="aa6a6e2682aed0d5bb483baa37a04357af0ea918" upstream="master" />
+  <project name="platform/external/elfutils" path="external/elfutils" revision="bc54f04a343047328a0f268ef525a05e2bdea31e" upstream="master" />
   <project name="platform/external/flex" path="external/flex" revision="f7ef90467cb960cee378cce41238418809c86329" upstream="master" />
   <project name="platform/external/googletest" path="external/googletest" revision="23f59843dbc16e86d0451123c55243c5f3fdbc33" upstream="master" />
   <project name="platform/external/libcxx" path="external/libcxx" revision="bfb1424a250f9a28c9a6033bd6c7f62579e7228d" upstream="master" />

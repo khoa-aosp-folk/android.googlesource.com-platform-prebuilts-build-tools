@@ -10,9 +10,11 @@ TOP=$(pwd)
 UNAME="$(uname)"
 case "$UNAME" in
 Linux)
+    SHLIB_SUFFIX='.so'
     OS='linux'
     ;;
 Darwin)
+    SHLIB_SUFFIX='.dylib'
     OS='darwin'
     ;;
 *)
@@ -54,6 +56,12 @@ EOF
         zipalign
         ziptime
     )
+    if [[ $OS == "linux" ]]; then
+        # FIXME: libelf is suppressed on Darwin
+        SOONG_LIBRARIES=(
+            libelf
+        )
+    fi
     SOONG_ASAN_BINARIES=(
         acp
         aidl
@@ -73,6 +81,7 @@ EOF
     )
 
     binaries=$(for i in "${SOONG_BINARIES[@]}"; do echo ${SOONG_HOST_OUT}/bin/${i}; done)
+    libraries=$(for i in "${SOONG_LIBRARIES[@]}"; do echo ${SOONG_HOST_OUT}/lib64/${i}${SHLIB_SUFFIX}; done)
     asan_binaries=$(for i in "${SOONG_ASAN_BINARIES[@]}"; do echo ${SOONG_HOST_OUT}/bin/${i}; done)
     jars=$(for i in "${SOONG_JAVA_LIBRARIES[@]}"; do echo ${SOONG_HOST_OUT}/framework/${i}.jar; done)
     wrappers=$(for i in "${SOONG_JAVA_WRAPPERS[@]}"; do echo ${SOONG_HOST_OUT}/bin/${i}; done)
@@ -80,6 +89,7 @@ EOF
     # Build everything
     build/soong/soong_ui.bash --make-mode --skip-make \
         ${binaries} \
+        ${libraries} \
         ${wrappers} \
         ${jars} \
         ${SOONG_HOST_OUT}/nativetest64/ninja_test/ninja_test \
