@@ -1,0 +1,5 @@
+#!/bin/sh
+SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd -P)
+INCLUDE=$(realpath -m $SCRIPT_DIR/../common/include)
+LIB=$(realpath -m $SCRIPT_DIR/../linux-x86/lib64)
+x86_64-linux-gcc -I$INCLUDE -L$LIB "$@"
