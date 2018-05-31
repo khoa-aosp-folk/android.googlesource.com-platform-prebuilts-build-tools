@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fd0efde6_fd61a22e",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2018-05-31T23:20:04Z",
+      "side": 1,
+      "message": "As much as a common include directory makes sense for the kernel and other builds, it doesn\u0027t make sense in an Android build, where we don\u0027t want a large global sysroot -- I\u0027ll be adding a header from flex in here shortly as well, and while users in android should be using that, they shouldn\u0027t be using this libelf header unless they\u0027re actually using this libelf library (they\u0027re more likely to want the ones from external/elfutils/libelf).\n\nCan we make this dist-common/libelf or similar?",
+      "revId": "0c66f5bbee4a0e6c97d935a322e6a1e63085c873",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
