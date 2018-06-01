@@ -16,6 +16,24 @@
       "revId": "0c66f5bbee4a0e6c97d935a322e6a1e63085c873",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2935f917_3005fca7",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1293738
+      },
+      "writtenOn": "2018-06-01T00:40:52Z",
+      "side": 1,
+      "message": "I can do this no problem. In aosp/697572 I added a kernel/ directory. Not sure if this is the right approach, but if it is, maybe the header should just go under kernel/include instead?",
+      "parentUuid": "fd0efde6_fd61a22e",
+      "revId": "0c66f5bbee4a0e6c97d935a322e6a1e63085c873",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
