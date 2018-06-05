@@ -34,6 +34,24 @@
       "revId": "0c66f5bbee4a0e6c97d935a322e6a1e63085c873",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e60f2112_4d23c1e4",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2018-06-05T21:18:01Z",
+      "side": 1,
+      "message": "yeah, let\u0027s put it in kernel/include for now (unless it moves to kernel/build, in which case putting it into a libelf specific directory would be best.",
+      "parentUuid": "2935f917_3005fca7",
+      "revId": "0c66f5bbee4a0e6c97d935a322e6a1e63085c873",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
