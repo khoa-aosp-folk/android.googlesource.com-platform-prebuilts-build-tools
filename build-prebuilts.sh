@@ -29,7 +29,7 @@ if [ -n ${build_soong} ]; then
     # ckati and makeparallel (Soong)
     SOONG_OUT=${OUT_DIR}/soong
     SOONG_HOST_OUT=${OUT_DIR}/soong/host/${OS}-x86
-    rm -rf ${SOONG_OUT}
+    #rm -rf ${SOONG_OUT}
     mkdir -p ${SOONG_OUT}
     cat > ${SOONG_OUT}/soong.variables << EOF
 {
@@ -90,6 +90,7 @@ EOF
 
     # Run ckati tests
     ${SOONG_HOST_OUT}/nativetest64/ckati_test/find_test
+    exit 0
 
     # Copy arch-specific binaries
     mkdir -p ${SOONG_OUT}/dist/bin
