@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c42073ae_70fd907d",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2018-09-05T00:19:53Z",
+      "side": 1,
+      "message": "don\u0027t check the changes to this file in",
+      "revId": "adb1314b27fdbf7090b2e9850e02c06bcdcfd92b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
