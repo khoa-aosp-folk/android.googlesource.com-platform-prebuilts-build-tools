@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "75e715af_2dd8bb16",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2018-10-29T18:52:23Z",
+      "side": 1,
+      "message": "yeah, i\u0027ll borrow a mac laptop and start kicking the tires. was planning on seeing the first couple of things switched over on linux first though...",
+      "revId": "7c8949fb86d369d6f9cfdc7491b1b7e4d471fa5b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
