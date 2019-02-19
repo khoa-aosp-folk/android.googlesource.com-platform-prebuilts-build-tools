@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8f3a7aba_b632f570",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2019-02-19T22:03:35Z",
+      "side": 1,
+      "message": "If you\u0027re resorting anyway, mind moving this down to where it belongs? :)",
+      "revId": "b6a3f98b8b0d8f4749daba2346b778b2dbd898f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
