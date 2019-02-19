@@ -40,7 +40,7 @@ EOF
     SOONG_BINARIES=(
         acp
         aidl
-        one-true-awk
+        bzip2
         bison
         bpfmt
         ckati
@@ -49,6 +49,7 @@ EOF
         make
         makeparallel
         ninja
+        one-true-awk
         py2-cmd
         soong_zip
         xz
