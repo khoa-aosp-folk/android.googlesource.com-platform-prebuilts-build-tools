@@ -48,6 +48,7 @@ EOF
         flex
         make
         makeparallel
+        merge_zips
         ninja
         one-true-awk
         py2-cmd
