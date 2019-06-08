@@ -1,0 +1,10 @@
+Autosubmit+1: Lokesh Gidra <lokeshgidra@google.com>
+Verified+1: Lokesh Gidra <lokeshgidra@google.com>
+Code-Review+2: Colin Cross <ccross@android.com>
+Code-Review+2: Ryan Prichard <rprichard@google.com>
+Presubmit-Ready+1: Lokesh Gidra <lokeshgidra@google.com>
+Submitted-by: Lokesh Gidra <lokeshgidra@google.com>
+Submitted-at: Sat, 08 Jun 2019 01:28:07 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/prebuilts/build-tools/+/980070
+Project: platform/prebuilts/build-tools
+Branch: refs/heads/master
