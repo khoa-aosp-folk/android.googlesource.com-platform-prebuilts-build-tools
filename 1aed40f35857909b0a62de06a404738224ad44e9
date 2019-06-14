@@ -22,6 +22,30 @@
       "revId": "1aed40f35857909b0a62de06a404738224ad44e9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9f775525_e4336aeb",
+        "filename": "manifest.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2019-06-14T20:00:40Z",
+      "side": 1,
+      "message": "git knows about it: https://android.googlesource.com/platform/external/toybox/+/ec09fd9faf614052d5318ee8325ef51bdfbef0a5/\n\n(it\u0027s the master branch currently)",
+      "parentUuid": "5e26a9cf_feedd681",
+      "range": {
+        "startLine": 80,
+        "startChar": 0,
+        "endLine": 80,
+        "endChar": 120
+      },
+      "revId": "1aed40f35857909b0a62de06a404738224ad44e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
