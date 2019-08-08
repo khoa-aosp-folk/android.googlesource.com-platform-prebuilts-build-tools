@@ -1,0 +1,9 @@
+Autosubmit+1: Dan Willemsen <dwillemsen@google.com>
+Code-Review+1: Neel Mehta <mneel@google.com>
+Code-Review+2: Elliott Hughes <enh@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Thu, 08 Aug 2019 03:40:54 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/prebuilts/build-tools/+/1098550
+Project: platform/prebuilts/build-tools
+Branch: refs/heads/master
