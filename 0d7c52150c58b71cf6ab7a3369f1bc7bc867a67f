@@ -22,6 +22,30 @@
       "revId": "0d7c52150c58b71cf6ab7a3369f1bc7bc867a67f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "97fb8ec9_a97f316b",
+        "filename": "build-tools-kzip.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1344584
+      },
+      "writtenOn": "2019-11-11T21:01:35Z",
+      "side": 1,
+      "message": "This is just for the Kythe folks that they can build moderately sized .kzip themselves.",
+      "parentUuid": "5731544c_e0681c49",
+      "range": {
+        "startLine": 23,
+        "startChar": 0,
+        "endLine": 26,
+        "endChar": 67
+      },
+      "revId": "0d7c52150c58b71cf6ab7a3369f1bc7bc867a67f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
