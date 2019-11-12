@@ -13,7 +13,7 @@
 
   <project name="platform/external/golang-protobuf" path="external/golang-protobuf" revision="6665b9a881c57e344ff785850e528f833982cea1" />
 
-  <project name="platform/build/soong" path="build/soong" revision="2d5ce8538b74b983b3b58d67a1c5272258d6bf26">
+  <project name="platform/build/soong" path="build/soong" revision="650e8552a640df48face321fca1c4c6ac5924c80">
     <linkfile dest="Android.bp" src="root.bp" />
 
     <linkfile dest="bootstrap.bash" src="bootstrap.bash" />
@@ -35,9 +35,9 @@
 
   <project name="platform/external/sqlite" path="external/sqlite" revision="c90342c9fe579b481720b87f03f1808f7a2272de" />
 
-  <project clone-depth="1" name="platform/prebuilts/build-tools" path="prebuilts/build-tools" revision="754018d40bd84ab3ee838d8255652e449c5a7873" />
+  <project clone-depth="1" name="platform/prebuilts/build-tools" path="prebuilts/build-tools" revision="3f851483cd207ef8fb8ba0cabec1ffc43cbf2d61" />
 
-  <project name="platform/bionic" path="bionic" revision="28fb781ef73ee82d949150b0d3316447b74fe44a" />
+  <project name="platform/bionic" path="bionic" revision="ebe5bfefe1a01fbd5c64bdbb5a9ad06bd1a72e2d" />
 
   <project name="platform/external/icu" path="external/icu" revision="3d50faedf08db19918f1b883ae061dbc346ea5c7" />
 
@@ -73,7 +73,7 @@
 
   <project name="platform/external/expat" path="external/expat" revision="4c60b0d92a62545fa2ff75f7cac070df04a59bdf" />
 
-  <project name="platform/build/kati" path="build/kati" revision="f286cf8c3ec14128b8d6396870580fcc3bbdd96b" />
+  <project name="platform/build/kati" path="build/kati" revision="37542ef96532ae12dccd81675af750a71b621bde" />
 
   <project clone-depth="1" name="platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.15-4.8" path="prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.15-4.8" revision="d9aafaade740ca38612c742f6d87debf362132ea" />
 
@@ -89,7 +89,7 @@
 
   <project name="platform/external/libunwind" path="external/libunwind" revision="2f060ec263cd6fa3ea56140c84439d08e360621d" />
 
-  <project name="platform/system/core" path="system/core" revision="a8f30816635bf38ccb3e7ae98ee5224a82d99f38" />
+  <project name="platform/system/core" path="system/core" revision="1d284004af5313d4494ed1e5eaad918c1814819c" />
 
   <project name="toolchain/xz" revision="ac90d9b11e02bd6837917f7e981ed40dc2cb7d1b" />
 
@@ -125,9 +125,9 @@
 
   <project name="platform/system/tools/hidl" path="system/tools/hidl" revision="54618b461d9090610c8215b3882a8c3342caa8bb" />
 
-  <project name="platform/system/tools/aidl" path="system/tools/aidl" revision="656066107335e0b432a6724fa3c41255be72f355" />
+  <project name="platform/system/tools/aidl" path="system/tools/aidl" revision="4a0bfcac8b3e9ee6c2cd61ef43917f274b7029fa" />
 
-  <project name="platform/build" path="build/make" revision="834b91f20eb26b2980fc34618cce4a387a3de5e9">
+  <project name="platform/build" path="build/make" revision="78ed71132de8fe9baa8c1be0a68521d71314ad8f">
     <linkfile dest="build/tools" src="tools" />
 </project>
 
