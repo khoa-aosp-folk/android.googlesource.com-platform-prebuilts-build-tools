@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6b57818f_896a613b",
+        "filename": "update-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1453040
+      },
+      "writtenOn": "2019-11-14T00:46:20Z",
+      "side": 1,
+      "message": "readonly BUILD_NUMBER\u003d$1",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 15
+      },
+      "revId": "7c43edea79a86ff3268c298c35417699f529733c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9dcc8559_70e1a3f2",
+        "filename": "update-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1453040
+      },
+      "writtenOn": "2019-11-14T00:46:20Z",
+      "side": 1,
+      "message": "\"$(dirname $0)\"",
+      "range": {
+        "startLine": 10,
+        "startChar": 3,
+        "endLine": 10,
+        "endChar": 16
+      },
+      "revId": "7c43edea79a86ff3268c298c35417699f529733c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b312aa40_a293276a",
+        "filename": "update-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1453040
+      },
+      "writtenOn": "2019-11-14T00:46:20Z",
+      "side": 1,
+      "message": "readonly tmpdir\u003d$(mktemp -d)",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 19
+      },
+      "revId": "7c43edea79a86ff3268c298c35417699f529733c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e214e3d1_b3991ab0",
+        "filename": "update-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1453040
+      },
+      "writtenOn": "2019-11-14T00:46:20Z",
+      "side": 1,
+      "message": "function fetch_artifact() {\n    /google/data/ro/projects/android/fetch_artifact --bid ${BUILD_NUMBER} --target $1 $2 $3\n}\n\nfetch_artifact linux build-prebuilts.zip ${tmpdir}/linux.zip\n...",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 130
+      },
+      "revId": "7c43edea79a86ff3268c298c35417699f529733c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "60b704fb_aeebeb86",
+        "filename": "update-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1453040
+      },
+      "writtenOn": "2019-11-14T00:46:20Z",
+      "side": 1,
+      "message": "function unzip() {\n    rm -rf $1\n    mkdir $1\n    unzip -q -d $2 $3\n}\nunzip linux-x86 ${tmpdir}/linux.zip\n...",
+      "range": {
+        "startLine": 24,
+        "startChar": 0,
+        "endLine": 34,
+        "endChar": 43
+      },
+      "revId": "7c43edea79a86ff3268c298c35417699f529733c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3b7881dc_cc85ea6e",
+        "filename": "update-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1453040
+      },
+      "writtenOn": "2019-11-14T00:46:20Z",
+      "side": 1,
+      "message": "Make sure you put double quotes to all the paths.",
+      "range": {
+        "startLine": 36,
+        "startChar": 6,
+        "endLine": 36,
+        "endChar": 41
+      },
+      "revId": "7c43edea79a86ff3268c298c35417699f529733c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "70f9e757_c4609e00",
+        "filename": "update-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1453040
+      },
+      "writtenOn": "2019-11-14T00:46:20Z",
+      "side": 1,
+      "message": "You should create a trap function to remove the tmpDir in case the script ends before reaching this statement\n\nfunction finish {\n    if [ ! -z \"${tmpdir}\" ];\n        rm -rf ${tmpdir}\n    fi\n}\ntrap finish EXIT",
+      "range": {
+        "startLine": 38,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 16
+      },
+      "revId": "7c43edea79a86ff3268c298c35417699f529733c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
