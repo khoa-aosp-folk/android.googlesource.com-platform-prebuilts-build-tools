@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cae12ce5_aa551e36",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2019-11-19T03:11:11Z",
+      "side": 1,
+      "message": "On Mac:\n\n  prebuilts/build-tools/build-prebuilts.sh: line 5: declare: -A: invalid option",
+      "revId": "3656c9589b01bf09414537dffdb1b9e2adeecea2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e9a71d11_2d3a04e5",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2019-11-19T03:11:11Z",
+      "side": 1,
+      "message": "This should probably be using -trimpath so that the results are reproducible.\n\nThis is also downloading a number of packages from the internet. That\u0027s not allowed during our builds, everything must come from the source tree.",
+      "range": {
+        "startLine": 99,
+        "startChar": 52,
+        "endLine": 99,
+        "endChar": 53
+      },
+      "revId": "3656c9589b01bf09414537dffdb1b9e2adeecea2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2b7cb048_d70aee1e",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2019-11-19T03:11:11Z",
+      "side": 1,
+      "message": "This needs to happen even with --resume, or you\u0027ll install non-asan binaries into the asan dist dir.",
+      "revId": "3656c9589b01bf09414537dffdb1b9e2adeecea2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
