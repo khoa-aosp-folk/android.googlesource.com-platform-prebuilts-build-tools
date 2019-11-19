@@ -1,10 +1,6 @@
 #!/bin/bash -ex
 
-if [ -z "${OUT_DIR}" ]; then
-    echo Must set OUT_DIR
-    exit 1
-fi
-
+: "${OUT_DIR:?Must set OUT_DIR}"
 TOP=$(pwd)
 
 UNAME="$(uname)"
@@ -21,14 +17,14 @@ Darwin)
 esac
 
 build_soong=1
-if [ -d ${TOP}/toolchain/go ]; then
-    build_go=1
-fi
+[[ ! -d ${TOP}/toolchain/go ]] || build_go=1
+clean=t
+[[ "${1:-}" != '--resume' ]] || clean=''
 
 if [ -n ${build_soong} ]; then
     SOONG_OUT=${OUT_DIR}/soong
     SOONG_HOST_OUT=${OUT_DIR}/soong/host/${OS}-x86
-    rm -rf ${SOONG_OUT}
+    [[ -z "${clean}" ]] || rm -rf ${SOONG_OUT}
     mkdir -p ${SOONG_OUT}
     cat > ${SOONG_OUT}/soong.variables << EOF
 {
@@ -70,10 +66,10 @@ EOF
         ziptool
     )
     SOONG_JAVA_LIBRARIES=(
-        desugar
-        dx
-        turbine
-        javac_extractor
+        desugar.jar
+        dx.jar
+        turbine.jar
+        javac_extractor.jar
     )
     SOONG_JAVA_WRAPPERS=(
         dx
@@ -84,10 +80,10 @@ EOF
         )
     fi
 
-    binaries=$(for i in "${SOONG_BINARIES[@]}"; do echo ${SOONG_HOST_OUT}/bin/${i}; done)
-    asan_binaries=$(for i in "${SOONG_ASAN_BINARIES[@]}"; do echo ${SOONG_HOST_OUT}/bin/${i}; done)
-    jars=$(for i in "${SOONG_JAVA_LIBRARIES[@]}"; do echo ${SOONG_HOST_OUT}/framework/${i}.jar; done)
-    wrappers=$(for i in "${SOONG_JAVA_WRAPPERS[@]}"; do echo ${SOONG_HOST_OUT}/bin/${i}; done)
+    binaries="${SOONG_BINARIES[@]/#/${SOONG_HOST_OUT}/bin/}"
+    asan_binaries="${SOONG_ASAN_BINARIES[@]/#/${SOONG_HOST_OUT}/bin/}"
+    jars="${SOONG_JAVA_LIBRARIES[@]/#/${SOONG_HOST_OUT}/framework/}"
+    wrappers="${SOONG_JAVA_WRAPPERS[@]/#/${SOONG_HOST_OUT}/bin/}"
 
     # Build everything
     build/soong/soong_ui.bash --make-mode --skip-make \
@@ -108,6 +104,15 @@ EOF
     mkdir -p ${SOONG_OUT}/dist/bin
     cp ${binaries} ${SOONG_OUT}/dist/bin/
     cp -R ${SOONG_HOST_OUT}/lib* ${SOONG_OUT}/dist/
+    
+    # Build extractor (xreference preparation tool) for Go language
+    (
+        cd external/kythe
+        # Set ldflags to build smaller image and -trimpath to make it reproducible.
+        # Use vendor mode to prevent the compiler from grabbing dependent modules from the net.
+        "${TOP}/prebuilts/go/${OS}-x86/bin/go" build -o ${SOONG_OUT}/dist/bin/go_extractor \
+            -ldflags="-s -w" -trimpath -mod=vendor kythe/go/extractors/cmd/gotool/gotool.go
+    )
 
     # Copy jars and wrappers
     mkdir -p ${SOONG_OUT}/dist-common/bin ${SOONG_OUT}/dist-common/framework
