@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "438e52fb_a9fccd40",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1344584
+      },
+      "writtenOn": "2019-11-20T01:38:36Z",
+      "side": 1,
+      "message": "Oops, I wasn\u0027t aware that Darwin uses `bash` from 2007. Reverting.",
+      "parentUuid": "cae12ce5_aa551e36",
+      "revId": "3656c9589b01bf09414537dffdb1b9e2adeecea2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e9a71d11_2d3a04e5",
         "filename": "build-prebuilts.sh",
         "patchSetId": 1
@@ -42,6 +60,30 @@
     },
     {
       "key": {
+        "uuid": "3caabf88_2aceebe4",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1344584
+      },
+      "writtenOn": "2019-11-20T01:38:36Z",
+      "side": 1,
+      "message": "Fixed \u0027go build\u0027 invocation to use -mod\u003dvendor to prevent downloading.\nAlthough go.mod lists ~40 packages, there are only 4 needed to build extractor: bitbucket.org/creachadair/stringset, github.com/golang/protobuf, golang.org/x/sync and golang.org/x/tools, and all of them are under BSD license.\nThe total size of them is 1MB. I propose to check them in in vendor/ directory of the kythe/ source tree, unless you have a better idea.\nTwo more questions:\n1. Should I create third_party repositories for each required module, or there is a quicker way of checking them in under vendor/ in external/kythe/? \n2. I have prepared the list of required modules manually: run \u0027go mod vendor\u0027 to populate \u0027vendor/\u0027, run \u0027go build -x -mod\u003dvendor\u0027 to find the source files to be compiled, leave only the modules containing them in \u0027vendor/\u0027. Is there a better way for that, or should I write a custom script?",
+      "parentUuid": "e9a71d11_2d3a04e5",
+      "range": {
+        "startLine": 99,
+        "startChar": 52,
+        "endLine": 99,
+        "endChar": 53
+      },
+      "revId": "3656c9589b01bf09414537dffdb1b9e2adeecea2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2b7cb048_d70aee1e",
         "filename": "build-prebuilts.sh",
         "patchSetId": 1
@@ -56,6 +98,24 @@
       "revId": "3656c9589b01bf09414537dffdb1b9e2adeecea2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "08590829_0706c05b",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1344584
+      },
+      "writtenOn": "2019-11-20T01:38:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2b7cb048_d70aee1e",
+      "revId": "3656c9589b01bf09414537dffdb1b9e2adeecea2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
