@@ -41,6 +41,7 @@ EOF
         ckati
         ckati_stamp_dump
         flex
+        go_extractor
         hidl-lint
         m4
         make
