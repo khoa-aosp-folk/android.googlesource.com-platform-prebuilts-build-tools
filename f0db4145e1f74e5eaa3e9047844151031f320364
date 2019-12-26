@@ -1,0 +1,9 @@
+Autosubmit+1: Dan Willemsen <dwillemsen@google.com>
+Presubmit-Ready+1: Dan Willemsen <dwillemsen@google.com>
+Code-Review+2: Colin Cross <ccross@android.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Thu, 26 Dec 2019 18:40:23 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/prebuilts/build-tools/+/1197799
+Project: platform/prebuilts/build-tools
+Branch: refs/heads/master
