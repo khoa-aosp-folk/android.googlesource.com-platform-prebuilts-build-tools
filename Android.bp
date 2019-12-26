@@ -1,0 +1,5 @@
+cc_library_headers {
+    name: "FlexLexer",
+    export_include_dirs: ["common/flex"],
+    notice: "common/flex/NOTICE",
+}
