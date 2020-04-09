@@ -28,7 +28,7 @@ if [ -n ${build_soong} ]; then
     mkdir -p ${SOONG_OUT}
     cat > ${SOONG_OUT}/soong.variables << EOF
 {
-    "Allow_missing_dependencies": true,
+    "Lazy_missing_dependencies": true,
     "HostArch":"x86_64"
 }
 EOF
@@ -124,7 +124,7 @@ EOF
         export ASAN_OPTIONS=detect_leaks=0
         cat > ${SOONG_OUT}/soong.variables << EOF
 {
-    "Allow_missing_dependencies": true,
+    "Lazy_missing_dependencies": true,
     "HostArch":"x86_64",
     "SanitizeHost": ["address"]
 }
