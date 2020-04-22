@@ -1,0 +1,10 @@
+Autosubmit+1: Dan Willemsen <dwillemsen@google.com>
+Code-Review+1: Jan Monsch <jpm@google.com>
+Code-Review+2: Patrice Arruda <patricearruda@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Wed, 22 Apr 2020 12:00:22 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/prebuilts/build-tools/+/1292253
+Project: platform/prebuilts/build-tools
+Branch: refs/heads/master
