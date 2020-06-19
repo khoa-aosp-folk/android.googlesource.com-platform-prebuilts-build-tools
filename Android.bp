@@ -14,16 +14,22 @@ prebuilt_build_tool {
     export_to_make_var: "BISON",
     enabled: false,
     arch: {
+	arm64: {
+            enabled: true,
+        },
         x86_64: {
             enabled: true,
         },
     },
     target: {
-        darwin: {
+	linux_arm64: {
+            src: "linux-arm/bin/bison",
+        },
+        darwin_x86_64: {
             src: "darwin-x86/bin/bison",
             deps: ["darwin-x86/lib64/libc++.dylib"],
         },
-        linux: {
+        linux_x86_64: {
             src: "linux-x86/bin/bison",
             deps: ["linux-x86/lib64/libc++.so"],
         },
@@ -35,15 +41,21 @@ prebuilt_build_tool {
     export_to_make_var: "LEX",
     enabled: false,
     arch: {
+	arm64: {
+            enabled: true,
+        },
         x86_64: {
             enabled: true,
         },
     },
     target: {
-        darwin: {
+	linux_arm64: {
+            src: "linux-arm/bin/flex",
+        },
+        darwin_x86_64: {
             src: "darwin-x86/bin/flex",
         },
-        linux: {
+        linux_x86_64: {
             src: "linux-x86/bin/flex",
         },
     },
@@ -54,11 +66,17 @@ prebuilt_build_tool {
     export_to_make_var: "M4",
     enabled: false,
     arch: {
+	arm64: {
+            enabled: true,
+        },
         x86_64: {
             enabled: true,
         },
     },
     target: {
+	linux_arm64: {
+            src: "linux-arm/bin/m4",
+        },
         darwin: {
             src: "darwin-x86/bin/m4",
         },
