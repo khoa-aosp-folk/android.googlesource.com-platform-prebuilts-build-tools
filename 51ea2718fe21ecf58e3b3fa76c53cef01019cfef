@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9a96f0a1_1616157b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1344584
+      },
+      "writtenOn": "2020-07-08T21:30:25Z",
+      "side": 1,
+      "message": "Reviewers: I am not sure why manifest.xml now has revision\u003d\"master\"",
+      "revId": "51ea2718fe21ecf58e3b3fa76c53cef01019cfef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
