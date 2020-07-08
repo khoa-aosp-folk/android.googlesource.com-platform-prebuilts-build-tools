@@ -16,6 +16,24 @@
       "revId": "51ea2718fe21ecf58e3b3fa76c53cef01019cfef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "536c3be0_8ec45ace",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2020-07-08T21:36:31Z",
+      "side": 1,
+      "message": "We should be pulling builds from https://ci.android.com/builds/branches/aosp-build-tools-release/grid? instead of aosp-build-tools now. You\u0027ll need to trigger a release snap in http://go/coastguard first. (Release builds have longer guarantees about keeping data around, and at least in theory would let us do cherry-picks onto older releases to update prebuilts in other branches with small fixes)\n\nAre you using an old version of prebuilts/build-tools/update-prebuilts.sh? I thought fetch_artifact would error out if it didn\u0027t think that buildid was attached to aosp-build-tools-release",
+      "parentUuid": "9a96f0a1_1616157b",
+      "revId": "51ea2718fe21ecf58e3b3fa76c53cef01019cfef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
