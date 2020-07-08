@@ -1,0 +1,25 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000003781121",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1357903?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "829fa002_57074609",
+        "filename": "manifest.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-08T06:38:46Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027primary\u0027 or \u0027secondary\u0027; see https://developers.google.com/style/inclusive-documentation for more details.",
+      "revId": "51ea2718fe21ecf58e3b3fa76c53cef01019cfef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
