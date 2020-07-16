@@ -16,6 +16,24 @@
       "revId": "5134a14a747a0c782becc1541cd1e6e32182a04f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7a2ce4c8_0c30d39f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1402878
+      },
+      "writtenOn": "2020-07-16T20:13:16Z",
+      "side": 1,
+      "message": "that is a symbolic link\n\n  new file mode 120000",
+      "parentUuid": "e8ab965f_829f3426",
+      "revId": "5134a14a747a0c782becc1541cd1e6e32182a04f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
