@@ -75,6 +75,24 @@
       "revId": "5134a14a747a0c782becc1541cd1e6e32182a04f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a0fb8fad_a77d48d9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1625880
+      },
+      "writtenOn": "2020-07-17T08:42:53Z",
+      "side": 1,
+      "message": "Ack. Gerrit could be cleverer. I\u0027ve no idea how git itself presents them either though. :-)",
+      "parentUuid": "1fa227a0_97cbd86f",
+      "revId": "5134a14a747a0c782becc1541cd1e6e32182a04f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
