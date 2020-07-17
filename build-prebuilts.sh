@@ -38,7 +38,7 @@ EOF
     SOONG_BINARIES=(
         acp
         aidl
-        bison
+        bison_bin
         bpfmt
         bzip2
         ckati
@@ -112,6 +112,7 @@ EOF
     mkdir -p ${SOONG_OUT}/dist/bin
     cp ${binaries} ${SOONG_OUT}/dist/bin/
     cp -R ${SOONG_HOST_OUT}/lib* ${SOONG_OUT}/dist/
+    mv ${SOONG_OUT}/dist/bin/{bison_bin,bison}
 
     # Copy jars and wrappers
     mkdir -p ${SOONG_OUT}/dist-common/{bin,flex,framework}
