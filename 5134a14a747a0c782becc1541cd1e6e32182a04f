@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "5c6103aa_21a88137",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2020-07-17T01:12:07Z",
+      "side": 1,
+      "message": "Which is where we\u0027d prefer this to be in the `tools: [...]` list for genrules so that we can add a dependency on it, rather than exposing it to every single build rule. b/128690776 is open to support this, I\u0027m testing a fix for it now.",
+      "range": {
+        "startLine": 9,
+        "startChar": 10,
+        "endLine": 9,
+        "endChar": 53
+      },
+      "revId": "5134a14a747a0c782becc1541cd1e6e32182a04f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "e8ab965f_829f3426",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
@@ -30,6 +53,24 @@
       "writtenOn": "2020-07-16T20:13:16Z",
       "side": 1,
       "message": "that is a symbolic link\n\n  new file mode 120000",
+      "parentUuid": "e8ab965f_829f3426",
+      "revId": "5134a14a747a0c782becc1541cd1e6e32182a04f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1fa227a0_97cbd86f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2020-07-17T01:12:07Z",
+      "side": 1,
+      "message": "It\u0027s a symlink, not a real file (gerrit just displays them similarly)",
       "parentUuid": "e8ab965f_829f3426",
       "revId": "5134a14a747a0c782becc1541cd1e6e32182a04f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
