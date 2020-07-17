@@ -93,6 +93,24 @@
       "revId": "5134a14a747a0c782becc1541cd1e6e32182a04f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "424cf84e_91ca7970",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1402878
+      },
+      "writtenOn": "2020-07-17T09:15:34Z",
+      "side": 1,
+      "message": "git stores a blob containing only the target path (as you see the file here). The tree object refers to this blob with mode 120000 to indicate it being a symbolic link.",
+      "parentUuid": "a0fb8fad_a77d48d9",
+      "revId": "5134a14a747a0c782becc1541cd1e6e32182a04f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
