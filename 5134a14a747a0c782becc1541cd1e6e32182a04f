@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "d52a3dae_8f3f93be",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1402878
+      },
+      "writtenOn": "2020-07-17T09:16:51Z",
+      "side": 1,
+      "message": "Ok, thanks for working on this. I will wait for either this change or any workaround you might find suitable.",
+      "parentUuid": "5c6103aa_21a88137",
+      "range": {
+        "startLine": 9,
+        "startChar": 10,
+        "endLine": 9,
+        "endChar": 53
+      },
+      "revId": "5134a14a747a0c782becc1541cd1e6e32182a04f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "e8ab965f_829f3426",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
