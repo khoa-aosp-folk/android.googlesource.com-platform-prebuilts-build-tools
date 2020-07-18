@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ddbfb249_35575536",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1081223
+      },
+      "writtenOn": "2020-07-18T09:41:05Z",
+      "side": 1,
+      "message": "can\u0027t you use the stem to automatically install them in the proper path?",
+      "revId": "1bfa31bf0065a18e3ab6c4808a724e2004a24494",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
