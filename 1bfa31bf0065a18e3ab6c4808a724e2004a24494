@@ -16,6 +16,24 @@
       "revId": "1bfa31bf0065a18e3ab6c4808a724e2004a24494",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4579c9b6_a34247dd",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2020-07-21T01:09:50Z",
+      "side": 1,
+      "message": "Yep, that\u0027s an excellent point. Done.",
+      "parentUuid": "ddbfb249_35575536",
+      "revId": "1bfa31bf0065a18e3ab6c4808a724e2004a24494",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
