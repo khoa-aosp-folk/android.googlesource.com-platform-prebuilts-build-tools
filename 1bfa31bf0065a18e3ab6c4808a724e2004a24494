@@ -34,6 +34,24 @@
       "revId": "1bfa31bf0065a18e3ab6c4808a724e2004a24494",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b307d7ae_7a2450ae",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2020-07-23T20:13:30Z",
+      "side": 1,
+      "message": "(resolving comment, since autosubmit complained)",
+      "parentUuid": "4579c9b6_a34247dd",
+      "revId": "1bfa31bf0065a18e3ab6c4808a724e2004a24494",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
