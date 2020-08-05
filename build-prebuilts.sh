@@ -55,6 +55,7 @@ EOF
         py3-cmd
         runextractor
         soong_zip
+        swig
         toybox
         xz
         zip2zip
