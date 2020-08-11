@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e9a47039_3e2537a5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2020-08-11T00:58:29Z",
+      "side": 1,
+      "message": "Pre-existing test failure: http://b/163301784\n\nThose kernel builds shouldn\u0027t be affected by an Android.bp change in any case.",
+      "revId": "f3acd618c2c8bd348830e951c51bfd6b2a7cf90a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
