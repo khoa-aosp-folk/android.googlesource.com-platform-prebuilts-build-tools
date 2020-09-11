@@ -46,6 +46,30 @@
       "revId": "1291abb8029bfd03fa23e61bf9e227e4c41651cf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9e4bcdf7_e76bffce",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2020-09-11T11:11:43Z",
+      "side": 1,
+      "message": "Well, my point was to do it in Go for all prebuilt_build_tool modules, but regardless, there\u0027s not currently an API to the OS/arch mutator to support that (maybe it would be HostSupported -\u003e BuildHostSupported or similar? probably not worth it for the handful of cases we\u0027ve got here)",
+      "parentUuid": "b6030ffd_56e62a2e",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 19
+      },
+      "revId": "1291abb8029bfd03fa23e61bf9e227e4c41651cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
