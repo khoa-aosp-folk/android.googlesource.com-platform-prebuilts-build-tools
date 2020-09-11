@@ -70,6 +70,30 @@
       "revId": "1291abb8029bfd03fa23e61bf9e227e4c41651cf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "aab99c5f_b2ec4b4e",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2020-09-11T13:19:23Z",
+      "side": 1,
+      "message": "Yeah, I meant the same. If the mutator has supported it, we might already have a property for the case. Anyway, I agree with you that this only isn\u0027t enough to add the support.",
+      "parentUuid": "9e4bcdf7_e76bffce",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 19
+      },
+      "revId": "1291abb8029bfd03fa23e61bf9e227e4c41651cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
