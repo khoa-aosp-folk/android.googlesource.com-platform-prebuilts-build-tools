@@ -22,6 +22,30 @@
       "revId": "1291abb8029bfd03fa23e61bf9e227e4c41651cf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b6030ffd_56e62a2e",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2020-09-11T08:23:16Z",
+      "side": 1,
+      "message": "Right. We don\u0027t have a property to specify the requirement.",
+      "parentUuid": "e19988be_490ecc8b",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 19
+      },
+      "revId": "1291abb8029bfd03fa23e61bf9e227e4c41651cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
