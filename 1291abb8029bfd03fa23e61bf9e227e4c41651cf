@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e19988be_490ecc8b",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2020-09-11T08:06:02Z",
+      "side": 1,
+      "message": "Hmm, with how this is expected to be used (tool used during the build), it would be reasonable if we only ever created variations for the BuildOS, and not any other host targets. But I don\u0027t think we\u0027ve got any clean way to do that right now.",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 19
+      },
+      "revId": "1291abb8029bfd03fa23e61bf9e227e4c41651cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
