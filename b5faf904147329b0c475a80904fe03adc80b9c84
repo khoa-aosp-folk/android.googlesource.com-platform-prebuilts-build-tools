@@ -16,6 +16,24 @@
       "revId": "b5faf904147329b0c475a80904fe03adc80b9c84",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d6b10040_734071a4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2020-09-15T16:42:35Z",
+      "side": 1,
+      "message": "excellent!\n\nfunnily enough, ziptool\u0027s unzip _never_ sets the timestamp anyway. but i guess i\u0027ll teach it how, and then add this flag to stop it from doing so :-)",
+      "parentUuid": "29495716_afd86683",
+      "revId": "b5faf904147329b0c475a80904fe03adc80b9c84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
