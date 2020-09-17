@@ -47,6 +47,7 @@ if [ -n ${build_soong} ]; then
 {
     "Allow_missing_dependencies": true,
     "HostArch":"x86_64"
+    "Platform_sdk_version":30
 }
 EOF
     SOONG_BINARIES=(
