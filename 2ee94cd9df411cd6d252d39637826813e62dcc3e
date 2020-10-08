@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "16d2d129_3585807f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1514900
+      },
+      "writtenOn": "2020-10-08T09:53:42Z",
+      "side": 1,
+      "message": "I can\u0027t seem to reproduce the find_test failure breakage locally. \n\n  $ OUT_DIR\u003dout prebuilts/build-tools/build-prebuilts.sh\n  $ out/soong/host/linux-x86/nativetest64/ckati_test/find_test\n  $ echo $?\n  0\n\n",
+      "revId": "2ee94cd9df411cd6d252d39637826813e62dcc3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
