@@ -1,0 +1,7 @@
+Code-Review+2: Lukács T. Berki <lberki@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Jingwen Chen <jingwen@google.com>
+Submitted-at: Tue, 20 Oct 2020 09:14:12 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/prebuilts/build-tools/+/1466245
+Project: platform/prebuilts/build-tools
+Branch: refs/heads/master
