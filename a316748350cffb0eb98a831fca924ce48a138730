@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dfde4864_789c2f9f",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2020-11-26T20:51:48Z",
+      "side": 1,
+      "message": "This CL may not be necessary, but just a small note: I think you can use linux_glibc_x86_64 here to avoid the linux_bionic_x86_64 below...",
+      "range": {
+        "startLine": 22,
+        "startChar": 8,
+        "endLine": 22,
+        "endChar": 20
+      },
+      "revId": "a316748350cffb0eb98a831fca924ce48a138730",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
