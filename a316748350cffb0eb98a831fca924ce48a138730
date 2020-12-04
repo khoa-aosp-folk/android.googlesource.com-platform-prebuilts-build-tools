@@ -3,6 +3,23 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "94e88d7c_f297114c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2020-12-04T21:45:52Z",
+      "side": 1,
+      "message": "This CL is relevant now that the Host_bionic flag is gone, right?",
+      "revId": "a316748350cffb0eb98a831fca924ce48a138730",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "dfde4864_789c2f9f",
         "filename": "Android.bp",
         "patchSetId": 1
@@ -38,6 +55,30 @@
       "side": 1,
       "message": "I tried that first but it leads to this soong panic:\n\n  internal error: panic in top down mutator \"prebuilt_select\" for module \"bison\" variant \"linux_bionic_x86_64\"\nprebuilt src field \"src\" should be a string or a pointer to one but was 0 \u003cinvalid reflect.Value\u003e\ngoroutine 2812790 [running]:\ngithub.com/google/blueprint.newPanicErrorf(0xbfe840, 0xc0aa57b980, 0xc0010541e0, 0x53, 0x0, 0x0, 0x0, 0x20, 0x18)\n        /mnt/ssd4/src/aosp-master/build/blueprint/context.go:4042 +0x7b\ngithub.com/google/blueprint.(*Context).runMutator.func1.1.1(0xe28fe0, 0x1357b58, 0xc0003b05d0, 0xc036b65500, 0xc0e6e4a120)\n        /mnt/ssd4/src/aosp-master/build/blueprint/context.go:2459 +0x412\npanic(0xbfe840, 0xc0aa57b980)\n        prebuilts/go/linux-x86/src/runtime/panic.go:969 +0x1b9\nandroid/soong/android.InitSingleSourcePrebuiltModule.func1(0x7fb2828f88f0, 0xc0b6beb880, 0xc0b6beb880, 0x7fb2828f88f0, 0xc0b6beb880)\n        /mnt/ssd4/src/aosp-master/build/soong/android/prebuilt.go:186 +0x2b8",
       "parentUuid": "dfde4864_789c2f9f",
+      "range": {
+        "startLine": 22,
+        "startChar": 8,
+        "endLine": 22,
+        "endChar": 20
+      },
+      "revId": "a316748350cffb0eb98a831fca924ce48a138730",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e331be38_8d598825",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2020-12-04T21:45:52Z",
+      "side": 1,
+      "message": "Looks like a bug. Does it work with the approach in the other comment? If not we should probably look into this.",
+      "parentUuid": "53bf9865_4d4dfa3f",
       "range": {
         "startLine": 22,
         "startChar": 8,
