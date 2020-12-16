@@ -129,6 +129,30 @@
       },
       "revId": "a316748350cffb0eb98a831fca924ce48a138730",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "04f2fd37_494c767a",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2020-12-16T18:11:36Z",
+      "side": 1,
+      "message": "Right, thinking about it again the error makes some kind of sense: linux_bionic_x86_64 was still enabled through arch.x86_64.enabled, and changing the other clauses here doesn\u0027t affect that - it has to be overridden for linux_bionic_x86_64 explicitly (overriding linux_bionic probably works too).",
+      "parentUuid": "02778e1d_a2678750",
+      "range": {
+        "startLine": 22,
+        "startChar": 8,
+        "endLine": 22,
+        "endChar": 20
+      },
+      "revId": "a316748350cffb0eb98a831fca924ce48a138730",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

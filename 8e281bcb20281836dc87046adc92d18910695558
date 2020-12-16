@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6318a4db_0364acf6",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2020-12-16T18:11:36Z",
+      "side": 1,
+      "message": "I think it\u0027d be a good idea to change this to linux_glibc (even if it doesn\u0027t allow you to drop the enabled:false\u0027s), to avoid misrepresenting the prebuilts below.\n\nMarking it as optional though since it\u0027s not strictly within the scope of this CL.",
+      "range": {
+        "startLine": 26,
+        "startChar": 8,
+        "endLine": 26,
+        "endChar": 13
+      },
+      "revId": "8e281bcb20281836dc87046adc92d18910695558",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
