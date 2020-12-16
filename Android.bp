@@ -27,6 +27,9 @@ prebuilt_build_tool {
             src: "linux-x86/bin/bison",
             deps: ["linux-x86/lib64/libc++.so"],
         },
+        linux_bionic_x86_64: {
+            enabled: false,
+        },
     },
 }
 
@@ -46,6 +49,9 @@ prebuilt_build_tool {
         linux: {
             src: "linux-x86/bin/flex",
         },
+        linux_bionic_x86_64: {
+            enabled: false,
+        },
     },
 }
 
@@ -64,6 +70,9 @@ prebuilt_build_tool {
         },
         linux: {
             src: "linux-x86/bin/m4",
+        },
+        linux_bionic_x86_64: {
+            enabled: false,
         },
     },
 }
