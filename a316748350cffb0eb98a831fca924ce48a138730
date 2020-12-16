@@ -20,6 +20,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "35b093a1_1115d6a1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2020-12-16T17:39:43Z",
+      "side": 1,
+      "message": "Yup, restored.",
+      "parentUuid": "94e88d7c_f297114c",
+      "revId": "a316748350cffb0eb98a831fca924ce48a138730",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "dfde4864_789c2f9f",
         "filename": "Android.bp",
         "patchSetId": 1
@@ -79,6 +97,30 @@
       "side": 1,
       "message": "Looks like a bug. Does it work with the approach in the other comment? If not we should probably look into this.",
       "parentUuid": "53bf9865_4d4dfa3f",
+      "range": {
+        "startLine": 22,
+        "startChar": 8,
+        "endLine": 22,
+        "endChar": 20
+      },
+      "revId": "a316748350cffb0eb98a831fca924ce48a138730",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "02778e1d_a2678750",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2020-12-16T17:39:43Z",
+      "side": 1,
+      "message": "I came up with a simpler approach: just disable the module for linux_bionic_x86_64",
+      "parentUuid": "e331be38_8d598825",
       "range": {
         "startLine": 22,
         "startChar": 8,
