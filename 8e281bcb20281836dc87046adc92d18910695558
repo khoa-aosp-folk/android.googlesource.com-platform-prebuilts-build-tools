@@ -22,6 +22,30 @@
       },
       "revId": "8e281bcb20281836dc87046adc92d18910695558",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d81c967f_e23e7012",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2020-12-16T18:20:46Z",
+      "side": 1,
+      "message": "Technically, these should be able to be supported on linux_bionic-primary builds, as those builds should be able to execute these prebuilt build tools.\n\nIt looks like the issue is that prebuilt_build_tool really shouldn\u0027t be looking at cross host, but even though it\u0027s selected through HostCross, we\u0027re apparently redefining Cross to mean it can\u0027t run on the current host: https://cs.android.com/android/platform/superproject/+/master:build/soong/android/arch.go;drc\u003dc4d91bcebac6244f874a8711c6b161d755d4fb2b;l\u003d1287\n\nSo prebuilt_build_tool may need more work to only ever pick up a single os/architecture",
+      "parentUuid": "6318a4db_0364acf6",
+      "range": {
+        "startLine": 26,
+        "startChar": 8,
+        "endLine": 26,
+        "endChar": 13
+      },
+      "revId": "8e281bcb20281836dc87046adc92d18910695558",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
