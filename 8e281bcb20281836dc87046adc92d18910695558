@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "546c852f_e7ed2802",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2020-12-17T09:02:01Z",
+      "side": 1,
+      "message": "- patch http://r.android.com/1512778\n- run `lunch mainline_sdk \u0026\u0026 FORCE_BUILD_LLVM_COMPONENTS\u003dtrue m nothing`",
+      "parentUuid": "7e3ed8e5_29a07efd",
+      "range": {
+        "startLine": 9,
+        "startChar": 20,
+        "endLine": 9,
+        "endChar": 52
+      },
+      "revId": "8e281bcb20281836dc87046adc92d18910695558",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "6318a4db_0364acf6",
