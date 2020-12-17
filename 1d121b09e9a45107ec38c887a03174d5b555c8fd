@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "638591ca_f2d1223e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2020-12-17T03:12:34Z",
+      "side": 1,
+      "message": "Pre-existing (unrelated) aosp-master-art failure.",
+      "revId": "1d121b09e9a45107ec38c887a03174d5b555c8fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
