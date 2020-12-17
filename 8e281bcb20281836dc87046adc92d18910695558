@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "7e3ed8e5_29a07efd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2020-12-17T00:46:54Z",
+      "side": 1,
+      "message": "how can this be configured?\n\n$ HOST_CROSS_OS\u003dlinux HOST_ARCH\u003dx86_64 HOST_CROSS_ARCH\u003dx86_64 m\nIn file included from build/make/core/config.mk:312:\nbuild/make/core/envsetup.mk:168: error: Unsupported HOST_CROSS_OS linux.\n\n$ HOST_CROSS_OS\u003dlinux_bionic HOST_ARCH\u003dx86_64 HOST_CROSS_ARCH\u003dx86_64 m\nIn file included from build/make/core/config.mk:312:\nIn file included from build/make/core/envsetup.mk:220:\nbuild/make/core/combo/select.mk:36: error: build/make/core/combo/HOST_CROSS_linux_bionic-x86_64.mk: No such file or directory",
+      "range": {
+        "startLine": 9,
+        "startChar": 20,
+        "endLine": 9,
+        "endChar": 52
+      },
+      "revId": "8e281bcb20281836dc87046adc92d18910695558",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "6318a4db_0364acf6",
