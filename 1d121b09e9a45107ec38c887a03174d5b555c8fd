@@ -1,0 +1,10 @@
+Lint+1: Lint 🤖 <ayeaye-gerrit@google.com>
+Code-Review+2: Colin Cross <ccross@android.com>
+Autosubmit+1: Dan Willemsen <dwillemsen@google.com>
+Presubmit-Verified-1: Treehugger Robot <treehugger-gerrit@google.com>
+Bypass-Presubmit+1: Dan Willemsen <dwillemsen@google.com>
+Submitted-by: Dan Willemsen <dwillemsen@google.com>
+Submitted-at: Thu, 17 Dec 2020 03:13:32 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/prebuilts/build-tools/+/1532542
+Project: platform/prebuilts/build-tools
+Branch: refs/heads/master
