@@ -25,7 +25,7 @@
 
   <project name="platform/external/capstone" path="external/capstone" revision="63bfcadf03cd1e0d6a98fe7a4cee189063668162" />
 
-  <project clone-depth="1" name="platform/prebuilts/build-tools" path="prebuilts/build-tools" revision="5efa6467bbb43bc2120cf6959da588bc2ac74bbd" />
+  <project clone-depth="1" name="platform/prebuilts/build-tools" path="prebuilts/build-tools" revision="fe239139d54073774af551935ac36a0b05e91baf" />
 
   <project name="platform/external/pcre" path="external/pcre" revision="562bd8cec0877100592737615b8b9b68604bdfa2" />
 
@@ -51,7 +51,7 @@
 
   <project name="platform/external/bzip2" path="external/bzip2" revision="7821e22a03be5f9b076e4eb54125dc587efa3e3a" />
 
-  <project name="platform/build/soong" path="build/soong" revision="bf9f46873756b586dcb05c39c4f4cc39fa58883c">
+  <project name="platform/build/soong" path="build/soong" revision="f05c666023cd2d935a0c0f23f1e9d3eefc293ab9">
     <linkfile dest="Android.bp" src="root.bp" />
 
     <linkfile dest="bootstrap.bash" src="bootstrap.bash" />
@@ -93,7 +93,7 @@
 
   <project clone-depth="1" groups="darwin" name="platform/prebuilts/gcc/darwin-x86/host/i686-apple-darwin-4.2.1" path="prebuilts/gcc/darwin-x86/host/i686-apple-darwin-4.2.1" revision="34b9e5578f99a11691696f955cc182b6e97d9a3a" />
 
-  <project name="platform/external/python/cpython3" path="external/python/cpython3" revision="8b268fc0468178b14ef00b7a05ba75d76eccb3e1" />
+  <project name="platform/external/python/cpython3" path="external/python/cpython3" revision="33c14e420b476b8bd34ed01a0017a1398990a973" />
 
   <project name="platform/build/blueprint" path="build/blueprint" revision="c759904dd3bd2425b51dd6707f438c6ebae74997" />
 
@@ -121,7 +121,7 @@
 
   <project name="platform/external/sqlite" path="external/sqlite" revision="4a579c323a0521ab897d34934da043955d0c6b7a" />
 
-  <project name="platform/bionic" path="bionic" revision="ba1c489b0fdefa590639314507d0e3a74ab47f1d" />
+  <project name="platform/bionic" path="bionic" revision="2d08e660960960f93b41331b092a03fb61de271a" />
 
   <project name="platform/external/golang-x-tools" path="external/golang-x-tools" revision="bcc6484babb4e999e4bdb6a982bfa7e92fc640d2" />
 
@@ -145,7 +145,7 @@
 
   <project name="platform/external/libunwind_llvm" path="external/libunwind_llvm" revision="935622a3a6aa289d67f3524f702be77839d70c3c" />
 
-  <project name="platform/build" path="build/make" revision="5ebd496b62c1dfa7546815cda45dd04f305c3312">
+  <project name="platform/build" path="build/make" revision="b0f3e91417eb092a30e9c0dc0622dccfebf77dfc">
     <linkfile dest="build/tools" src="tools" />
 </project>
 
@@ -171,7 +171,7 @@
 
   <project name="platform/external/kythe" path="external/kythe" revision="de7e2fbaab0f29c2a69db22df15d48b72aad8180" />
 
-  <project name="platform/external/dagger2" path="external/dagger2" revision="1c97be92e98eb38fd8fcb7736c751cd0b2a884a8" />
+  <project name="platform/external/dagger2" path="external/dagger2" revision="d46e41e3dc9bd0cce1c7024130281537dd90ae8c" />
 
   <project name="platform/build/kati" path="build/kati" revision="2cded7e906446249ea19a093fe1b85c685db8214" />
 
@@ -193,7 +193,7 @@
 
   <project name="platform/system/tools/hidl" path="system/tools/hidl" revision="7566ef590906c89466f4c3bdc11063018de8be57" />
 
-  <project name="platform/system/tools/aidl" path="system/tools/aidl" revision="47172e726d008739ed206a73a74fdb3062b2b56a" />
+  <project name="platform/system/tools/aidl" path="system/tools/aidl" revision="899f96458c3c2c6d6bf32fd927a96fc699661d77" />
 
   <project name="platform/external/bazelbuild-remote-apis" path="external/bazelbuild-remote-apis" revision="e0e5a5351a4571f63506eec04ee49a3dd1e60327" />
 
