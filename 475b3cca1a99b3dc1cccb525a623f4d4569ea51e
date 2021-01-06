@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fcc19fe5_5438ef2d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-01-06T04:17:48Z",
+      "side": 1,
+      "message": "Dan has a pending update in a topic at aosp/1535594.",
+      "revId": "475b3cca1a99b3dc1cccb525a623f4d4569ea51e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
