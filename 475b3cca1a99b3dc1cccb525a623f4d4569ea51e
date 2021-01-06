@@ -34,6 +34,24 @@
       "parentUuid": "fcc19fe5_5438ef2d",
       "revId": "475b3cca1a99b3dc1cccb525a623f4d4569ea51e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0174c9e5_1631cf1e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1514900
+      },
+      "writtenOn": "2021-01-06T04:32:40Z",
+      "side": 1,
+      "message": "Ack. Thanks. This change also contains the Go update to 1.15.6.",
+      "parentUuid": "45bc4480_7ea79a35",
+      "revId": "475b3cca1a99b3dc1cccb525a623f4d4569ea51e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
