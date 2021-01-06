@@ -16,6 +16,24 @@
       "message": "Dan has a pending update in a topic at aosp/1535594.",
       "revId": "475b3cca1a99b3dc1cccb525a623f4d4569ea51e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "45bc4480_7ea79a35",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2021-01-06T04:22:16Z",
+      "side": 1,
+      "message": "This is newer, and actually got presubmit verified (mine hit flakes, and appears to be continuing to do so). I\u0027ll rebase my other change.",
+      "parentUuid": "fcc19fe5_5438ef2d",
+      "revId": "475b3cca1a99b3dc1cccb525a623f4d4569ea51e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
