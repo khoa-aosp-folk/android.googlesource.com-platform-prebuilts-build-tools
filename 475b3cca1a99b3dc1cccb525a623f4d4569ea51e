@@ -70,6 +70,24 @@
       "parentUuid": "0174c9e5_1631cf1e",
       "revId": "475b3cca1a99b3dc1cccb525a623f4d4569ea51e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e21efcd9_e282c0ae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1514900
+      },
+      "writtenOn": "2021-01-06T04:39:36Z",
+      "side": 1,
+      "message": "Yep! The current updating documentation is missing this step, and the previous attempt appears to be manually written CLs (aosp/1478713, aosp/1478822).",
+      "parentUuid": "6e01a81d_bdf5be30",
+      "revId": "475b3cca1a99b3dc1cccb525a623f4d4569ea51e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
