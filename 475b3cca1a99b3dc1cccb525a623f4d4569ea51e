@@ -52,6 +52,24 @@
       "parentUuid": "45bc4480_7ea79a35",
       "revId": "475b3cca1a99b3dc1cccb525a623f4d4569ea51e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e01a81d_bdf5be30",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2021-01-06T04:37:50Z",
+      "side": 1,
+      "message": "That would require changes to prebuilts/go/(linux|darwin)-x86, this project would only use the newer go to generate the other prebuilts once the go toolchain prebuilts are updated. (Similar to https://android-review.googlesource.com/c/platform/prebuilts/go/linux-x86/+/1538665 but with the release branch prebuilts instead of temporary versions)",
+      "parentUuid": "0174c9e5_1631cf1e",
+      "revId": "475b3cca1a99b3dc1cccb525a623f4d4569ea51e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
