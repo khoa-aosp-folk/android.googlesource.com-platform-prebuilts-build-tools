@@ -1,0 +1,56 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007616106",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1560729?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "3b503aa0_535e3646",
+        "filename": "common/py3-stdlib/_osx_support.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-26T19:23:13Z",
+      "side": 1,
+      "message": "Please remove the trailing whitespace.",
+      "range": {
+        "startLine": 159,
+        "startChar": 0,
+        "endLine": 159,
+        "endChar": 3
+      },
+      "revId": "96c2b6b9cc0aa8cf92ec02fd36695ff42470be83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007616106",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1560729?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "f8cf4567_f406bdb8",
+        "filename": "common/py3-stdlib/_osx_support.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-26T19:23:13Z",
+      "side": 1,
+      "message": "Please remove the trailing whitespace.",
+      "range": {
+        "startLine": 161,
+        "startChar": 22,
+        "endLine": 161,
+        "endChar": 25
+      },
+      "revId": "96c2b6b9cc0aa8cf92ec02fd36695ff42470be83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
