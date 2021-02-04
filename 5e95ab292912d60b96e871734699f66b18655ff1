@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f3ae7818_eb5295fe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1359095
+      },
+      "writtenOn": "2021-02-04T01:38:37Z",
+      "side": 1,
+      "message": "Dash blanket approved all \"Contains GPL\" -\u003e RESTRICTED",
+      "revId": "5e95ab292912d60b96e871734699f66b18655ff1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
