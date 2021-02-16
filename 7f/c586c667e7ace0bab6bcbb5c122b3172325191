@@ -1,0 +1,9 @@
+Autosubmit+1: Joe Onorato <joeo@google.com>
+Presubmit-Verified+2: Treehugger Robot <treehugger-gerrit@google.com>
+Lint+1: Lint 🤖 <ayeaye-gerrit@google.com>
+Code-Review+2: Lukács T. Berki <lberki@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Tue, 16 Feb 2021 07:47:15 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/prebuilts/build-tools/+/1588840
+Project: platform/prebuilts/build-tools
+Branch: refs/heads/master
