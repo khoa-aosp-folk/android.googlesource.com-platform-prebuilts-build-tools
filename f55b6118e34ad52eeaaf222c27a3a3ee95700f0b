@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4351f55f_82694111",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1065473
+      },
+      "writtenOn": "2021-04-01T14:46:43Z",
+      "side": 1,
+      "message": "Right, I suppose the buildbot was right - building the tool for Mac is tricky (as it has no ELF system headers).  That is part of the reason we simply omit most ART tools from Mac.\n\nIn similar fashion, can we just omit the tool from the Mac build?",
+      "revId": "f55b6118e34ad52eeaaf222c27a3a3ee95700f0b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
