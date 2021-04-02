@@ -16,6 +16,24 @@
       "message": "Right, I suppose the buildbot was right - building the tool for Mac is tricky (as it has no ELF system headers).  That is part of the reason we simply omit most ART tools from Mac.\n\nIn similar fashion, can we just omit the tool from the Mac build?",
       "revId": "f55b6118e34ad52eeaaf222c27a3a3ee95700f0b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9775e7eb_4ee06c1c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-04-02T15:46:50Z",
+      "side": 1,
+      "message": "That would further diverge the mac builds from linux builds if mac builds produce different debug info.  The plan is to deprecate mac platform builds, at which point this should be fine because we won\u0027t build anything for the device on mac.",
+      "parentUuid": "4351f55f_82694111",
+      "revId": "f55b6118e34ad52eeaaf222c27a3a3ee95700f0b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
