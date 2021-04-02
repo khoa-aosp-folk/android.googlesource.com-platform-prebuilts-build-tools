@@ -34,6 +34,24 @@
       "parentUuid": "4351f55f_82694111",
       "revId": "f55b6118e34ad52eeaaf222c27a3a3ee95700f0b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "319b9993_8c42f46c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1065473
+      },
+      "writtenOn": "2021-04-02T16:33:03Z",
+      "side": 1,
+      "message": "Yay, that would be nice.  Mac builds are source of so much pain.\n\nRight, so the question is whether the divergence would be ok in the meantime? After all, it is pretty different already - in particular, as there are no ART tools on host, so no precompilation, etc...\n\nSpecifically, the debug info would be the same.  The tool does the same thing as the bash script, it just does it a little better (i.e. sorting symbols, dedupping frame data, better compression).  libunwindstack still needs to support sorted or unsorted version of all of above anyway, as debug info may also come from user libraries.\n\nBut I do realize that this is extra divergance nonetheless.",
+      "parentUuid": "9775e7eb_4ee06c1c",
+      "revId": "f55b6118e34ad52eeaaf222c27a3a3ee95700f0b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
