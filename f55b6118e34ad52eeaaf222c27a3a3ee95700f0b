@@ -70,6 +70,24 @@
       "parentUuid": "319b9993_8c42f46c",
       "revId": "f55b6118e34ad52eeaaf222c27a3a3ee95700f0b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c046955_2f3b8d66",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1065473
+      },
+      "writtenOn": "2021-04-05T23:37:19Z",
+      "side": 1,
+      "message": "Yeah, I guess the lack of dexpreopt might make it irrelevant.\n\nAlso, the goal of the create_minidebuginfo tools is twofold: save space by better compression/layout, and speedup libunwindstack by random-access and more lookup tables.  Ideally all of those should balance.",
+      "parentUuid": "5b5de816_e495e08e",
+      "revId": "f55b6118e34ad52eeaaf222c27a3a3ee95700f0b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
