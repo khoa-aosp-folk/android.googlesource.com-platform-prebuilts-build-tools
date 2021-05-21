@@ -1,0 +1,10 @@
+package(default_visibility = ["//visibility:public"])
+
+filegroup(
+    name = "linux-x86",
+    srcs = glob([
+        "linux-x86/bin/*",
+        "linux-x86/lib64/*",
+        "common/**",
+    ]),
+)
