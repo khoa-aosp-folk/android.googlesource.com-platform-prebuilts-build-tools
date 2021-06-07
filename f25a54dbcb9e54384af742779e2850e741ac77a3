@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8dca1544_e08fbacd",
+        "filename": "BUILD.bazel",
+        "patchSetId": 3
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1066075
+      },
+      "writtenOn": "2021-06-07T09:10:36Z",
+      "side": 1,
+      "message": "Please also add a darwin-x86 counterpart; not that it\u0027s very important now, but why not be symmetric if we can help?",
+      "range": {
+        "startLine": 4,
+        "startChar": 4,
+        "endLine": 4,
+        "endChar": 23
+      },
+      "revId": "f25a54dbcb9e54384af742779e2850e741ac77a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ad8e4ba6_6d8c40d5",
+        "filename": "BUILD.bazel",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1066075
+      },
+      "writtenOn": "2021-06-07T09:10:36Z",
+      "side": 1,
+      "message": "why not \"linux-x86/**\"?",
+      "range": {
+        "startLine": 7,
+        "startChar": 8,
+        "endLine": 7,
+        "endChar": 26
+      },
+      "revId": "f25a54dbcb9e54384af742779e2850e741ac77a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
