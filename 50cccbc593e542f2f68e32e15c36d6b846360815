@@ -129,6 +129,24 @@
       "parentUuid": "066a07be_8c91d549",
       "revId": "50cccbc593e542f2f68e32e15c36d6b846360815",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "051c42d0_cf15b936",
+        "filename": "BUILD.bazel",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1402878
+      },
+      "writtenOn": "2021-06-09T11:52:03Z",
+      "side": 1,
+      "message": "I would rather not, but I would not mind if it is there.",
+      "parentUuid": "eb7bec21_83491448",
+      "revId": "50cccbc593e542f2f68e32e15c36d6b846360815",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
