@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "58a5073f_7919d921",
+        "filename": "BUILD.bazel",
+        "patchSetId": 3
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1402878
+      },
+      "writtenOn": "2021-06-09T11:57:35Z",
+      "side": 1,
+      "message": "Added a darwin target as well.",
+      "parentUuid": "88a0bde8_3d8159fb",
+      "range": {
+        "startLine": 4,
+        "startChar": 4,
+        "endLine": 4,
+        "endChar": 23
+      },
+      "revId": "f25a54dbcb9e54384af742779e2850e741ac77a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ad8e4ba6_6d8c40d5",
