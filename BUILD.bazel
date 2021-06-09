@@ -1,0 +1,4 @@
+filegroup(
+    name = "linux_binaries",
+    srcs = glob(["linux-x86/bin/*"]),
+)
