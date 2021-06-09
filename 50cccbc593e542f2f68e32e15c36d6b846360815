@@ -22,6 +22,47 @@
       },
       "revId": "50cccbc593e542f2f68e32e15c36d6b846360815",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ac6cbf6_067fae71",
+        "filename": "BUILD.bazel",
+        "patchSetId": 3
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1402878
+      },
+      "writtenOn": "2021-06-09T11:42:54Z",
+      "side": 1,
+      "message": "also, this should have linux-x86 in the name to distinguish with other architectures like linux-arm64 (not unlikely in the future)",
+      "parentUuid": "d06020a8_b6f4b0be",
+      "range": {
+        "startLine": 3,
+        "startChar": 0,
+        "endLine": 3,
+        "endChar": 34
+      },
+      "revId": "50cccbc593e542f2f68e32e15c36d6b846360815",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "066a07be_8c91d549",
+        "filename": "BUILD.bazel",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1402878
+      },
+      "writtenOn": "2021-06-09T11:42:54Z",
+      "side": 1,
+      "message": "recently it was announced that the support for darwin builds is suspended. do we really want to add this?",
+      "revId": "50cccbc593e542f2f68e32e15c36d6b846360815",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
