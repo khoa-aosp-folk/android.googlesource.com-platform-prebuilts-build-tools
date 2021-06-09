@@ -1,0 +1,9 @@
+filegroup(
+    name = "linux_binaries",
+    srcs = glob(["linux-x86/**"]),
+)
+
+filegroup(
+    name = "darwin_binaries",
+    srcs = glob(["darwin-x86/**"]),
+)
