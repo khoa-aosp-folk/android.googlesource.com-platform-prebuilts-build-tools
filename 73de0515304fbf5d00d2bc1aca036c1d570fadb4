@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "710b3619_5af87fc9",
+        "filename": "BUILD.bazel",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1066075
+      },
+      "writtenOn": "2021-06-09T08:01:00Z",
+      "side": 1,
+      "message": "nit: then rename these filegroups (since they are not just binaries anymore?)",
+      "range": {
+        "startLine": 2,
+        "startChar": 12,
+        "endLine": 2,
+        "endChar": 26
+      },
+      "revId": "73de0515304fbf5d00d2bc1aca036c1d570fadb4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
