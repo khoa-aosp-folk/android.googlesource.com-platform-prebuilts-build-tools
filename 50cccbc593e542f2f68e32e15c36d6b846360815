@@ -74,6 +74,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4b086356_195e582e",
+        "filename": "BUILD.bazel",
+        "patchSetId": 3
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1402878
+      },
+      "writtenOn": "2021-06-09T11:51:16Z",
+      "side": 1,
+      "message": "As those are dependencies that have to be checked (hashed?), it feels wasteful. They rather belong into a linux-x86-asan package that can be used interchangeably.\n\nNote, you also need to package common/ along with this (as my change does). Otherwise you are missing resources, like template files for bison.",
+      "parentUuid": "d99a62f3_53b474ef",
+      "range": {
+        "startLine": 3,
+        "startChar": 0,
+        "endLine": 3,
+        "endChar": 34
+      },
+      "revId": "50cccbc593e542f2f68e32e15c36d6b846360815",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "066a07be_8c91d549",
         "filename": "BUILD.bazel",
         "patchSetId": 3
