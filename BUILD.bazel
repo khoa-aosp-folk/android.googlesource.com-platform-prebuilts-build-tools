@@ -1,0 +1,9 @@
+filegroup(
+    name = "linux_prebuilts",
+    srcs = glob(["linux-x86/**"]),
+)
+
+filegroup(
+    name = "darwin_prebuilts",
+    srcs = glob(["darwin-x86/**"]),
+)
