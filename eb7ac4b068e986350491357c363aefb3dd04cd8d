@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "584d38ab_7d02ad5b",
+        "filename": "BUILD.bazel",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1514900
+      },
+      "writtenOn": "2021-06-09T07:47:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fa7b7cf5_02248e4f",
+      "range": {
+        "startLine": 2,
+        "startChar": 12,
+        "endLine": 2,
+        "endChar": 26
+      },
+      "revId": "eb7ac4b068e986350491357c363aefb3dd04cd8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "022decd0_64f3c7dd",
@@ -54,6 +78,30 @@
       "writtenOn": "2021-06-09T07:41:12Z",
       "side": 1,
       "message": "And lib/ is not necessary? Why not simply \"linux-x86/*\"?",
+      "range": {
+        "startLine": 3,
+        "startChar": 18,
+        "endLine": 3,
+        "endChar": 34
+      },
+      "revId": "eb7ac4b068e986350491357c363aefb3dd04cd8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa2041b6_28da7a80",
+        "filename": "BUILD.bazel",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1514900
+      },
+      "writtenOn": "2021-06-09T07:47:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "022decd0_64f3c7dd",
       "range": {
         "startLine": 3,
         "startChar": 18,
