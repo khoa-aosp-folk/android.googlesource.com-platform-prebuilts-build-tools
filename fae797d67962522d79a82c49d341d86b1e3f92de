@@ -33,6 +33,23 @@
       "message": "Ping.",
       "revId": "fae797d67962522d79a82c49d341d86b1e3f92de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "54e685a8_6250c034",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-06-11T22:58:14Z",
+      "side": 1,
+      "message": "This will be necessary on mac, so linux-x86 doesn\u0027t seem appropriate, and it will get wiped the next time we update the build-tools prebuilt because its not actually a prebuilt.  Maybe build/soong/scripts?",
+      "revId": "fae797d67962522d79a82c49d341d86b1e3f92de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
