@@ -50,6 +50,24 @@
       "message": "This will be necessary on mac, so linux-x86 doesn\u0027t seem appropriate, and it will get wiped the next time we update the build-tools prebuilt because its not actually a prebuilt.  Maybe build/soong/scripts?",
       "revId": "fae797d67962522d79a82c49d341d86b1e3f92de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4bc413a8_2bf558b5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1344584
+      },
+      "writtenOn": "2021-06-14T18:17:12Z",
+      "side": 1,
+      "message": "Moved it to build/soong/scripts: https://android-review.googlesource.com/c/platform/prebuilts/build-tools/+/1728230",
+      "parentUuid": "54e685a8_6250c034",
+      "revId": "fae797d67962522d79a82c49d341d86b1e3f92de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
