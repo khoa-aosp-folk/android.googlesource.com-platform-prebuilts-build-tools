@@ -16,6 +16,24 @@
       "message": "This removes the existing OWNERS instead of adding your extra layer of branch-level checks. Have you discussed with engprod on how to create your own Dr.No process?",
       "revId": "45d3236bb5a09c17e09965d877cba1758d6519bf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3745fff7_1cfb6631",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1402878
+      },
+      "writtenOn": "2021-07-23T22:56:27Z",
+      "side": 1,
+      "message": "We are implementing an own Dr No process to protect the GKI kernel releases. The process is fairly simple: once we ship, we lock down OWNERS to just a small group of reviewers. https://android.googlesource.com/kernel/common/+/android-mainline/OWNERS_DrNo . \ngo/gki-dr-no has the details and is in accordance with the release team. We settled on this process as we have a much smaller group of developers directly affecting the release.\n\nWhile we own the kernel/ projects, we somewhat claim OWNERS for the \u0027master-kernel-build-2021\u0027 branches that are the inputs for the GKI kernel and should not used anywhere else.",
+      "parentUuid": "30b819d9_05cfc2bc",
+      "revId": "45d3236bb5a09c17e09965d877cba1758d6519bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
