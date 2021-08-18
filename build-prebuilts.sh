@@ -114,6 +114,10 @@ EOF
         ziptime
         ziptool
     )
+    SOONG_LIBRARIES=(
+        libopenssl_crypto.so
+        libopenssl_ssl.so
+    )
     SOONG_JAVA_LIBRARIES=(
         desugar.jar
         dx.jar
@@ -132,6 +136,7 @@ EOF
 
     binaries="${SOONG_BINARIES[@]/#/${SOONG_HOST_OUT}/bin/}"
     asan_binaries="${SOONG_ASAN_BINARIES[@]/#/${SOONG_HOST_OUT}/bin/}"
+    libraries="${SOONG_LIBRARIES[@]/#/${SOONG_HOST_OUT}/lib64/}"
     jars="${SOONG_JAVA_LIBRARIES[@]/#/${SOONG_HOST_OUT}/framework/}"
     wrappers="${SOONG_JAVA_WRAPPERS[@]/#/${SOONG_HOST_OUT}/bin/}"
 
@@ -142,6 +147,7 @@ EOF
     build/soong/soong_ui.bash --make-mode --soong-only --skip-config \
         ${binaries} \
         ${wrappers} \
+        ${libraries} \
         ${jars} \
         ${py3_stdlib_zip} \
         ${SOONG_HOST_OUT}/nativetest64/ninja_test/ninja_test \
@@ -171,6 +177,18 @@ EOF
 
     unzip -q -d ${SOONG_OUT}/dist-common/py3-stdlib ${py3_stdlib_zip}
     cp external/python/cpython3/LICENSE ${SOONG_OUT}/dist-common/py3-stdlib/
+
+    # Stage include files
+    include_dir=${SOONG_OUT}/dist/include
+    mkdir -p ${include_dir}/openssl/
+    cp -a ${TOP}/external/openssl/include/openssl/* ${include_dir}/openssl/
+
+    # Patch dist dir
+    (
+      cd ${SOONG_OUT}/dist/
+      ln -sf libopenssl_crypto.so lib64/libcrypto.so
+      ln -sf libopenssl_ssl.so lib64/libssl.so
+    )
 
     if [[ $OS == "linux" ]]; then
         # Build ASAN versions
