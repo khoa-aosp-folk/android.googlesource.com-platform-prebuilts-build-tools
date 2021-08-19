@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "678595da_8033965e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-08-19T16:15:28Z",
+      "side": 1,
+      "message": "Doesn\u0027t kernel use https://android.googlesource.com/kernel/prebuilts/build-tools/?  This is https://android.googlesource.com/platform/prebuilts/build-tools/ (platform vs. kernel).",
+      "revId": "90a9171abe9405468e2c685c9d68dd4f8ef17212",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
