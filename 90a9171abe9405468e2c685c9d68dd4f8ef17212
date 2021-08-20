@@ -52,6 +52,24 @@
       "parentUuid": "273b8ca9_7659f144",
       "revId": "90a9171abe9405468e2c685c9d68dd4f8ef17212",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b220f8da_df1dda75",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-08-20T15:46:30Z",
+      "side": 1,
+      "message": "I\u0027d prefer to put it kernel-build-tools, we don\u0027t build the shared version of openssl in platform build-tools, and we don\u0027t build any headers in platform build-tools.",
+      "parentUuid": "88bab453_66a6e2ae",
+      "revId": "90a9171abe9405468e2c685c9d68dd4f8ef17212",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
