@@ -34,6 +34,24 @@
       "parentUuid": "678595da_8033965e",
       "revId": "90a9171abe9405468e2c685c9d68dd4f8ef17212",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "88bab453_66a6e2ae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1402878
+      },
+      "writtenOn": "2021-08-20T09:15:08Z",
+      "side": 1,
+      "message": "The kernel build is using platform build-tools + kernel-build-tools and we try to avoid any overlap. Since openSSL is already built in the platform build-tools and since those are host only libraries, I though it would be consistent to also build them as part of the platform build-tools. \nIf that makes sense _and_ convinces you, let\u0027s proceed. Otherwise, we can put this snippet into the kernel-build-tools and try to not overlap.",
+      "parentUuid": "273b8ca9_7659f144",
+      "revId": "90a9171abe9405468e2c685c9d68dd4f8ef17212",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
