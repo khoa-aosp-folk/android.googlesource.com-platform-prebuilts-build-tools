@@ -41,7 +41,7 @@ function fetch_artifact() {
     /google/data/ro/projects/android/fetch_artifact --branch aosp-build-tools-release --bid ${BUILD_NUMBER} --target $1 "$2" "$3"
 }
 
-fetch_artifact linux build-prebuilts.zip "${tmpdir}/linux.zip"
+fetch_artifact linux_musl build-prebuilts.zip "${tmpdir}/linux.zip"
 fetch_artifact linux build-common-prebuilts.zip "${tmpdir}/common.zip"
 fetch_artifact linux manifest_${BUILD_NUMBER}.xml "${tmpdir}/manifest.xml"
 fetch_artifact darwin_mac build-prebuilts.zip "${tmpdir}/darwin.zip"
