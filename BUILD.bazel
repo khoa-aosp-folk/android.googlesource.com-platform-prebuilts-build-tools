@@ -8,3 +8,29 @@ package(default_visibility = ["//visibility:public"])
         "%s/lib64/*" % platform,
     ]),
 ) for platform in ("linux-x86", "darwin")]
+
+load("@rules_python//python:defs.bzl", "py_runtime_pair")
+
+# //external/python/cpython{2,3}/Lib
+_python_lib_fmt = "//external/python/cpython%d/Lib"
+# //prebuilts/build-tools/bin/py{2,3}-cmd
+_python_cmd_fmt = "//prebuilts/build-tools/bin/py%d-cmd"
+[py_runtime(
+     name = "py%d_runtime" % v,
+     files = [_python_lib_fmt % v],
+     interpreter = _python_cmd_fmt % v,
+     python_version = "PY%d" % v,
+     visibility = ["//visibility:public"],
+ ) for v in (2, 3)]
+
+py_runtime_pair(
+    name = "py_runtime",
+    py2_runtime = ":py2_runtime",
+    py3_runtime = ":py3_runtime",
+)
+
+toolchain(
+    name = "py_toolchain",
+    toolchain = ":py_runtime",
+    toolchain_type = "@bazel_tools//tools/python:toolchain_type",
+)
