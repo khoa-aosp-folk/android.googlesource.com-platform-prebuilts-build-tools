@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8ac7ca1_c26fbebe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060413
+      },
+      "writtenOn": "2022-03-17T20:04:56Z",
+      "side": 1,
+      "message": "Romain,\n\nDo you have powers to flip \"Bypass-Owners\" on just this one change, since I believe that actually the way the branch is configured, there are no owners at all?  Thanks,\n\n   David",
+      "revId": "6245f6073fb3da495747ec530fcbaa9086e3a3be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
