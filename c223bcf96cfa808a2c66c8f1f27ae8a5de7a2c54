@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "14e47e51_ab19ee95",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060413
+      },
+      "writtenOn": "2022-03-17T18:36:11Z",
+      "side": 1,
+      "message": "(This will allow us to add only 4M to the androidx checkout, instead of the 500M to include all of build-tools)",
+      "revId": "c223bcf96cfa808a2c66c8f1f27ae8a5de7a2c54",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
