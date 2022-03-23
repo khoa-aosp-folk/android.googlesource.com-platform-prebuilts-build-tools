@@ -26,6 +26,53 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7fa9bf29_10bb3aa7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1480888
+      },
+      "writtenOn": "2022-03-23T16:59:26Z",
+      "side": 1,
+      "message": "+1",
+      "parentUuid": "5fef6837_a4f5829c",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 53
+      },
+      "revId": "219979b80c73e51d15291a45458fdfd76d91dc89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "74315b3c_9ee7e3b5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1480888
+      },
+      "writtenOn": "2022-03-23T16:59:26Z",
+      "side": 1,
+      "message": "nit: Remove the extra newline.\n\nAlso you can probably test this change by building using Bazel/bp2build to make sure you didn\u0027t break anything.",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 9
+      },
+      "revId": "219979b80c73e51d15291a45458fdfd76d91dc89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "796b5fff_9fb0ee5b",
         "filename": "BUILD.bazel",
         "patchSetId": 3
@@ -42,6 +89,29 @@
         "startChar": 18,
         "endLine": 26,
         "endChar": 22
+      },
+      "revId": "219979b80c73e51d15291a45458fdfd76d91dc89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "72573bfe_8f2a3271",
+        "filename": "BUILD.bazel",
+        "patchSetId": 3
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1480888
+      },
+      "writtenOn": "2022-03-23T16:59:26Z",
+      "side": 1,
+      "message": "1) Will these rules be visible from the Atest synthetic Bazel workspace?\n2) Shouldn\u0027t we be using the Python that\u0027s in prebuilts/?",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 9
       },
       "revId": "219979b80c73e51d15291a45458fdfd76d91dc89",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
