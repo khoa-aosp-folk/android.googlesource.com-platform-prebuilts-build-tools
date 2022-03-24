@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f032aea4_a5a6e468",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1933450
+      },
+      "writtenOn": "2022-03-24T10:03:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7fa9bf29_10bb3aa7",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 53
+      },
+      "revId": "219979b80c73e51d15291a45458fdfd76d91dc89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "74315b3c_9ee7e3b5",
@@ -61,6 +85,30 @@
       "writtenOn": "2022-03-23T16:59:26Z",
       "side": 1,
       "message": "nit: Remove the extra newline.\n\nAlso you can probably test this change by building using Bazel/bp2build to make sure you didn\u0027t break anything.",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 9
+      },
+      "revId": "219979b80c73e51d15291a45458fdfd76d91dc89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72bd54b5_e0a79a80",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1933450
+      },
+      "writtenOn": "2022-03-24T10:03:24Z",
+      "side": 1,
+      "message": "Done, also verified with build/bazel/ci/bp2build.sh",
+      "parentUuid": "74315b3c_9ee7e3b5",
       "range": {
         "startLine": 9,
         "startChar": 0,
@@ -118,6 +166,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8f825c41_6261fd57",
+        "filename": "BUILD.bazel",
+        "patchSetId": 3
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1933450
+      },
+      "writtenOn": "2022-03-24T10:03:24Z",
+      "side": 1,
+      "message": "Done. BTW, does this change fix the TODO at Line 15?",
+      "parentUuid": "6b332daa_b625397e",
+      "range": {
+        "startLine": 26,
+        "startChar": 18,
+        "endLine": 26,
+        "endChar": 22
+      },
+      "revId": "219979b80c73e51d15291a45458fdfd76d91dc89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "72573bfe_8f2a3271",
@@ -155,6 +227,30 @@
       "side": 1,
       "message": "For 2, this is using the prebuilt python. See line 19/20.",
       "parentUuid": "72573bfe_8f2a3271",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 9
+      },
+      "revId": "219979b80c73e51d15291a45458fdfd76d91dc89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "585fb72c_f90707bc",
+        "filename": "BUILD.bazel",
+        "patchSetId": 3
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1933450
+      },
+      "writtenOn": "2022-03-24T10:03:24Z",
+      "side": 1,
+      "message": "\u003e Will these rules be visible from the Atest synthetic Bazel workspace?\nYes, in https://r.android.com/2038744 I create the symbolic link in Atest Bazel Workspace. Certainly, I\u0027ll try Bazel external repository later.\n\n\u003e Shouldn\u0027t we be using the Python that\u0027s in prebuilts/?\nYes, as Jingwen said, this rule uses /prebuilts/build-tools/linux-x86/bin/py3-cmd",
+      "parentUuid": "2fc8b4eb_857bd41c",
       "range": {
         "startLine": 30,
         "startChar": 0,
