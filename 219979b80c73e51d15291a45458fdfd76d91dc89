@@ -192,6 +192,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b423ae41_7ddc5920",
+        "filename": "BUILD.bazel",
+        "patchSetId": 3
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1514900
+      },
+      "writtenOn": "2022-03-24T10:08:33Z",
+      "side": 1,
+      "message": "Almost, can you also add \"//prebuilts/build-tools:py_toolchain\" to this list here? https://cs.android.com/android/platform/superproject/+/master:build/bazel/bazel.WORKSPACE;l\u003d5;drc\u003d5b0d4b5367c82d92f154919a19fcb372bd95ee99",
+      "parentUuid": "8f825c41_6261fd57",
+      "range": {
+        "startLine": 26,
+        "startChar": 18,
+        "endLine": 26,
+        "endChar": 22
+      },
+      "revId": "219979b80c73e51d15291a45458fdfd76d91dc89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "72573bfe_8f2a3271",
         "filename": "BUILD.bazel",
         "patchSetId": 3
