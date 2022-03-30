@@ -34,6 +34,24 @@
       "parentUuid": "14df6089_b7e5deeb",
       "revId": "6419c3ee356f40094d087f6981d54b06f42c5dd2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7d94a8b1_688659ef",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-03-30T00:37:58Z",
+      "side": 1,
+      "message": "ah, didn\u0027t realize toybox was pinned. we should probably update that at some point. iirc maennich wanted some bug fix? (long enough ago that i don\u0027t even remember what for any more!)",
+      "parentUuid": "440a7949_6d258eeb",
+      "revId": "6419c3ee356f40094d087f6981d54b06f42c5dd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
