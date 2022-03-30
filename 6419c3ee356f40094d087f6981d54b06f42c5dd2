@@ -52,6 +52,24 @@
       "parentUuid": "440a7949_6d258eeb",
       "revId": "6419c3ee356f40094d087f6981d54b06f42c5dd2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3995386c_d624d3ba",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2022-03-30T00:46:21Z",
+      "side": 1,
+      "message": "It\u0027s not pinned in the branch, we just drop a copy of the pinned manifest for the build so that you can see which projects changed during the drop.\n\nIt looks like your last toybox upgrade made it into a prebuilt drop last Wednesday: https://android-review.googlesource.com/c/platform/prebuilts/build-tools/+/2041043\n\n(We\u0027ve had a lot of prebuilt drops recently)",
+      "parentUuid": "7d94a8b1_688659ef",
+      "revId": "6419c3ee356f40094d087f6981d54b06f42c5dd2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
