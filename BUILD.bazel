@@ -36,3 +36,14 @@ toolchain(
     toolchain = ":py_runtime_pair",
     toolchain_type = "@bazel_tools//tools/python:toolchain_type",
 )
+
+# TODO: Add SELECT for arches
+sh_binary(
+    name = "flex",
+    srcs = ["linux-x86/bin/flex"],
+)
+
+sh_binary(
+    name = "m4",
+    srcs = ["linux-x86/bin/m4"],
+)
