@@ -16,6 +16,24 @@
       "message": "Note: Needed by CL:2066891",
       "revId": "7c1efaa46eed18608655027861a530dd5528fb75",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "59d4bef0_882c2add",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2022-04-27T23:04:40Z",
+      "side": 1,
+      "message": "This error:\n\n```\ncommon-modules/virtual-device/virtual_device_test_mapping_dist_internal: line 60: mkdir: command not found\n```",
+      "parentUuid": "f54cb46e_a5d051c8",
+      "revId": "7c1efaa46eed18608655027861a530dd5528fb75",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
