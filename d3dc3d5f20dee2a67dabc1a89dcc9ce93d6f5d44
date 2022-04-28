@@ -46,6 +46,30 @@
       },
       "revId": "d3dc3d5f20dee2a67dabc1a89dcc9ce93d6f5d44",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "00cb97a4_1a0a57de",
+        "filename": "tests/BUILD.bazel",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1514900
+      },
+      "writtenOn": "2022-04-28T00:31:29Z",
+      "side": 1,
+      "message": "np, that makes sense.\n\nI usually run `test //prebuilts/build-tools:all --build_tests_only` which helps to avoid forgetting to update test_suite targets manually.",
+      "parentUuid": "1bdd1e41_23e9032c",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 0
+      },
+      "revId": "d3dc3d5f20dee2a67dabc1a89dcc9ce93d6f5d44",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
