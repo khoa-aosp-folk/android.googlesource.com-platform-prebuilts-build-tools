@@ -34,6 +34,24 @@
       "parentUuid": "c1928d02_5331691e",
       "revId": "a877c22b269fdafb355ecb084d66a3e72d0bc6b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5bb71411_ed467d0a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-05-09T16:22:17Z",
+      "side": 1,
+      "message": "huh. /me wonders why this didn\u0027t break the build. did we stop depending on that? annoyingly i can find no record of _why_ i thought that we needed that. (so i can\u0027t check whether it was the kernel build rather than the aosp build, say...)",
+      "parentUuid": "878ff3c1_c33794cc",
+      "revId": "a877c22b269fdafb355ecb084d66a3e72d0bc6b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
