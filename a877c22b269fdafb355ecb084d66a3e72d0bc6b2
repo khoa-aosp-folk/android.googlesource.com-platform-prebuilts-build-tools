@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c1928d02_5331691e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-05-09T16:03:48Z",
+      "side": 1,
+      "message": "ccross/dwillemsen: this deliberately isn\u0027t removing https://source.corp.google.com/android/build/soong/ui/build/paths/config.go;l\u003d81?q\u003dfile:soong%20%5C%22expr%5C%22\u0026sq\u003dpackage:%5Eandroid$ because we know that while expr is good enough for the NDK build, there\u0027s a known missing feature needed by the AOSP build...",
+      "revId": "a877c22b269fdafb355ecb084d66a3e72d0bc6b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
