@@ -52,6 +52,24 @@
       "parentUuid": "878ff3c1_c33794cc",
       "revId": "a877c22b269fdafb355ecb084d66a3e72d0bc6b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e47e815a_2e4cfbf8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1903830
+      },
+      "writtenOn": "2022-05-09T17:03:11Z",
+      "side": 1,
+      "message": "Yeah, I was expecting a build failure based on what Elliott said, but when the presubmits came up green, I started wondering if `toybox expr` is actually OK after all.\n\nThe GNU docs for \u0027unary +\u0027 say:\n\nPortable shell scripts should use \" $token\" : \u0027 \\(.*\\)\u0027 instead of + \"$token\"\n\nSo if there are scripts that use it, maybe we can fix them.",
+      "parentUuid": "5bb71411_ed467d0a",
+      "revId": "a877c22b269fdafb355ecb084d66a3e72d0bc6b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
