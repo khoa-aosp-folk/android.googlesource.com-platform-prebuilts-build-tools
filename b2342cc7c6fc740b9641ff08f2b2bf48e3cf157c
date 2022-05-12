@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c27b32f_85b27d6b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1687194
+      },
+      "writtenOn": "2022-05-12T19:42:06Z",
+      "side": 1,
+      "message": "You can drop this and just keep the below, perhaps with a \"why we need targets for flex and m4\". The first line is what will show up in the short version of history, so having it say what\u0027s going on will be helpful to folks in the future.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 30
+      },
+      "revId": "b2342cc7c6fc740b9641ff08f2b2bf48e3cf157c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
