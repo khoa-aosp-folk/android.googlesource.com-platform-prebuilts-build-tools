@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c370a319_e6550f43",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-05-17T19:38:13Z",
+      "side": 1,
+      "message": "I think Chris has an incoming update too, cc\u0027ing him in case coordination is necessary.",
+      "revId": "6232530a480b80cf9d8b9668de4d747a6bbcd219",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
