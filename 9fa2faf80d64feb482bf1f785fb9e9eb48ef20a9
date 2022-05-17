@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac7e2f74_dfac1a26",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1605027
+      },
+      "writtenOn": "2022-05-17T19:39:58Z",
+      "side": 1,
+      "message": "https://android-review.googlesource.com/c/platform/prebuilts/build-tools/+/2100242 is also pending for the same fix.\nI don\u0027t have a preference for which is submitted :)",
+      "revId": "9fa2faf80d64feb482bf1f785fb9e9eb48ef20a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
