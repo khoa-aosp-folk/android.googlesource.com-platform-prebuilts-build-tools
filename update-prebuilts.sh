@@ -52,7 +52,7 @@ fetch_artifact linux_musl musl-sysroot64.zip "${tmpdir}/musl-sysroot64.zip"
 function unzip_to() {
     rm -rf "$1"
     mkdir "$1"
-    unzip -q -d "$1" "$2"
+    unzip -q -DD -d "$1" "$2"
 }
 
 unzip_to linux-x86 "${tmpdir}/linux.zip"
