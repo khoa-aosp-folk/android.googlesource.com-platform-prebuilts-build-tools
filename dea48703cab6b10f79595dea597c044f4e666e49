@@ -16,6 +16,24 @@
       "message": "@ccross: please confirm that this gets rid of the log spam you were seeing. (I could not reproduce it locally.)\n\nFor the avoidance of doubt, the easiest way to grab this for any manual testing appears to be:\n`cd prebuilts/build-tools \u0026\u0026 git fetch --depth\u003d1 https://android.googlesource.com/platform/prebuilts/build-tools refs/changes/34/2122034/1 \u0026\u0026 git checkout FETCH_HEAD`",
       "revId": "dea48703cab6b10f79595dea597c044f4e666e49",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f5483c77_29f2c896",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-06-09T18:59:54Z",
+      "side": 1,
+      "message": "Confirmed no log spam with this version of ninja.",
+      "parentUuid": "a77eac1b_841794c4",
+      "revId": "dea48703cab6b10f79595dea597c044f4e666e49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
