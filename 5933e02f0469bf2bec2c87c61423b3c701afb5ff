@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e576b27f_8ea1c7b0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1903830
+      },
+      "writtenOn": "2022-06-27T18:33:30Z",
+      "side": 1,
+      "message": "Latest problem: \"diff -F\"\n\nhttps://source.corp.google.com/android/build/soong/java/droidstubs.go;l\u003d766?q\u003d%22diff%20-u%20-F%22\u0026sq\u003dpackage:%5Eandroid$",
+      "revId": "5933e02f0469bf2bec2c87c61423b3c701afb5ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
