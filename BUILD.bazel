@@ -58,3 +58,7 @@ sh_binary(
     })
 )
 
+filegroup(
+    name = "all",
+    srcs = glob(["**"]),
+)
