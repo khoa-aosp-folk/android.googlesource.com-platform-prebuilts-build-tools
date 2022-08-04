@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "936fa5e4_e201c240",
+        "filename": "manifest.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2022-08-04T00:38:12Z",
+      "side": 1,
+      "message": "Was this really just the buildkick from last week?",
+      "revId": "bb0e4105b30232f74ff4de01a29dd6f13bf49634",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
