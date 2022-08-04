@@ -16,6 +16,24 @@
       "message": "Was this really just the buildkick from last week?",
       "revId": "bb0e4105b30232f74ff4de01a29dd6f13bf49634",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "43e3c4be_96b63693",
+        "filename": "manifest.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-08-04T00:41:57Z",
+      "side": 1,
+      "message": "yep. i misunderstood what you said this morning and was in meetings all afternoon, and didn\u0027t look at the dates...",
+      "parentUuid": "936fa5e4_e201c240",
+      "revId": "bb0e4105b30232f74ff4de01a29dd6f13bf49634",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
