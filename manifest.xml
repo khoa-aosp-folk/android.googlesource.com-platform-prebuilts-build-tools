@@ -5,13 +5,13 @@
 
   <default revision="build-tools-release" remote="aosp" sync-j="4" />
 
-  <project path="build/make" name="platform/build" revision="ba5d7f0ea569bcb27eb43d80f4ffe83ee06f83ef" upstream="build-tools-release">
+  <project path="build/make" name="platform/build" revision="9278f1ebd548584384c13cc5409ab3af5bb405d4" upstream="build-tools-release">
     <linkfile dest="build/tools" src="tools" />
 </project>
 
-  <project path="build/blueprint" name="platform/build/blueprint" revision="54d04cb124da968cf302373a7c7d30868e89d9a7" upstream="build-tools-release" />
+  <project path="build/blueprint" name="platform/build/blueprint" revision="feeeeaaab57fbc3e6a2683006c9b82ed32f9b6c9" upstream="build-tools-release" />
 
-  <project path="build/soong" name="platform/build/soong" revision="195a48a2ec6b5d94fcf0047ce3e32519b42ab9cb" upstream="build-tools-release">
+  <project path="build/soong" name="platform/build/soong" revision="cc8118cd32f433c6d446fd5f4b9fcc615d302eb8" upstream="build-tools-release">
     <linkfile dest="Android.bp" src="root.bp" />
 
     <linkfile dest="bootstrap.bash" src="bootstrap.bash" />
@@ -19,11 +19,11 @@
 
   <project path="external/golang-protobuf" name="platform/external/golang-protobuf" revision="e92cde270575db8c35d7987a5d7a5270dddacd5d" upstream="build-tools-release" />
 
-  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="411d1bd53ef309111b68fb58dbcca7b768d6e45b" upstream="build-tools-release" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="1dda9574735548013a82b8ec92e2f38f83a6a857" upstream="build-tools-release" />
 
-  <project path="prebuilts/remoteexecution-client" name="platform/prebuilts/remoteexecution-client" groups="pdk" clone-depth="1" revision="9b214f298d0b8a7473f8dd032e54ece14e04302d" upstream="build-tools-release" />
+  <project path="prebuilts/remoteexecution-client" name="platform/prebuilts/remoteexecution-client" groups="pdk" clone-depth="1" revision="d09bd77398cbb7bb0ec9002e2a5755b20da75d26" upstream="build-tools-release" />
 
-  <project path="prebuilts/clang/host/linux-x86" name="platform/prebuilts/clang/host/linux-x86" groups="linux" clone-depth="1" revision="6622baf69b11a96e409f22f6cd4240142474e69e" upstream="build-tools-release" />
+  <project path="prebuilts/clang/host/linux-x86" name="platform/prebuilts/clang/host/linux-x86" groups="linux" clone-depth="1" revision="cc9c6075abb590e8f40506c31887f4ed4b463a2d" upstream="build-tools-release" />
 
   <project path="prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.15-4.8" name="platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.15-4.8" clone-depth="1" revision="7454fb3d3249c268b7e61a6551e4a17dfd031ea9" upstream="build-tools-release" />
 
@@ -35,7 +35,7 @@
 
   <project path="prebuilts/ninja/linux-x86" name="platform/prebuilts/ninja/linux-x86" groups="linux" clone-depth="1" revision="cfaa2ca50f534ec2945c2587ffa119519268efad" upstream="build-tools-release" />
 
-  <project path="prebuilts/clang/host/darwin-x86" name="platform/prebuilts/clang/host/darwin-x86" groups="darwin" clone-depth="1" revision="6c49b59135b77e9c5933abbdc4fd676607fd142c" upstream="build-tools-release" />
+  <project path="prebuilts/clang/host/darwin-x86" name="platform/prebuilts/clang/host/darwin-x86" groups="darwin" clone-depth="1" revision="117193f340ebe358c5af5a8d256c16349990aef3" upstream="build-tools-release" />
 
   <project path="prebuilts/gcc/darwin-x86/host/headers" name="platform/prebuilts/gcc/darwin-x86/host/headers" groups="darwin" clone-depth="1" revision="4ac4f7cc41cf3c9e36fc3d6cf37fd1cfa9587a68" upstream="build-tools-release" />
 
@@ -45,7 +45,7 @@
 
   <project path="prebuilts/ninja/darwin-x86" name="platform/prebuilts/ninja/darwin-x86" groups="darwin" clone-depth="1" revision="2433f0ca209251e67a89bbaf6c34da9fe54edeac" upstream="build-tools-release" />
 
-  <project path="prebuilts/clang/host/windows-x86" name="platform/prebuilts/clang/host/windows-x86" groups="linux" clone-depth="1" revision="aa3e9f612b203b837ece473bc1fce5b1bd258c75" upstream="build-tools-release" />
+  <project path="prebuilts/clang/host/windows-x86" name="platform/prebuilts/clang/host/windows-x86" groups="linux" clone-depth="1" revision="d78f09ee34228beda3adbd2d58a3847a32e45f82" upstream="build-tools-release" />
 
   <project path="prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8" name="platform/prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8" groups="linux" clone-depth="1" revision="a454ce261a5dcaf44c8dc2f7fb565d5827d43e76" upstream="build-tools-release" />
 
@@ -57,23 +57,23 @@
 
   <project path="prebuilts/jdk/jdk9" name="platform/prebuilts/jdk/jdk9" clone-depth="1" revision="0ff41a53c757fed33a113405c4183dc41951d9d6" upstream="build-tools-release" />
 
-  <project path="prebuilts/clang-tools" name="platform/prebuilts/clang-tools" clone-depth="1" revision="0dd89fbf705a3964cf505aee7f064bf28e5a9b48" upstream="build-tools-release" />
+  <project path="prebuilts/clang-tools" name="platform/prebuilts/clang-tools" clone-depth="1" revision="06b862ba3d3a190c0c720ecd9e2e7312cfc84017" upstream="build-tools-release" />
 
-  <project path="prebuilts/misc" name="platform/prebuilts/misc" clone-depth="1" revision="2816a927f7a490569b4c1d4a9dd18b2da64b0421" upstream="build-tools-release" />
+  <project path="prebuilts/misc" name="platform/prebuilts/misc" clone-depth="1" revision="052cc35a4387f12a8bad84d1dcff1873370f1a71" upstream="build-tools-release" />
 
-  <project path="prebuilts/tools" name="platform/prebuilts/tools" groups="pdk,tools" clone-depth="1" revision="751c01c1e796d52b8c775b57a0b28e84e4be79eb" upstream="build-tools-release" />
+  <project path="prebuilts/tools" name="platform/prebuilts/tools" groups="pdk,tools" clone-depth="1" revision="d07592b530f1bfef960e8d97dfddda93dde06ed2" upstream="build-tools-release" />
 
-  <project path="bionic" name="platform/bionic" revision="3d73df8deec3dcf5d6d3fb46f0ba75eb646ca20d" upstream="build-tools-release" />
+  <project path="bionic" name="platform/bionic" revision="4380cb50691a9659a440b524f0bb670c1a88641a" upstream="build-tools-release" />
 
-  <project path="development" name="platform/development" revision="b3337df2a2cdc97ee45d3e17ee3acb7879f1ec3d" upstream="build-tools-release" />
+  <project path="development" name="platform/development" revision="fb2fcf530d143920523db934fce3c72da061ac7a" upstream="build-tools-release" />
 
   <project path="external/arm-optimized-routines" name="platform/external/arm-optimized-routines" revision="4a277406aa1694e445d53fb6ae0f4844da23494a" upstream="build-tools-release" />
 
   <project path="external/auto" name="platform/external/auto" revision="3bb69c05ea0c92d4ac473dc3077eea2e520a85ea" upstream="build-tools-release" />
 
-  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" revision="1ee05ef4e370647399910c3b35cb64b16b0ea889" upstream="build-tools-release" />
+  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" revision="83610623785a6b46236cd173ca5b87b76a919218" upstream="build-tools-release" />
 
-  <project path="external/boringssl" name="platform/external/boringssl" revision="ec42ced3cc7953562c8ed9df4f1ef5ad7d02ab3d" upstream="build-tools-release" />
+  <project path="external/boringssl" name="platform/external/boringssl" revision="766cc1d717eb29cf45926307c3769b8e81e22f5a" upstream="build-tools-release" />
 
   <project path="external/brotli" name="platform/external/brotli" revision="f1e2af60dbf223092083ed1e26599e451d213057" upstream="build-tools-release" />
 
@@ -113,9 +113,11 @@
 
   <project path="external/googletest" name="platform/external/googletest" revision="3b0c8262a9270f50b54a941110e2523871ac905e" upstream="build-tools-release" />
 
-  <project path="external/guava" name="platform/external/guava" revision="a2660c27a566ddfe690b5083c7175fdd1d65ee8d" upstream="build-tools-release" />
+  <project path="external/guava" name="platform/external/guava" revision="aa9ada90e02508c13062188eaec5f120723294be" upstream="build-tools-release" />
 
-  <project path="external/icu" name="platform/external/icu" revision="90909357fe845d4c3d28d8da9799a2d68c81d7e9" upstream="build-tools-release" />
+  <project path="external/gson" name="platform/external/gson" groups="pdk" revision="670b66deb1fc036998ef7fc84c3fd970342e3db1" upstream="build-tools-release" />
+
+  <project path="external/icu" name="platform/external/icu" revision="55ef72b24de1b9846d1e56b16aae1b6665c6796b" upstream="build-tools-release" />
 
   <project path="external/javapoet" name="platform/external/javapoet" revision="5556c020cb2d6c62b36abf4b3087a8765320b26a" upstream="build-tools-release" />
 
@@ -125,7 +127,7 @@
 
   <project path="external/jsr305" name="platform/external/jsr305" revision="e20bc30a4b1862f020a4a52f01784ce0872e465f" upstream="build-tools-release" />
 
-  <project path="external/kythe" name="platform/external/kythe" revision="61aaf8c668cf9d3888b8b0967f9ad4fcbc606596" upstream="build-tools-release" />
+  <project path="external/kythe" name="platform/external/kythe" revision="bf4c74e5dfd5d3eb6cd6ea7c173f68e457dfe803" upstream="build-tools-release" />
 
   <project path="external/libcap" name="platform/external/libcap" revision="ef4852c42681465f3c59512127dde932d65ab426" upstream="build-tools-release" />
 
@@ -141,47 +143,47 @@
 
   <project path="external/libunwind_llvm" name="platform/external/libunwind_llvm" revision="fee7d0130129f8598b917133c890da370a74c605" upstream="build-tools-release" />
 
-  <project path="external/llvm" name="platform/external/llvm" revision="1c9fd478ffbe25d432a352170ebe203d501ddcc3" upstream="build-tools-release" />
+  <project path="external/llvm" name="platform/external/llvm" revision="0424753d1b40f4a9ee1934df9d4b5598ff093857" upstream="build-tools-release" />
 
   <project path="external/lzma" name="platform/external/lzma" revision="8ca72da6c0c857e93aa9729df8781f3a70ac8e71" upstream="build-tools-release" />
 
-  <project path="external/musl" name="platform/external/musl" revision="888c383c04126a68da5e2581942eb5fc3be93cee" upstream="build-tools-release" />
+  <project path="external/musl" name="platform/external/musl" revision="19aff1bf4f49b352fd92723d91fc145e46b93b56" upstream="build-tools-release" />
 
   <project path="external/pcre" name="platform/external/pcre" revision="665bf251d7a4db0a9fe4c2093693bc039ad497a8" upstream="build-tools-release" />
 
-  <project path="external/protobuf" name="platform/external/protobuf" revision="6f801bdd80ab66b0728f99026a53c5867ec22dd9" upstream="build-tools-release" />
+  <project path="external/protobuf" name="platform/external/protobuf" revision="cbb4fe353c90d0998711cc51eea2abf3414b6dac" upstream="build-tools-release" />
 
   <project path="external/safe-iop" name="platform/external/safe-iop" revision="b805514f31a231a0e78a18f296c0454fcadead1a" upstream="build-tools-release" />
 
   <project path="external/selinux" name="platform/external/selinux" revision="2c3c47e81622f4af33a4c8180759c276563af9e7" upstream="build-tools-release" />
 
-  <project path="external/sqlite" name="platform/external/sqlite" revision="4656a13e1066a091f2837936bfb70c861fdd8c76" upstream="build-tools-release" />
+  <project path="external/sqlite" name="platform/external/sqlite" revision="b913f92f5a3e01047845ba0b87bfec92efe038e1" upstream="build-tools-release" />
 
   <project path="external/starlark-go" name="platform/external/starlark-go" revision="d2295c7d1097861c7ac8b8c678506299d0b2a7d8" upstream="build-tools-release" />
 
-  <project path="external/tinyxml2" name="platform/external/tinyxml2" revision="ae31fcd69460f3884e5212824e4d725946beff7d" upstream="build-tools-release" />
+  <project path="external/tinyxml2" name="platform/external/tinyxml2" revision="0115e2bd0afd421b93067c23739da584a4e2956e" upstream="build-tools-release" />
 
-  <project path="external/zlib" name="platform/external/zlib" revision="49da0138c9b97fbd064a9a1abddb515f74f35daf" upstream="build-tools-release" />
+  <project path="external/zlib" name="platform/external/zlib" revision="7c7ab1cda9e6760418523c48f1df13d059e6c5c7" upstream="build-tools-release" />
 
   <project path="external/zopfli" name="platform/external/zopfli" revision="553c25fd956818afbae5e5f90ce2ddaa8863293a" upstream="build-tools-release" />
 
-  <project path="system/core" name="platform/system/core" revision="9dd7c1aa7decfcc917b45daa3334e6b3fb48e1e5" upstream="build-tools-release" />
+  <project path="system/core" name="platform/system/core" revision="1380333ee6d7cf251f4a956c39e81d7104d6b9ec" upstream="build-tools-release" />
 
   <project path="system/libbase" name="platform/system/libbase" revision="6dcd935a987e850a5e18a287156e0d2c58ab88f6" upstream="build-tools-release" />
 
-  <project path="system/libhwbinder" name="platform/system/libhwbinder" revision="a3d92a9c09309842f9261e2c2c9482ff93bd474d" upstream="build-tools-release" />
+  <project path="system/libhwbinder" name="platform/system/libhwbinder" revision="c001b87769f4f366432d5e5d830e5fd4d039b2a0" upstream="build-tools-release" />
 
   <project path="system/libziparchive" name="platform/system/libziparchive" revision="b3c284d7c87fef9c5faa997e9f360c5987d26ecd" upstream="build-tools-release" />
 
-  <project path="system/logging" name="platform/system/logging" revision="9c640b1b3db62e014bd1671a77420b7769d61947" upstream="build-tools-release" />
+  <project path="system/logging" name="platform/system/logging" revision="4fca23aed40b2c14997ed88d238824ca5cebbdd1" upstream="build-tools-release" />
 
-  <project path="system/unwinding" name="platform/system/unwinding" revision="961df48b38574b7efb4caa518002b5ca7dd80484" upstream="build-tools-release" />
+  <project path="system/unwinding" name="platform/system/unwinding" revision="91ab76b86cf23f407d775ba34a9b485e0239abda" upstream="build-tools-release" />
 
-  <project path="system/tools/xsdc" name="platform/system/tools/xsdc" revision="e3062e3409d5c7deed8bfc4a126f04237f3000aa" upstream="build-tools-release" />
+  <project path="system/tools/xsdc" name="platform/system/tools/xsdc" revision="005fa424476f83f082b90f82ae9a9ac5dd670f47" upstream="build-tools-release" />
 
-  <project path="test/app_compat/csuite" name="platform/test/app_compat/csuite" revision="d8397dc93ac47bc55c7ff92b4a55e99975d1f273" upstream="build-tools-release" />
+  <project path="test/app_compat/csuite" name="platform/test/app_compat/csuite" revision="d3f80d5b5ba3ebc18849777e1e164cd8b3e3bcd7" upstream="build-tools-release" />
 
-  <project path="art" name="platform/art" revision="60c28ce31445e903126d54536b215493bd93b334" upstream="build-tools-release" />
+  <project path="art" name="platform/art" revision="44346d73805cb90e5f201bd774a8f0e20954a568" upstream="build-tools-release" />
 
   <project path="build/kati" name="platform/build/kati" revision="6ad4268491b968b4cb257aeeb8c6a605ea8af8bf" upstream="build-tools-release" />
 
@@ -207,21 +209,21 @@
 
   <project path="external/nsjail" name="platform/external/nsjail" revision="52fd46b555cb427199d5d44e49287151244a4cd8" upstream="build-tools-release" />
 
-  <project path="external/one-true-awk" name="platform/external/one-true-awk" revision="46caf5962d2b22bbbabb6798bb7146d78cde9bb1" upstream="build-tools-release" />
+  <project path="external/one-true-awk" name="platform/external/one-true-awk" revision="3adbd078a5bc1bc48ee9e08b18bdbdd1bcfcdc1c" upstream="build-tools-release" />
 
   <project path="external/openssl" name="platform/external/openssl" revision="fd366b99a2ddf516e8414e37ac57abe694693d51" upstream="build-tools-release" />
 
   <project path="external/python/cpython2" name="platform/external/python/cpython2" revision="75d5c7fdf5bd47b4d5ac854371ab8361f8d8b3b1" upstream="build-tools-release" />
 
-  <project path="external/python/cpython3" name="platform/external/python/cpython3" revision="155a1eac0346bfbb01f3859f361af21a5b3cd1cf" upstream="build-tools-release" />
+  <project path="external/python/cpython3" name="platform/external/python/cpython3" revision="59e203266f3e23bed36d19fed628d6a65c0e370a" upstream="build-tools-release" />
 
-  <project path="external/toybox" name="platform/external/toybox" revision="f374e7fb449d53fd58c96a8fba956fb46c7c95b5" upstream="build-tools-release" />
+  <project path="external/toybox" name="platform/external/toybox" revision="8f78407e8017c4e7738260582defc39eeb9dc8ed" upstream="build-tools-release" />
 
   <project path="external/turbine" name="platform/external/turbine" revision="2728649d357b2a1edffbc13f26b1be93149bf6f3" upstream="build-tools-release" />
 
-  <project path="system/tools/aidl" name="platform/system/tools/aidl" revision="af2fa103a4a15b1c32e3bb2fc72f7562460006b3" upstream="build-tools-release" />
+  <project path="system/tools/aidl" name="platform/system/tools/aidl" revision="b1dd52c46ee72d6f8d18d42d46294f675822b5db" upstream="build-tools-release" />
 
-  <project path="system/tools/hidl" name="platform/system/tools/hidl" revision="ba881acfb0f944d7800bdc8e104b49ccd9ae8059" upstream="build-tools-release" />
+  <project path="system/tools/hidl" name="platform/system/tools/hidl" revision="fb8ac04eb9b228eec8006e75eca966b09e18c07f" upstream="build-tools-release" />
 
   <project name="toolchain/go" revision="76a6577c129bd57bb4becec4ccfad3fb25e8e3cc" upstream="build-tools-release" />
 
