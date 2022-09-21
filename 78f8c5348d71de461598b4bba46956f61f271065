@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dbf16ba2_ce64e7ea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2022-09-21T16:15:55Z",
+      "side": 1,
+      "message": "I did notice the unrelated change but thought you wanted to include the refactoring as well.  Will call out in the future 😊",
+      "revId": "78f8c5348d71de461598b4bba46956f61f271065",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
