@@ -223,7 +223,7 @@ EOF
 
     # Copy arch-specific binaries
     mkdir -p ${SOONG_OUT}/dist/bin
-    cp ${binaries} ${SOONG_OUT}/dist/bin/
+    cp ${go_binaries} ${binaries} ${SOONG_OUT}/dist/bin/
     cp -R ${SOONG_HOST_OUT}/lib* ${SOONG_OUT}/dist/
 
     # Copy jars and wrappers
