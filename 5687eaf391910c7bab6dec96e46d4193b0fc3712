@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eb08b120_eceb58b3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-09-27T21:19:27Z",
+      "side": 1,
+      "message": "I moved some files around which requires some manual changes in aosp/2221692, this should be moved on top of that one.",
+      "revId": "5687eaf391910c7bab6dec96e46d4193b0fc3712",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
