@@ -50,6 +50,24 @@
       "message": "Includes the ninja change that multitree needs. thanks for beating me to the CL.",
       "revId": "60df6c313092f7c18e60833fe4a3261448d13c59",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1758b1e7_20388f0c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-09-30T18:16:51Z",
+      "side": 1,
+      "message": "if you have anyone on your team who\u0027ll be doing the \"early shift\" (APAC\u0027s monday), feel free to hit \"submit\". otherwise i\u0027ll wait for monday morning our time so i\u0027m around to deal with any breakages :-)",
+      "parentUuid": "3d9c5eef_c4b62bc5",
+      "revId": "60df6c313092f7c18e60833fe4a3261448d13c59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
