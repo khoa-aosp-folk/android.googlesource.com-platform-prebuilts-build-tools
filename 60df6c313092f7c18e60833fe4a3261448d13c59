@@ -68,6 +68,24 @@
       "parentUuid": "3d9c5eef_c4b62bc5",
       "revId": "60df6c313092f7c18e60833fe4a3261448d13c59",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ce2d63af_287a1884",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1337669
+      },
+      "writtenOn": "2022-10-03T08:48:04Z",
+      "side": 1,
+      "message": "played and found this failing test case:\n\n$ echo \u0027\\.zip\u0027 | ./toybox grep -F \u0027\\.zip\u0027\n\nso maybe refrain from submitting the new grep until this is fixed?",
+      "parentUuid": "7039f22a_6a1ec0ce",
+      "revId": "60df6c313092f7c18e60833fe4a3261448d13c59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
