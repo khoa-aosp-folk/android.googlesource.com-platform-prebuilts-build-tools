@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d2b1e1d_0fde0ca3",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1344584
+      },
+      "writtenOn": "2022-10-17T23:11:10Z",
+      "side": 1,
+      "message": "IMHO it\u0027s worth adding package_name: attribute to these modules.",
+      "revId": "45e2185cbc6bbc9936eea2a25479b99c77ad5c07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
