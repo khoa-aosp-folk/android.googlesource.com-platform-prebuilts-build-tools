@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5405caa_83778f48",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1514900
+      },
+      "writtenOn": "2022-10-31T07:17:56Z",
+      "side": 1,
+      "message": "Did you build this on your own machine? I thought you had to update https://cs.android.com/android/platform/superproject/+/master:prebuilts/build-tools/build-prebuilts.sh;l\u003d99;drc\u003d78f8c5348d71de461598b4bba46956f61f271065 and go through go/update-aosp-build-tools to add this binary.",
+      "revId": "c801e4cb04acf5c34edde3586e850e210f83bebe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
