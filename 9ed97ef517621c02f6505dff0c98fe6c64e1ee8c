@@ -34,6 +34,23 @@
       "parentUuid": "b2f65a1c_4b50b865",
       "revId": "9ed97ef517621c02f6505dff0c98fe6c64e1ee8c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c645519c_e13de56d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-11-01T23:31:57Z",
+      "side": 1,
+      "message": "kokoro rebuild",
+      "revId": "9ed97ef517621c02f6505dff0c98fe6c64e1ee8c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
