@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b2f65a1c_4b50b865",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1903830
+      },
+      "writtenOn": "2022-11-01T13:45:16Z",
+      "side": 1,
+      "message": "Will this allow me to resubmit my `toybox diff` change?\n\nIt occurred to me (after submitting and rolling back)...\"didn\u0027t we need to update prebuilts as well?\"",
+      "revId": "9ed97ef517621c02f6505dff0c98fe6c64e1ee8c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
