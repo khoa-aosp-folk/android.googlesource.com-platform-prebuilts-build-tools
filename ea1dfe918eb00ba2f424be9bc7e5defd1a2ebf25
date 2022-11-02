@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "551b1d60_b5cceac4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1344584
+      },
+      "writtenOn": "2022-11-02T02:35:29Z",
+      "side": 1,
+      "message": "This prebuilt tools update includes ckati change to trace only specific variables assignments (go/aog/2275968)",
+      "revId": "ea1dfe918eb00ba2f424be9bc7e5defd1a2ebf25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
