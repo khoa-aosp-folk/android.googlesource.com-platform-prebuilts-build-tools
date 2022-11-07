@@ -46,6 +46,23 @@
       },
       "revId": "d88f4fe71097c632a3ee890ad21f1b0318aac867",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b7155249_17e7a548",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2022-11-07T20:45:21Z",
+      "side": 1,
+      "message": "Weird how this got presubmit-verified+2 before, but is now getting a bunch of real failures. Putting this cl on hold till they\u0027re fixed...",
+      "revId": "d88f4fe71097c632a3ee890ad21f1b0318aac867",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
