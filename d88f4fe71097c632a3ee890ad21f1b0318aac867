@@ -22,6 +22,30 @@
       },
       "revId": "d88f4fe71097c632a3ee890ad21f1b0318aac867",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "acd70bff_3824db84",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2022-11-07T20:12:25Z",
+      "side": 1,
+      "message": "Documented in changes.md.\n\nDiscussed with Dan, he recommended emailing g/keystone-downstream-issues and https://groups.google.com/group/android-building, I\u0027ll do that after this cl is submitted.",
+      "parentUuid": "113105ee_d94852ec",
+      "range": {
+        "startLine": 7,
+        "startChar": 4,
+        "endLine": 7,
+        "endChar": 48
+      },
+      "revId": "d88f4fe71097c632a3ee890ad21f1b0318aac867",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
