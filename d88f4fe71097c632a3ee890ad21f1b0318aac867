@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "113105ee_d94852ec",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2022-11-07T17:48:43Z",
+      "side": 1,
+      "message": "Do we need to to send comms internally before we merge this change?\n\nI would also like to suggest documenting this in build/make/Changes.md",
+      "range": {
+        "startLine": 7,
+        "startChar": 4,
+        "endLine": 7,
+        "endChar": 48
+      },
+      "revId": "d88f4fe71097c632a3ee890ad21f1b0318aac867",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
