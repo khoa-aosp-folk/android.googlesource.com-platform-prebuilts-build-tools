@@ -35,14 +35,14 @@ struct romfs_super_block {
   __be32 word1;
   __be32 size;
   __be32 checksum;
-  char name[];
+  char name[0];
 };
 struct romfs_inode {
   __be32 next;
   __be32 spec;
   __be32 size;
   __be32 checksum;
-  char name[];
+  char name[0];
 };
 #define ROMFH_TYPE 7
 #define ROMFH_HRD 0
