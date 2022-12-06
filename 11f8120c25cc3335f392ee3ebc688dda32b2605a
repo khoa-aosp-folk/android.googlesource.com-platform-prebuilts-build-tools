@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5e7ed16a_708b2aa3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1887575
+      },
+      "writtenOn": "2022-12-06T20:45:35Z",
+      "side": 1,
+      "message": "`extract_linker` is a `blueprint_go_binary` which we need to alias from a prebuilt, as we don\u0027t yet support `go_binary` but `extract_linker` is still necessary for e.g. `host_bionic_linker_asm`",
+      "revId": "11f8120c25cc3335f392ee3ebc688dda32b2605a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
