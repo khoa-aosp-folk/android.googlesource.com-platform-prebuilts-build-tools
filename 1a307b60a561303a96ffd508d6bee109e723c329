@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "64777632_58f649ed",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2022-12-07T23:43:17Z",
+      "side": 1,
+      "message": "Runs of build_test on internal master:\n\nhttps://android-build.googleplex.com/builds/abtd/run/L58900000957662781",
+      "revId": "1a307b60a561303a96ffd508d6bee109e723c329",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
