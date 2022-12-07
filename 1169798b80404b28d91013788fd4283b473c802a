@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d53c111_751a9298",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1887575
+      },
+      "writtenOn": "2022-12-07T02:13:11Z",
+      "side": 1,
+      "message": "Updating build-tools to include `extract_linker`, so Bazel can bypass needing to support `go_binary` yet.",
+      "revId": "1169798b80404b28d91013788fd4283b473c802a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
