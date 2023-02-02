@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eac5dff0_22699947",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-02-02T21:25:08Z",
+      "side": 1,
+      "message": "(for `tar --sort\u003dname` for the kernel folks...)",
+      "revId": "673c20b524a83b662d8c1057fd3eec8fd0f93f9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
