@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b3eefa3_235b8f01",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2023-02-06T22:03:45Z",
+      "side": 1,
+      "message": "Spandan (who has been reviewing other python3 stuff for me) is OOO, do you mind taking a look Wei? This is a resubmission after this was submitted and reverted before due to breakages, but the issues from last time have been fixed.\n\nI think it\u0027s still reasonably likely this cl causes breakages + a revert, but I think that\u0027s fine, and one of the only way to expose python 2 usages.",
+      "revId": "8656a2757574ae61241dd76da0f5f4a3523d8197",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
