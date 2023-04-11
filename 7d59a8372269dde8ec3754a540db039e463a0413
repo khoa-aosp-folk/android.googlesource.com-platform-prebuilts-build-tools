@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1266914c_cdec5516",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2023-04-11T18:01:09Z",
+      "side": 1,
+      "message": "This conflicts with aosp/2529410, but +2 for after the resolution.",
+      "revId": "7d59a8372269dde8ec3754a540db039e463a0413",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
