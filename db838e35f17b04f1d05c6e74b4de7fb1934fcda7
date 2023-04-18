@@ -16,6 +16,24 @@
       "message": "I don\u0027t see the `file` executable in here.",
       "revId": "db838e35f17b04f1d05c6e74b4de7fb1934fcda7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2e50475e_76c69477",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-04-18T21:28:35Z",
+      "side": 1,
+      "message": "there is no executable. this gets you a new enough toybox. we (manually) add the symlink (separately).",
+      "parentUuid": "a3ee0880_404bcb58",
+      "revId": "db838e35f17b04f1d05c6e74b4de7fb1934fcda7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
