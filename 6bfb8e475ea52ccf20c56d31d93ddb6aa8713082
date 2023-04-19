@@ -22,6 +22,30 @@
       },
       "revId": "6bfb8e475ea52ccf20c56d31d93ddb6aa8713082",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ce608d25_3e354f9c",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2023-04-19T02:46:43Z",
+      "side": 1,
+      "message": "There isn\u0027t really a need for these until we have arm64 build hosts, and once we have those its easy to compile them natively.\n\nI\u0027ve also considered moving the go rules into Soong now that Soong and Blueprint are tightly coupled, which would remove a bunch of hacks around Go tools.  It should then be easy to add cross-compilation too.",
+      "parentUuid": "c84689b7_75a6b8b7",
+      "range": {
+        "startLine": 199,
+        "startChar": 52,
+        "endLine": 200,
+        "endChar": 74
+      },
+      "revId": "6bfb8e475ea52ccf20c56d31d93ddb6aa8713082",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
