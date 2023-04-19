@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c84689b7_75a6b8b7",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2023-04-19T02:28:06Z",
+      "side": 1,
+      "message": "I do wonder if we should move away from Android.bp for these, as it\u0027s actually really easy to cross-compile Go with the standard Go tools (using something like https://android-review.git.corp.google.com/c/platform/build/soong/+/2492735/3/scripts/microfactory.bash is doing)\n\nThough eventually we\u0027ll need SBOM/etc functionality for all of these outputs, where Bazel would make more sense.",
+      "range": {
+        "startLine": 199,
+        "startChar": 52,
+        "endLine": 200,
+        "endChar": 74
+      },
+      "revId": "6bfb8e475ea52ccf20c56d31d93ddb6aa8713082",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
