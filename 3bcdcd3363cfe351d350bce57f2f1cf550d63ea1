@@ -34,6 +34,23 @@
       "parentUuid": "58e32bcb_a2c0c6d5",
       "revId": "3bcdcd3363cfe351d350bce57f2f1cf550d63ea1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6465f042_e7e579fc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1903830
+      },
+      "writtenOn": "2023-04-24T18:28:36Z",
+      "side": 1,
+      "message": "tr is still in the \"pending\" directory.",
+      "revId": "3bcdcd3363cfe351d350bce57f2f1cf550d63ea1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
