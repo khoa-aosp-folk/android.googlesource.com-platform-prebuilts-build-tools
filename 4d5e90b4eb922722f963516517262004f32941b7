@@ -33,6 +33,23 @@
       "message": "The failing test passed in https://android-build.googleplex.com/builds/abtd/run/L30300000960154998 and the the page has the test marked as flaky so let\u0027s give it another try.",
       "revId": "4d5e90b4eb922722f963516517262004f32941b7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed2b83a2_78ed543e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2023-04-25T21:26:36Z",
+      "side": 1,
+      "message": "Most of these tests passed on attempts 1-3 and failed on attempt 4, which seems to indicate a device/infra error.",
+      "revId": "4d5e90b4eb922722f963516517262004f32941b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
