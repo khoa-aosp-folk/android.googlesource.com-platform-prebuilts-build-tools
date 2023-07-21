@@ -16,6 +16,24 @@
       "message": "can we delete the actual binaries in the same cl? It seems weird to non-atomically delete them from the build script but not the results.",
       "revId": "f81a14c10e8077791d1bc10ea965910228cdde5f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "408a3160_f40bfac8",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2023-07-21T18:10:09Z",
+      "side": 0,
+      "message": "Good point, I have updated the CL to delete the binaries as well.",
+      "parentUuid": "3a97b50a_600bf6fe",
+      "revId": "f81a14c10e8077791d1bc10ea965910228cdde5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
