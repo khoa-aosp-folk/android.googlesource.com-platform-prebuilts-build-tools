@@ -34,6 +34,24 @@
       "parentUuid": "51df9114_883ec86b",
       "revId": "f4860837e5896f36b85c54227c83cc70dba57ee8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "40801f5f_1d3fd1e5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2023-08-24T23:38:24Z",
+      "side": 1,
+      "message": "Backported the trivial upstream nanopb changes in aosp/2726973 since it looks like the upgrade may be messy",
+      "parentUuid": "a3cce04b_48d42d76",
+      "revId": "f4860837e5896f36b85c54227c83cc70dba57ee8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
