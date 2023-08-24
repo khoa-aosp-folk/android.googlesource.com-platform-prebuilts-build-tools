@@ -16,6 +16,24 @@
       "message": "Thanks for doing this.",
       "revId": "f4860837e5896f36b85c54227c83cc70dba57ee8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a3cce04b_48d42d76",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2023-08-24T23:28:33Z",
+      "side": 1,
+      "message": "No problem. Based on the early presubmit results, we\u0027re not done fixing things yet...\n\nnanopb_generator.py has bad `open()` options that were fixed upstream in  https://github.com/nanopb/nanopb/commit/d2068ad9094ed5e249141056ba34e0a7d994ef50 but we\u0027ve been staying on the maintenance branch apparently (0.3 vs 0.4)",
+      "parentUuid": "51df9114_883ec86b",
+      "revId": "f4860837e5896f36b85c54227c83cc70dba57ee8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
