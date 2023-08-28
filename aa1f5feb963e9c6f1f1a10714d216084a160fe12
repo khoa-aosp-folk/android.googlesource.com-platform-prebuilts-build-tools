@@ -16,6 +16,24 @@
       "message": "Does not appear to solve issue when generating DDK makefiles. Still investigating.",
       "revId": "aa1f5feb963e9c6f1f1a10714d216084a160fe12",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1c909d2a_bd8b5b8c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2023-08-28T23:36:39Z",
+      "side": 1,
+      "message": "Indeed, this fails. See my minimal repro here: https://github.com/bazelbuild/bazel/issues/19355#issuecomment-1696563300",
+      "parentUuid": "060ae806_4b887386",
+      "revId": "aa1f5feb963e9c6f1f1a10714d216084a160fe12",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
