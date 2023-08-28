@@ -23,6 +23,7 @@ py_runtime(
     name = "python3",
     files = ["linux-x86/bin/py3-cmd"],
     interpreter = "linux-x86/bin/py3-cmd",
+    stub_shebang = "#!{}/linux-x86/bin/py3-cmd".format(package_name()),
     python_version = "PY3",
 )
 
