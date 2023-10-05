@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "071c46ee_7c31780d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-10-05T22:27:36Z",
+      "side": 1,
+      "message": "interesting...\n```\nawk: regular expression too big: out of space in set_gototab...\n```\ni did try to update one-true-awk today after seeing they fixed a few bugs since our last update. i\u0027ll try again now +sadafebrahimi\u0027s reverted her switch to the new METADATA format (which other parts of the org aren\u0027t yet ready for).",
+      "revId": "3b30e0fd21cbda449df91ed670ff53999daa0e2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
