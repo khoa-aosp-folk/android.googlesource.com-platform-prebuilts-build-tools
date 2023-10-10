@@ -33,6 +33,24 @@
       "message": "Just FYI we already have support for building soong_zip from source in bazel. But I assume kleaf doesn\u0027t have bp2build set up.",
       "revId": "9ea15c97d44ecb26b13d279f3f53df7dbccd8148",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "52df26a7_52ab1791",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2023-10-10T22:11:35Z",
+      "side": 1,
+      "message": "That is the case indeed. There\u0027s no soong in kernel.",
+      "parentUuid": "5a29a662_0e6cc1d4",
+      "revId": "9ea15c97d44ecb26b13d279f3f53df7dbccd8148",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
