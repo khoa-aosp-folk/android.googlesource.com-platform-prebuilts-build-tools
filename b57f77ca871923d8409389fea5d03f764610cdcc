@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6a72497_13b33965",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-10-11T00:00:08Z",
+      "side": 1,
+      "message": "(my current plan is to remove the one-true-awk binaries from here and -- assuming we don\u0027t have any toybox issues! -- get this in to unblock elsk. that gives another day for a one-true-awk fix or, more realistically i fear, another day for me to continue to \"um and ah\" about whether to do my \"slow but stupid\" expansion of the table to cover all unicode code points or to go with the OpenBSD fix which upstream claims is wrong [even though it demonstrably does fix our problem] but doesn\u0027t give a counterexample to demonstrate that it is indeed wrong. annoyingly i didn\u0027t actually kick off a presubmit run at 13:38 when i thought i had :-( )",
+      "revId": "b57f77ca871923d8409389fea5d03f764610cdcc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
