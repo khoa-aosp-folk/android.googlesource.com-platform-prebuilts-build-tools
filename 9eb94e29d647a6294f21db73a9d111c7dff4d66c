@@ -16,6 +16,23 @@
       "message": "Please also chery pick aosp/2786971",
       "revId": "9eb94e29d647a6294f21db73a9d111c7dff4d66c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f95e383_6df5b994",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2023-10-20T17:54:10Z",
+      "side": 1,
+      "message": "Can you cp the follow up change as well?",
+      "revId": "9eb94e29d647a6294f21db73a9d111c7dff4d66c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
