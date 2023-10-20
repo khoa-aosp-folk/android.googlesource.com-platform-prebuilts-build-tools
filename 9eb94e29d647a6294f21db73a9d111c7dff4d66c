@@ -69,6 +69,24 @@
       "parentUuid": "7a3c0a4e_016e4534",
       "revId": "9eb94e29d647a6294f21db73a9d111c7dff4d66c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c93b87f_7a5ff201",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2023-10-20T17:56:59Z",
+      "side": 1,
+      "message": "Ah never mind, it will require the https://android-review.git.corp.google.com/q/topic:%22move-platform-constraints%22 topic.\n\nBut please update the commit message",
+      "parentUuid": "148e4076_477946ff",
+      "revId": "9eb94e29d647a6294f21db73a9d111c7dff4d66c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
