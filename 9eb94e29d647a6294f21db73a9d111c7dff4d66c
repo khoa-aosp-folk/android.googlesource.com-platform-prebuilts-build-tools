@@ -51,6 +51,24 @@
       "parentUuid": "6f95e383_6df5b994",
       "revId": "9eb94e29d647a6294f21db73a9d111c7dff4d66c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "148e4076_477946ff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2023-10-20T17:55:28Z",
+      "side": 1,
+      "message": "(that is, cp CL:2786971 too)",
+      "parentUuid": "7a3c0a4e_016e4534",
+      "revId": "9eb94e29d647a6294f21db73a9d111c7dff4d66c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
