@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "97554ce9_038f81e9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-11-01T23:49:38Z",
+      "side": 1,
+      "message": "something weird happened here! does a build config need repair after the recent changes?",
+      "revId": "7a54f4ab31bc4af5db1d5a48c4a76647c75aa976",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
