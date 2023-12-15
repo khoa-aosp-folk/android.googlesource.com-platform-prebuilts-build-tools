@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "246f8cea_ead4a063",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2023-12-15T18:12:09Z",
+      "side": 1,
+      "message": "I think you\u0027re missing `GOPROXY\u003doff`, which may help your network problems. I\u0027m pretty sure https://googleplex-android.googlesource.com/tools/buildbot/+/buildbot-dev/build/build_go.sh builds using go workspaces without the network, and that\u0027s the main difference.\n\nThough a network jail is still probably a good idea.",
+      "revId": "73f8d844fafaff66594acc801eee7c42673b4397",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
