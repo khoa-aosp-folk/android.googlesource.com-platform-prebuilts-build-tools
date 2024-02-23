@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "96402164_bd076cb4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010672
+      },
+      "writtenOn": "2024-02-23T22:21:11Z",
+      "side": 1,
+      "message": "See internal gerrit 26228796 for context and previous review.",
+      "revId": "99e91386fca4ee44ab604259f59f269a0917fb71",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
