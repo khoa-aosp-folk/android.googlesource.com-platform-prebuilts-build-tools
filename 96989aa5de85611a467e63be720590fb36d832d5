@@ -16,6 +16,23 @@
       "message": "(this is the opposite cl for getopt :-) )",
       "revId": "96989aa5de85611a467e63be720590fb36d832d5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c2cfec2_e177d6c4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-03-21T00:48:46Z",
+      "side": 1,
+      "message": "(sounds like ccross favors the safe route of keeping getopt available. should i merge this first, or put the two changes in a topic?)",
+      "revId": "96989aa5de85611a467e63be720590fb36d832d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
