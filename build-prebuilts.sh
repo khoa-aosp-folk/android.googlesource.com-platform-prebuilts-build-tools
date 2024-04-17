@@ -106,6 +106,7 @@ EOF
     fi
     SOONG_GO_BINARIES=(
         bpfmt
+        build-flag
         go_extractor
         merge_zips
         soong_zip
