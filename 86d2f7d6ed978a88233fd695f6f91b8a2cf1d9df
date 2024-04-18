@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fded34ae_49a61b8e",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1000701
+      },
+      "writtenOn": "2024-04-18T23:00:46Z",
+      "side": 1,
+      "message": "Don\u0027t make this a prebuilt. Do it like adb and aidl where you have to build it first.",
+      "revId": "86d2f7d6ed978a88233fd695f6f91b8a2cf1d9df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
