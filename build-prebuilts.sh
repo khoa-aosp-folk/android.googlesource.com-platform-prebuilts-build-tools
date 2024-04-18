@@ -201,6 +201,10 @@ EOF
 
         musl_arm_sysroot="${SOONG_OUT}/.intermediates/external/musl/libc_musl_sysroot/linux_musl_arm/gen/libc_musl_sysroot.zip"
         musl_arm64_sysroot="${SOONG_OUT}/.intermediates/external/musl/libc_musl_sysroot/linux_musl_arm64/gen/libc_musl_sysroot.zip"
+    elif [[ ${OS} = darwin ]]; then
+        darwin_cross_binaries=(py3-cmd py3-launcher64 py3-launcher-autorun-static64)
+        SOONG_HOST_ARM_OUT=${OUT_DIR}/soong/host/darwin-arm64
+        cross_binaries="${darwin_cross_binaries[@]/#/${SOONG_HOST_ARM_OUT}/bin/}"
     fi
 
     # Build everything
@@ -235,7 +239,7 @@ EOF
     cp -R ${SOONG_HOST_OUT}/lib* ${SOONG_OUT}/dist/
 
     # Copy cross-compiled binaries
-    if [[ ${use_musl} = "true" ]]; then
+    if [[ -n "${cross_binaries}" ]]; then
         mkdir -p ${SOONG_OUT}/dist-arm64/bin
         cp ${cross_binaries} ${SOONG_OUT}/dist-arm64/bin/
         cp -R ${SOONG_HOST_ARM_OUT}/lib* ${SOONG_OUT}/dist-arm64/
@@ -308,7 +312,7 @@ EOF
         zip -qryX build-prebuilts.zip *
     )
 
-    if [[ ${use_musl} = "true" ]]; then
+    if [[ -n "${cross_binaries}" ]]; then
         # Package cross-compiled prebuilts
         (
             cd ${SOONG_OUT}/dist-arm64
@@ -357,9 +361,11 @@ if [ -n "${DIST_DIR}" ]; then
         cp ${SOONG_OUT}/dist/build-prebuilts.zip ${DIST_DIR}/
         cp ${SOONG_OUT}/dist-common/build-common-prebuilts.zip ${DIST_DIR}/
         cp ${SOONG_OUT}/docs/*.html ${DIST_DIR}/
-        if [ ${use_musl} = "true" ]; then
-            cp ${SOONG_OUT}/dist-arm64/build-arm64-prebuilts.zip ${DIST_DIR}/
 
+        if [[ -n "${cross_binaries}" ]]; then
+            cp ${SOONG_OUT}/dist-arm64/build-arm64-prebuilts.zip ${DIST_DIR}/
+        fi
+        if [ ${use_musl} = "true" ]; then
             cp ${SOONG_OUT}/musl-sysroot-x86_64-unknown-linux-musl.zip ${DIST_DIR}/
             cp ${SOONG_OUT}/musl-sysroot-i686-unknown-linux-musl.zip ${DIST_DIR}/
             cp ${SOONG_OUT}/musl-sysroot-arm-unknown-linux-musleabihf.zip ${DIST_DIR}/
