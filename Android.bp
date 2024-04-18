@@ -186,6 +186,10 @@ cpython3_cc_prebuilt_binary {
         darwin_x86_64: {
             srcs: ["darwin-x86/bin/py3-launcher64"],
         },
+        darwin_arm64: {
+            // The darwin-x86 folder actually contains universal binaries that have both x86 and arm code
+            srcs: ["darwin-x86/bin/py3-launcher64"],
+        },
     },
 
     // Use the prebuilts for most branches
@@ -238,6 +242,10 @@ cpython3_cc_prebuilt_binary {
             srcs: ["linux_musl-x86/bin/py3-launcher-autorun64"]
         },
         darwin_x86_64: {
+            srcs: ["darwin-x86/bin/py3-launcher-autorun64"],
+        },
+        darwin_arm64: {
+            // The darwin-x86 folder actually contains universal binaries that have both x86 and arm code
             srcs: ["darwin-x86/bin/py3-launcher-autorun64"],
         },
     },
