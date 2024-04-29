@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "21b4d9f4_4f7b57dd",
+        "filename": "tool_event_logger/README",
+        "patchSetId": 4
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000701
+      },
+      "writtenOn": "2024-04-29T18:29:48Z",
+      "side": 1,
+      "message": "This is not okay. All prebuilts should come from CI.  Probably best to add it to the script described here: https://g3doc.corp.google.com/company/teams/android-build-system-team/team/update-prebuilts.md?cl\u003dhead",
+      "range": {
+        "startLine": 8,
+        "startChar": 76,
+        "endLine": 10,
+        "endChar": 43
+      },
+      "revId": "53343ef1bff9a8a5a904ade0a5be2670b5fb171c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
