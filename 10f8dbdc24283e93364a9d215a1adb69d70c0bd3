@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e167828c_2fd5a8c3",
+        "filename": "darwin-x86/bin/n2",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2024-05-23T22:52:55Z",
+      "side": 1,
+      "message": "Why are n2 and tool_event_logger being deleted? I still see n2 on the latest build on ab/build-tools, but not in your release build.",
+      "revId": "10f8dbdc24283e93364a9d215a1adb69d70c0bd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
