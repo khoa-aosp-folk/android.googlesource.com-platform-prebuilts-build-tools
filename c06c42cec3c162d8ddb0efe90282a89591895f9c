@@ -22,6 +22,30 @@
       },
       "revId": "c06c42cec3c162d8ddb0efe90282a89591895f9c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f32680ef_be66a6c9",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2024-06-10T19:17:32Z",
+      "side": 1,
+      "message": "I did see that, but I figured it was better to just have the `timeout` command ensure the exit code was non-zero.",
+      "parentUuid": "740c90e6_8f75970a",
+      "range": {
+        "startLine": 230,
+        "startChar": 4,
+        "endLine": 230,
+        "endChar": 11
+      },
+      "revId": "c06c42cec3c162d8ddb0efe90282a89591895f9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
