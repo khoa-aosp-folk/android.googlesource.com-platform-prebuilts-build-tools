@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "740c90e6_8f75970a",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2024-06-10T19:16:26Z",
+      "side": 1,
+      "message": "nit: Add `--preserve-status` as well?",
+      "range": {
+        "startLine": 230,
+        "startChar": 4,
+        "endLine": 230,
+        "endChar": 11
+      },
+      "revId": "c06c42cec3c162d8ddb0efe90282a89591895f9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
