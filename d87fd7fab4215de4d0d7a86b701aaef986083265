@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c9e3c56a_72e4ea82",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2024-06-14T20:19:03Z",
+      "side": 1,
+      "message": "Can this have an affect on the resources of other processes running on CI? If so, can we set a lower threshold?",
+      "range": {
+        "startLine": 231,
+        "startChar": 14,
+        "endLine": 231,
+        "endChar": 23
+      },
+      "revId": "d87fd7fab4215de4d0d7a86b701aaef986083265",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
