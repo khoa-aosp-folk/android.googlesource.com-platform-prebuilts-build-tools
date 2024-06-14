@@ -22,6 +22,30 @@
       },
       "revId": "d87fd7fab4215de4d0d7a86b701aaef986083265",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "85f5a22a_12addcae",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2024-06-14T20:25:02Z",
+      "side": 1,
+      "message": "It only applies for the current terminal / bash script, and also only controls core files, which there should be very few of in the first place.",
+      "parentUuid": "c9e3c56a_72e4ea82",
+      "range": {
+        "startLine": 231,
+        "startChar": 14,
+        "endLine": 231,
+        "endChar": 23
+      },
+      "revId": "d87fd7fab4215de4d0d7a86b701aaef986083265",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
