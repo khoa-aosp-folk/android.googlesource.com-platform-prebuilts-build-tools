@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cee49f5f_946d9caf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1390451
+      },
+      "writtenOn": "2024-06-17T10:44:46Z",
+      "side": 1,
+      "message": "Note: it\u0027s fine that ktfmt becomes non executable again since we are now using the bash wrapper introduced in ag/27813255.",
+      "revId": "a435bee8ce2033711fd80325cacfdf8ccbea62e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
