@@ -22,6 +22,30 @@
       },
       "revId": "a21d38f00d68a6b563758967c4dd951c9c7f9f1e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3330bbf5_8fbdaf0c",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2024-06-18T21:15:28Z",
+      "side": 1,
+      "message": "There\u0027s an else clause that runs the tests without it. I didn\u0027t make a common `N2_ENV_EXTRA_ARGS` variable because that didn\u0027t seem to work when I tried it:\n\n```\n$ export TEST_EXTRA_ARGS\u003d\"FOO\u003dbar BAZ\u003dqux\"\n$ ${TEST_EXTRA_ARGS} echo $FOO\nCommand FOO\u003dbar not found\n```",
+      "parentUuid": "0d0acb4a_4adcd05b",
+      "range": {
+        "startLine": 233,
+        "startChar": 10,
+        "endLine": 233,
+        "endChar": 49
+      },
+      "revId": "a21d38f00d68a6b563758967c4dd951c9c7f9f1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
