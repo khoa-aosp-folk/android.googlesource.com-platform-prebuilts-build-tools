@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d0acb4a_4adcd05b",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2024-06-18T21:13:50Z",
+      "side": 1,
+      "message": "fyi: the tests will be skipped if this file does not exist.",
+      "range": {
+        "startLine": 233,
+        "startChar": 10,
+        "endLine": 233,
+        "endChar": 49
+      },
+      "revId": "a21d38f00d68a6b563758967c4dd951c9c7f9f1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
