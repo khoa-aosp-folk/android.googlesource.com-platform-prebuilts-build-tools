@@ -230,7 +230,12 @@ EOF
     # attempting to debug a test flake
     ulimit -c unlimited
     timeout -v -k 10 300 ${SOONG_HOST_OUT}/nativetest64/n2_unit_tests/n2_unit_tests
-    N2_PATH=${SOONG_HOST_OUT}/bin/n2 timeout -v -k 10 300 ${SOONG_HOST_OUT}/nativetest64/n2_e2e_tests/n2_e2e_tests --nocapture --test-threads 1
+    if [[ -f /lib/x86_64-linux-gnu/libSegFault.so ]]; then
+        LD_PRELOAD=/lib/x86_64-linux-gnu/libSegFault.so SEGFAULT_USE_ALTSTACK=1 N2_PATH=${SOONG_HOST_OUT}/bin/n2 timeout -v -k 10 300 ${SOONG_HOST_OUT}/nativetest64/n2_e2e_tests/n2_e2e_tests --nocapture --test-threads 1
+    else
+        N2_PATH=${SOONG_HOST_OUT}/bin/n2 timeout -v -k 10 300 ${SOONG_HOST_OUT}/nativetest64/n2_e2e_tests/n2_e2e_tests --nocapture --test-threads 1
+    fi
+
 
     # Run ckati tests
     ${SOONG_HOST_OUT}/nativetest64/ckati_test/find_test
