@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "93107993_275abc29",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2024-06-18T21:07:23Z",
+      "side": 1,
+      "message": "Are these for debugging `n2_e2e_tests`? If it is, can we instead do something like\n```\nif [[ -f /lib/x86_64-linux-gnu/libSegFault.so ]]; then\n      N2_ENV_EXTRA_ARGS\u003d\"LD_PRELOAD\u003d/lib/x86_64-linux-gnu/libSegFault.so SEGFAULT_USE_ALTSTACK\u003d1\"\nfi\n\nN2_PATH\u003d${SOONG_HOST_OUT}/bin/n2 ${N2_ENV_EXTRA_ARGS} timeout -v -k 10 300 ${SOONG_HOST_OUT}/nativetest64/n2_e2e_tests/n2_e2e_tests --nocapture --test-threads 1\n```\n\nThis will keep it scoped to `n2_e2e_tests`.",
+      "range": {
+        "startLine": 233,
+        "startChar": 6,
+        "endLine": 234,
+        "endChar": 36
+      },
+      "revId": "5044d6b03544e5625da41cdcf6cc26e6d717c347",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
