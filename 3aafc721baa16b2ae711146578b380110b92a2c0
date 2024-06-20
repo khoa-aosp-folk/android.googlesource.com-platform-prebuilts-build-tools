@@ -22,6 +22,30 @@
       },
       "revId": "3aafc721baa16b2ae711146578b380110b92a2c0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6bc7943f_3ba19eed",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2024-06-20T21:30:26Z",
+      "side": 1,
+      "message": "I figured the timeout could stay just in case we ever run into a similar issue again.",
+      "parentUuid": "21780a82_2eb65a9f",
+      "range": {
+        "startLine": 231,
+        "startChar": 37,
+        "endLine": 231,
+        "endChar": 57
+      },
+      "revId": "3aafc721baa16b2ae711146578b380110b92a2c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
