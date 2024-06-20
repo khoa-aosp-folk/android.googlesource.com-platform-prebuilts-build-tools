@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "21780a82_2eb65a9f",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2024-06-20T21:29:00Z",
+      "side": 1,
+      "message": "nit: remove the timeout as well?",
+      "range": {
+        "startLine": 231,
+        "startChar": 37,
+        "endLine": 231,
+        "endChar": 57
+      },
+      "revId": "3aafc721baa16b2ae711146578b380110b92a2c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
