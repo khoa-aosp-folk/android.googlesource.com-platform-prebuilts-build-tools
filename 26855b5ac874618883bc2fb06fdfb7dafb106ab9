@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f625642e_ac9d4f34",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-07-26T03:53:43Z",
+      "side": 1,
+      "message": "There is an infinite loop running the new create_minidebuginfo, but it looks like it\u0027s a bug in the ART readelf code. Looking at this now.",
+      "revId": "26855b5ac874618883bc2fb06fdfb7dafb106ab9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
