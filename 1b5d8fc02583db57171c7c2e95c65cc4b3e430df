@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f840e50e_97d28d18",
+        "filename": "prebuilt_tool.bzl",
+        "patchSetId": 5
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2024-08-02T23:32:49Z",
+      "side": 1,
+      "message": "Should use \n\n```\nload(\"@bazel_skylib//rules:native_binary.bzl\", \"native_binary\")\n```",
+      "revId": "1b5d8fc02583db57171c7c2e95c65cc4b3e430df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
