@@ -22,6 +22,30 @@
       },
       "revId": "2d3f2dd13b7023be818c623dfc43e32d04387ea4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "22ab9dcc_e5e4aa1d",
+        "filename": "BUILD.bazel",
+        "patchSetId": 6
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2024-08-02T18:54:30Z",
+      "side": 1,
+      "message": "By doing `name \u003d \"awk\"`:\n\n- The generated file is named `awk` (because it is a sh_binary) and you can rely on this fact. (Though in doesn\u0027t matter in this case, because unlike toybox etc., $0 doesn\u0027t matter).\n- We hide the implementation detail that awk is implemented by this one-true-awk binary. I think it is an implementation detail because we could technically swap it out with some other awk implementation.",
+      "parentUuid": "07d99aaa_951221f3",
+      "range": {
+        "startLine": 51,
+        "startChar": 4,
+        "endLine": 51,
+        "endChar": 5
+      },
+      "revId": "2d3f2dd13b7023be818c623dfc43e32d04387ea4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
