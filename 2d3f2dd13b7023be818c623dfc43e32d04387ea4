@@ -46,6 +46,30 @@
       },
       "revId": "2d3f2dd13b7023be818c623dfc43e32d04387ea4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b063b742_b2bc3b18",
+        "filename": "BUILD.bazel",
+        "patchSetId": 6
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2024-08-02T20:30:54Z",
+      "side": 1,
+      "message": "technically I should do the same with ziptool (I should expose zcat and unzip instead), but I\u0027m too lazy to do it... Maybe next round.",
+      "parentUuid": "22ab9dcc_e5e4aa1d",
+      "range": {
+        "startLine": 51,
+        "startChar": 4,
+        "endLine": 51,
+        "endChar": 5
+      },
+      "revId": "2d3f2dd13b7023be818c623dfc43e32d04387ea4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
