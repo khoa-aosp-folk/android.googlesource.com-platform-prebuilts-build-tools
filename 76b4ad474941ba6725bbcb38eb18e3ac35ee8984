@@ -22,6 +22,30 @@
       },
       "revId": "76b4ad474941ba6725bbcb38eb18e3ac35ee8984",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b940b7fa_b609de94",
+        "filename": "BUILD.bazel",
+        "patchSetId": 6
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2024-08-02T20:28:50Z",
+      "side": 1,
+      "message": "ack. We\u0027ll remove it soon",
+      "parentUuid": "702c15ef_cace8266",
+      "range": {
+        "startLine": 3,
+        "startChar": 63,
+        "endLine": 3,
+        "endChar": 64
+      },
+      "revId": "76b4ad474941ba6725bbcb38eb18e3ac35ee8984",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
