@@ -70,6 +70,23 @@
       },
       "revId": "2d3f2dd13b7023be818c623dfc43e32d04387ea4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b9cd516f_b92fc715",
+        "filename": "prebuilt_tool.bzl",
+        "patchSetId": 6
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2024-08-02T23:33:25Z",
+      "side": 1,
+      "message": "Should use\n\n```\nload(\"@bazel_skylib//rules:native_binary.bzl\", \"native_binary\")\n```\nThat produces a single file.",
+      "revId": "2d3f2dd13b7023be818c623dfc43e32d04387ea4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
