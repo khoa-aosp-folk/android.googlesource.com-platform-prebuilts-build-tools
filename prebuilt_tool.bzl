@@ -36,12 +36,16 @@ def prebuilt_tool(
         srcs = select({
             "@platforms//os:macos": ["darwin-x86/bin/" + actual],
             "@platforms//os:linux": ["linux-x86/bin/" + actual],
+            "//build/bazel_common_rules/platforms/os_arch:linux_glibc_x86": ["linux-x86/bin/" + actual],
+            "//build/bazel_common_rules/platforms/os_arch:linux_glibc_x86_64": ["linux-x86/bin/" + actual],
             "//build/bazel_common_rules/platforms/os_arch:linux_musl_x86": ["linux_musl-x86/bin/" + actual],
             "//build/bazel_common_rules/platforms/os_arch:linux_musl_x86_64": ["linux_musl-x86/bin/" + actual],
         }),
         target_compatible_with = select({
             "@platforms//os:macos": [],
             "@platforms//os:linux": [],
+            "//build/bazel_common_rules/platforms/os_arch:linux_glibc_x86": [],
+            "//build/bazel_common_rules/platforms/os_arch:linux_glibc_x86_64": [],
             "//build/bazel_common_rules/platforms/os_arch:linux_musl_x86": [],
             "//build/bazel_common_rules/platforms/os_arch:linux_musl_x86_64": [],
             "//conditions:default": ["@platforms//:incompatible"],
