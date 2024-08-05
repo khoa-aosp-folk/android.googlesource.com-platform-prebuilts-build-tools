@@ -14,6 +14,8 @@
 
 """Declares a tool that fits multiple platforms/config settings."""
 
+load("@bazel_skylib//rules:native_binary.bzl", "native_binary")
+
 visibility("private")
 
 def prebuilt_tool(
@@ -31,7 +33,7 @@ def prebuilt_tool(
     if actual == None:
         actual = name
 
-    native.sh_binary(
+    native_binary(
         name = name,
         srcs = select({
             "@platforms//os:macos": ["darwin-x86/bin/" + actual],
