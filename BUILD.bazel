@@ -16,6 +16,32 @@ filegroup(
     visibility = ["//visibility:public"],
 )
 
+filegroup(
+    name = "files",
+    srcs = select({
+        "//build/kernel/kleaf/platforms/libc:glibc": glob([
+        "common/**",
+        "linux-x86/bin/*",
+        "linux-x86/lib64/*",
+        "path/linux-x86/*",
+    ]),
+        "//build/kernel/kleaf/platforms/libc:musl": glob([
+        "common/**",
+        "linux_musl-x86/bin/*",
+        "linux_musl-x86/lib64/*",
+    ]),
+    }),
+    target_compatible_with = [
+        "@platforms//os:linux",
+        "@platforms//cpu:x86_64",
+    ] + select({
+        "//build/kernel/kleaf/platforms/libc:glibc": [],
+        "//build/kernel/kleaf/platforms/libc:musl": [],
+        "//conditions:default": ["@platforms//incompatible"],
+    }),
+    visibility = ["//visibility:public"],
+)
+
 py_runtime(
     name = "python2",
     files = ["linux-x86/bin/py2-cmd"],
