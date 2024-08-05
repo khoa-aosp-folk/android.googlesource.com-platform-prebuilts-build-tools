@@ -2,15 +2,23 @@ load("@bazel_tools//tools/python:toolchain.bzl", "py_runtime_pair")
 
 package(default_visibility = ["//visibility:public"])
 
-[filegroup(
-    name = platform,
+filegroup(
+    name = "linux-x86",
     srcs = glob([
         "common/**",
-        "%s/bin/*" % platform,
-        "%s/lib64/*" % platform,
-        "path/%s/*" % platform,
+        "linux-x86/bin/*",
+        "linux-x86/lib64/*",
+        "path/linux-x86/*",
     ]),
+<<<<<<< HEAD   (5c0b50 Remove BUILD_BROKEN_DISABLE_BAZEL)
 ) for platform in ("linux-x86", "darwin")]
+||||||| BASE
+    visibility = ["//visibility:public"],
+) for platform in ("linux-x86", "darwin")]
+=======
+    visibility = ["//visibility:public"],
+)
+>>>>>>> CHANGE (a4e7bf kleaf: Delete darwin arch.)
 
 py_runtime(
     name = "python2",
