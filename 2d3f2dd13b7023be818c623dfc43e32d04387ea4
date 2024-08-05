@@ -87,6 +87,24 @@
       "message": "Should use\n\n```\nload(\"@bazel_skylib//rules:native_binary.bzl\", \"native_binary\")\n```\nThat produces a single file.",
       "revId": "2d3f2dd13b7023be818c623dfc43e32d04387ea4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3ccb4db5_3168e36d",
+        "filename": "prebuilt_tool.bzl",
+        "patchSetId": 6
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2024-08-05T23:01:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b9cd516f_b92fc715",
+      "revId": "2d3f2dd13b7023be818c623dfc43e32d04387ea4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
