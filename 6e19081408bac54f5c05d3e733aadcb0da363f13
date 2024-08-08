@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "341c8d92_7224c17b",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2024-08-08T00:10:45Z",
+      "side": 1,
+      "message": "This seems like a duplicate of line92 - line95. Are both of them necessary?",
+      "range": {
+        "startLine": 100,
+        "startChar": 0,
+        "endLine": 104,
+        "endChar": 5
+      },
+      "revId": "6e19081408bac54f5c05d3e733aadcb0da363f13",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
