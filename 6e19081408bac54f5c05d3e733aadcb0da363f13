@@ -22,6 +22,30 @@
       },
       "revId": "6e19081408bac54f5c05d3e733aadcb0da363f13",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "014e0f4d_0f889f9a",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2024-08-08T00:14:21Z",
+      "side": 1,
+      "message": "Yeah, this tells soong the type of force_build_host is a boolean. By default it would assume it\u0027s a string, and you would have to use quotes around the `true` in the select statement. I tried to make selects at least a little bit type-aware instead of just making everything strings.\n\nIf you were doing this in make instead of writing the soong.variables directly like this, you could use `$(call soong_config_set_bool)` to accomplish the same thing.",
+      "parentUuid": "341c8d92_7224c17b",
+      "range": {
+        "startLine": 100,
+        "startChar": 0,
+        "endLine": 104,
+        "endChar": 5
+      },
+      "revId": "6e19081408bac54f5c05d3e733aadcb0da363f13",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
