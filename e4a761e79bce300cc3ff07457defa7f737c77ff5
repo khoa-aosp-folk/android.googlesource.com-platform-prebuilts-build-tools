@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c76d525f_c0a9d151",
+        "filename": "BUILD.bazel",
+        "patchSetId": 3
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1961395
+      },
+      "writtenOn": "2024-08-09T09:52:59Z",
+      "side": 1,
+      "message": "should this be public?",
+      "range": {
+        "startLine": 98,
+        "startChar": 32,
+        "endLine": 98,
+        "endChar": 39
+      },
+      "revId": "e4a761e79bce300cc3ff07457defa7f737c77ff5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
