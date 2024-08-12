@@ -22,6 +22,30 @@
       },
       "revId": "e4a761e79bce300cc3ff07457defa7f737c77ff5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c6dd826_a2d97ea9",
+        "filename": "BUILD.bazel",
+        "patchSetId": 3
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2024-08-12T19:56:49Z",
+      "side": 1,
+      "message": "It works when I declare it as private, so I\u0027d rather make it private",
+      "parentUuid": "c76d525f_c0a9d151",
+      "range": {
+        "startLine": 98,
+        "startChar": 32,
+        "endLine": 98,
+        "endChar": 39
+      },
+      "revId": "e4a761e79bce300cc3ff07457defa7f737c77ff5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
