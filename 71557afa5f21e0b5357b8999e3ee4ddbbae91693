@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "914ba1f5_a3eec4f1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2024-08-26T21:06:07Z",
+      "side": 1,
+      "message": "I assume diffuse is an option dependency? Can we just ask folks to build it themselves?\n\nThis also seems to add jars that are unclear in terms of licenses.",
+      "revId": "71557afa5f21e0b5357b8999e3ee4ddbbae91693",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
