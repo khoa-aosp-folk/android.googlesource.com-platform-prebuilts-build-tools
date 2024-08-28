@@ -16,6 +16,24 @@
       "message": "I assume diffuse is an option dependency? Can we just ask folks to build it themselves?\n\nThis also seems to add jars that are unclear in terms of licenses.",
       "revId": "71557afa5f21e0b5357b8999e3ee4ddbbae91693",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "64b287df_42d36e84",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1520332
+      },
+      "writtenOn": "2024-08-28T14:22:52Z",
+      "side": 1,
+      "message": "This is used in `validateRefactor`; I am not sure what exactly you mean by \u0027optional dependency\u0027.\n\nBecause validateRefactor is only run manually by devs it is certainly viable to ask them to build the jars themselves, but those jars are from https://github.com/JakeWharton/diffuse/releases and seem official, so I am not sure why there would be any advantage to using source code.\n\nThe source code on github appears to be under apache 2.0 license, but that \u0027notice\u0027-type license requires it be provided when the licensed thing is used, and the license is not packaged with the jar itself, so I am not certain how to interpret that. I could include an apache 2 license in the folder?",
+      "parentUuid": "914ba1f5_a3eec4f1",
+      "revId": "71557afa5f21e0b5357b8999e3ee4ddbbae91693",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
