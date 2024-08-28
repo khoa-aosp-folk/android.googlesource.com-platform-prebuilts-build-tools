@@ -34,6 +34,24 @@
       "parentUuid": "914ba1f5_a3eec4f1",
       "revId": "71557afa5f21e0b5357b8999e3ee4ddbbae91693",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c7d7b16_8de4035d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2024-08-28T22:21:53Z",
+      "side": 1,
+      "message": "\u003e The source code on github appears to be under apache 2.0 license\n\nsource of diffuse might be apache, but what about every jar in lib/?\n\ne.g. https://mvnrepository.com/artifact/net.java.dev.jna/jna/5.13.0 is LGPL as far as I can tell.\n\nwhat i\u0027m suggesting is that we ask calles of validateRefactor provider diffuse if diffuse is used, in most cases diffuse does not need to be called as the diff has no sha256sum difference.",
+      "parentUuid": "64b287df_42d36e84",
+      "revId": "71557afa5f21e0b5357b8999e3ee4ddbbae91693",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
