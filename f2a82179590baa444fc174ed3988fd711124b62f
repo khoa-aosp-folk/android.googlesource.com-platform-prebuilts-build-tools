@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8b594cde_b030328b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3250889
+      },
+      "writtenOn": "2024-11-12T13:17:03Z",
+      "side": 1,
+      "message": "note to self: Do not submit until aosp/3343829 is merged",
+      "revId": "f2a82179590baa444fc174ed3988fd711124b62f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
