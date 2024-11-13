@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1cc32c0b_ccae21d8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2024-11-13T20:57:32Z",
+      "side": 1,
+      "message": "Add a comment in the commit message where this binaries are coming from.",
+      "revId": "7e0c557ad480d02325ead0d25240e6aea2021820",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
