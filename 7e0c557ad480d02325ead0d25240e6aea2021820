@@ -16,6 +16,24 @@
       "message": "Add a comment in the commit message where this binaries are coming from.",
       "revId": "7e0c557ad480d02325ead0d25240e6aea2021820",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "379f8787_7d140fac",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3250889
+      },
+      "writtenOn": "2024-11-13T21:22:50Z",
+      "side": 1,
+      "message": "Im just waiting for presubmit to finish so i can edit the commit message without having to re-run, but i will add:\n\ncopied from binaries in \n\nhttps://android.googlesource.com/platform/prebuilts/build-tools/+/refs/heads/main",
+      "parentUuid": "1cc32c0b_ccae21d8",
+      "revId": "7e0c557ad480d02325ead0d25240e6aea2021820",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
