@@ -16,6 +16,24 @@
       "message": "GKI newsletter sent. This will be merged on Nov 04.",
       "revId": "0dd9ce27426cbdcdf116e844b11532bfcf7d15c0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8bddcc37_c87b2cda",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2024-12-06T23:23:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "32e3ed3a_d964d9c5",
+      "revId": "0dd9ce27426cbdcdf116e844b11532bfcf7d15c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
