@@ -3,843 +3,845 @@
 <manifest>
   <remote name="aosp" fetch="https://android.googlesource.com/" review="https://android.googlesource.com/" />
 
-  <default revision="build-tools-release" remote="aosp" sync-j="4" />
+  <default revision="main" remote="aosp" sync-j="4" />
 
-  <project path="build/make" name="platform/build" revision="15b6038b98a6799d4f8a1ed728d4120dc0d7d84d" upstream="build-tools-release">
+  <project path="build/make" name="platform/build" revision="d19da651fb95dd5a001041eba364edbf4789f04c">
     <linkfile dest="build/tools" src="tools" />
 </project>
 
-  <project path="build/bazel" name="platform/build/bazel" groups="pdk" revision="65485a951c711b63efd18a1cb46ec469757c3f5d" upstream="build-tools-release">
+  <project path="build/bazel" name="platform/build/bazel" groups="pdk" revision="c7ed98c64b856c52f99c24ee1cbb7ae4655b7dce">
     <linkfile dest="WORKSPACE" src="bazel.WORKSPACE" />
 
     <linkfile dest="BUILD" src="bazel.BUILD" />
 </project>
 
-  <project path="build/bazel_common_rules" name="platform/build/bazel_common_rules" groups="pdk" revision="d99c6a3f7237350b411ba74279837f182d5ce4e9" upstream="build-tools-release" />
+  <project path="build/bazel_common_rules" name="platform/build/bazel_common_rules" groups="pdk" revision="605c838fdb45a6d89ff132310faea0fe63abe7d3" />
 
-  <project path="build/blueprint" name="platform/build/blueprint" revision="7446237aa576f5fdcc7c0c8671ef9cd43b19520b" upstream="build-tools-release" />
+  <project path="build/blueprint" name="platform/build/blueprint" revision="0cfcd386c7c491d665b2361ef3bac15de084ea8b" />
 
-  <project path="build/soong" name="platform/build/soong" revision="42575674dc264c115bdab632765dcc6126ab494e" upstream="build-tools-release">
+  <project path="build/soong" name="platform/build/soong" revision="4196f0721169818283c97db75f2ea0d479af4196">
     <linkfile dest="Android.bp" src="root.bp" />
 
     <linkfile dest="bootstrap.bash" src="bootstrap.bash" />
 </project>
 
-  <project path="external/bazel-skylib" name="platform/external/bazel-skylib" groups="pdk" revision="93a389e5720fee32764246adfe656107bfdea389" upstream="build-tools-release" />
+  <project path="external/bazel-skylib" name="platform/external/bazel-skylib" groups="pdk" revision="6069e2333e008f46cc8a5f7bc29e6755c9994b59" />
 
-  <project path="external/golang-protobuf" name="platform/external/golang-protobuf" revision="e186652884e6e06d5f8d41fbfb011c604222c20b" upstream="build-tools-release" />
+  <project path="external/golang-protobuf" name="platform/external/golang-protobuf" revision="e059e5301a2f80f7cbd01993a40f4b5b24571718" />
 
-  <project path="packages/modules/common" name="platform/packages/modules/common" groups="pdk-cw-fs,pdk-fs" revision="7a448c173ccbd6394019ac9372b7990d81c2b687" upstream="build-tools-release" />
+  <project path="packages/modules/common" name="platform/packages/modules/common" groups="pdk-cw-fs,pdk-fs" revision="40fc795a821f97aa896a9d342b5267aac079bc08" />
 
-  <project path="prebuilts/bazel/common" name="platform/prebuilts/bazel/common" groups="pdk" clone-depth="1" revision="9689e4765a261075768e97abd2539e49d1cb2486" upstream="build-tools-release" />
+  <project path="prebuilts/bazel/common" name="platform/prebuilts/bazel/common" groups="pdk" clone-depth="1" revision="e24e8ba7c6deed0e2e9c36ad6f255437acd98e0d" />
 
-  <project path="prebuilts/bazel/darwin-x86_64" name="platform/prebuilts/bazel/darwin-x86_64" groups="notdefault,platform-darwin,pdk" clone-depth="1" revision="3dbbb8125341365b35bb39d9da475b542b267b7e" upstream="build-tools-release" />
+  <project path="prebuilts/bazel/darwin-x86_64" name="platform/prebuilts/bazel/darwin-x86_64" groups="notdefault,platform-darwin,pdk" clone-depth="1" revision="2e9eda81659bcca9045ca254009cc6641e995a25" />
 
-  <project path="prebuilts/bazel/linux-x86_64" name="platform/prebuilts/bazel/linux-x86_64" groups="linux,pdk" clone-depth="1" revision="9c66d08770b0d0c91670b41f1e192d82a2f2ad33" upstream="build-tools-release" />
+  <project path="prebuilts/bazel/linux-x86_64" name="platform/prebuilts/bazel/linux-x86_64" groups="linux,pdk" clone-depth="1" revision="5c92123af5646d469fc53ef61994f5bca0306f66" />
 
-  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="a49e114b3f94ca20cd4adb107eb2b36812c2fbf9" upstream="build-tools-release" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="19dce33cfd5c17b965f7d460597049676f29913b" />
 
-  <project path="prebuilts/remoteexecution-client" name="platform/prebuilts/remoteexecution-client" groups="pdk" clone-depth="1" revision="84e2cea08428fd4bd6aba8f1181137b22dab427f" upstream="build-tools-release" />
+  <project path="prebuilts/remoteexecution-client" name="platform/prebuilts/remoteexecution-client" groups="pdk" clone-depth="1" revision="40eed3d72a64a332267bee67298d6ed4d11b577f" />
 
-  <project path="prebuilts/clang/host/linux-x86" name="platform/prebuilts/clang/host/linux-x86" groups="linux" clone-depth="1" revision="b01c098a7843a352bfa68ac2018bb0e0d6fc0dfe" upstream="build-tools-release" />
+  <project path="prebuilts/clang/host/linux-x86" name="platform/prebuilts/clang/host/linux-x86" groups="linux" clone-depth="1" revision="83f45ec8e6a3ed11aa54955f8e56420462f55131" />
 
-  <project path="prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" name="platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" clone-depth="1" revision="d5634f4245a87cae0a1ff109e7bde4028d1b2f20" upstream="build-tools-release" />
+  <project path="prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" name="platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" clone-depth="1" revision="49917e030f76c01f35d5a46b66a2b85b2976647c" />
 
-  <project path="prebuilts/go/linux-x86" name="platform/prebuilts/go/linux-x86" groups="linux" clone-depth="1" revision="3d66e8114964660dd5b316bdf7d8e6d37a0bb396" upstream="build-tools-release" />
+  <project path="prebuilts/go/linux-x86" name="platform/prebuilts/go/linux-x86" groups="linux" clone-depth="1" revision="0490b52743d930852762b959db7731f7efc94bf1" />
 
-  <project path="prebuilts/clang/host/darwin-x86" name="platform/prebuilts/clang/host/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="b8607ca6045df8b71868e95ba8d8798d4f6e0d94" upstream="build-tools-release" />
+  <project path="prebuilts/clang/host/darwin-x86" name="platform/prebuilts/clang/host/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="96c0dd51c01b0d2483d79b6c027a1ed857bf6f4c" />
 
-  <project path="prebuilts/go/darwin-x86" name="platform/prebuilts/go/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="1857fd80841fdc256b089538b26713c1e3b2bd6b" upstream="build-tools-release" />
+  <project path="prebuilts/go/darwin-x86" name="platform/prebuilts/go/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="78d033e5d18a191a58a04d8d1e1d258b3660b521" />
 
-  <project path="prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8" name="platform/prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8" groups="linux" clone-depth="1" revision="d516f60ac4a6de0e4518306e77a70f387694dfee" upstream="build-tools-release" />
+  <project path="prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8" name="platform/prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8" groups="linux" clone-depth="1" revision="97914b44bb197db77d851df67a29868665b4b578" />
 
-  <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" clone-depth="1" revision="7fe6a3eac61c29528a5614b41e93656153f88b91" upstream="build-tools-release" />
+  <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" clone-depth="1" revision="74744435645bc33cfbeb3187d1550ded2f61a55f" />
 
-  <project path="prebuilts/jdk/jdk8" name="platform/prebuilts/jdk/jdk8" clone-depth="1" revision="0cfa3980dea312247e2fbb6915c622a6e30808fe" upstream="build-tools-release" />
+  <project path="prebuilts/jdk/jdk8" name="platform/prebuilts/jdk/jdk8" clone-depth="1" revision="6cd518be7a7147ed5b1053edfbf66379bf5a45f9" />
 
-  <project path="prebuilts/clang-tools" name="platform/prebuilts/clang-tools" clone-depth="1" revision="78b0136ab842882410e6e11790c82b418fe58b97" upstream="build-tools-release" />
+  <project path="prebuilts/clang-tools" name="platform/prebuilts/clang-tools" clone-depth="1" revision="ba89291ea5fa04150b8545db3ed3b51db82dbabc" />
 
-  <project path="prebuilts/misc" name="platform/prebuilts/misc" clone-depth="1" revision="634b0bd505beabac6170da034b4b874f9c545d3f" upstream="build-tools-release" />
+  <project path="prebuilts/misc" name="platform/prebuilts/misc" clone-depth="1" revision="f1e1de2a7deee8aa0e8a674088981656df24561a" />
 
-  <project path="prebuilts/tools" name="platform/prebuilts/tools" groups="pdk,tools" clone-depth="1" revision="fd717030113e3a394f6b1b3b14a675412b252c26" upstream="build-tools-release" />
+  <project path="prebuilts/tools" name="platform/prebuilts/tools" groups="pdk,tools" clone-depth="1" revision="dce3c6db73809825225231cc629e3d5a6ff93795" />
 
-  <project path="bionic" name="platform/bionic" revision="8acc8d9a272603a16e18b3078385b6ae488384ad" upstream="build-tools-release" />
+  <project path="bionic" name="platform/bionic" revision="19584059da9cef30ea5b7bdd5915ba5b45d58878" />
 
-  <project path="development" name="platform/development" revision="383d48b81907224a1b6909ac59a41043331a7bc8" upstream="build-tools-release" />
+  <project path="development" name="platform/development" revision="e428126f05750cce2d27233acbb158ef7ada3426" />
 
-  <project path="external/arm-optimized-routines" name="platform/external/arm-optimized-routines" revision="587e00141d5598a4ce52e9e35545ac4e8b65609b" upstream="build-tools-release" />
+  <project path="external/arm-optimized-routines" name="platform/external/arm-optimized-routines" revision="937d32db61e43f8f5d17a45360557b3a001633b0" />
 
-  <project path="external/auto" name="platform/external/auto" revision="5e47adca8ed635defa7247e5850a711456994bee" upstream="build-tools-release" />
+  <project path="external/auto" name="platform/external/auto" revision="cd5366e9798546f2c7b94248aac17b2c68148463" />
 
-  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" revision="dc702b94e4db7a4d9b9d0b5b1b3fee63ae45a0ec" upstream="build-tools-release" />
+  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" revision="550eeb975d9f61c9fef440bbcbbcc9df6d8fa580" />
 
-  <project path="external/bazelbuild-rules_license" name="platform/external/bazelbuild-rules_license" revision="9b449e9fbe79f30933b6246f65fb22f379e25ed7" upstream="build-tools-release" />
+  <project path="external/bazelbuild-rules_license" name="platform/external/bazelbuild-rules_license" revision="48d5273aeec5d79939b6db8ed317d870fd967189" />
 
-  <project path="external/boringssl" name="platform/external/boringssl" revision="c3e1cb2a28f6c455e1d1547822c24d7d5cbe6ea3" upstream="build-tools-release" />
+  <project path="external/boringssl" name="platform/external/boringssl" revision="f1e9bc5def7cb13b25b54607748e187f499a4a38" />
 
-  <project path="external/brotli" name="platform/external/brotli" revision="90561593c4026484a33a698b95b3237864d0e987" upstream="build-tools-release" />
+  <project path="external/brotli" name="platform/external/brotli" revision="3c0a820c8e024caf3ea6e39dfdcd59355fc415d2" />
 
-  <project path="external/capstone" name="platform/external/capstone" revision="73db0859ff6768b0021372f9649d77bf88fcedc7" upstream="build-tools-release" />
+  <project path="external/capstone" name="platform/external/capstone" revision="9a0e4156d50a75a99ec4f1653a0e9602a5d45c18" />
 
-  <project path="external/clang" name="platform/external/clang" revision="b8aa14249499c72a56b35006e70ce7932c01e712" upstream="build-tools-release" />
+  <project path="external/clang" name="platform/external/clang" revision="64d9b61a088e7d1d064c75a7c32876313c1ae65a" />
 
-  <project path="external/compiler-rt" name="platform/external/compiler-rt" revision="63cfcb735f125945a0240a92f54e93809a4e23d4" upstream="build-tools-release" />
+  <project path="external/compiler-rt" name="platform/external/compiler-rt" revision="6db888048856710723dc1ee21183a46872a13355" />
 
-  <project path="external/dagger2" name="platform/external/dagger2" revision="98acab9471fff78076c47b44106a4b6a8f50265c" upstream="build-tools-release" />
+  <project path="external/dagger2" name="platform/external/dagger2" revision="38a6bfed84b158ba2140610b3a7635a3f84df045" />
 
-  <project path="external/error_prone" name="platform/external/error_prone" clone-depth="1" revision="405276c9f28fb9522ab8da6eed82e23eb15a5163" upstream="build-tools-release" />
+  <project path="external/error_prone" name="platform/external/error_prone" clone-depth="1" revision="0a67248016d7259567f358cc126b0775fea602fd" />
 
-  <project path="external/escapevelocity" name="platform/external/escapevelocity" revision="c253ce7995b8e43c968a15aa2b520f9346c2cd53" upstream="build-tools-release" />
+  <project path="external/escapevelocity" name="platform/external/escapevelocity" revision="80fa4f6f57ac3be0fab250d2619c11ec5f60d54d" />
 
-  <project path="external/expat" name="platform/external/expat" revision="e876f976f817a2d13b8e4d569478bf468f2bfcc4" upstream="build-tools-release" />
+  <project path="external/expat" name="platform/external/expat" revision="d9483ea956dadd0c77da9aa6dd75702d5179724e" />
 
-  <project path="external/fmtlib" name="platform/external/fmtlib" revision="5962aa0c0a8e668f96ca92fe8d80aaafeea55010" upstream="build-tools-release" />
+  <project path="external/fmtlib" name="platform/external/fmtlib" revision="30a01c17098b82fc180ccb54e2cd38bbbc23ad0e" />
 
-  <project path="external/go-cmp" name="platform/external/go-cmp" revision="7bbbdec10e68560a9998c6fdb3f91c2c9f951518" upstream="build-tools-release" />
+  <project path="external/go-cmp" name="platform/external/go-cmp" revision="88d15eac089d7f20c739ff1001d56b91872b21a1" />
 
-  <project path="external/go-creachadair-shell" name="platform/external/go-creachadair-shell" revision="c5cac7bf5edbf2f2df4e40be9339c6f642a4f9bf" upstream="build-tools-release" />
+  <project path="external/go-creachadair-shell" name="platform/external/go-creachadair-shell" revision="3f0ffb2e3d6c03069ddc73614aafc4fdc519b3f2" />
 
-  <project path="external/go-creachadair-stringset" name="platform/external/go-creachadair-stringset" revision="80e72316dd3c5a89886596aa8af9de43c26775b6" upstream="build-tools-release" />
+  <project path="external/go-creachadair-stringset" name="platform/external/go-creachadair-stringset" revision="7057f348e7ae433765aca79935b1d269123d162b" />
 
-  <project path="external/go-etree" name="platform/external/go-etree" revision="7fa46d9c9eb9134443a7fc56a354f07b15fc3a76" upstream="build-tools-release" />
+  <project path="external/go-etree" name="platform/external/go-etree" revision="7fa46d9c9eb9134443a7fc56a354f07b15fc3a76" />
 
-  <project path="external/go-subcommands" name="platform/external/go-subcommands" revision="65ad1a262be0dc6ee990366e052759769a5e9f13" upstream="build-tools-release" />
+  <project path="external/go-subcommands" name="platform/external/go-subcommands" revision="dae325edb225518625a92ef81d3c6008fb437cd4" />
 
-  <project path="external/golang-x-sync" name="platform/external/golang-x-sync" revision="75d8f73f3b166401ec495edff262a35b165ab582" upstream="build-tools-release" />
+  <project path="external/golang-x-sync" name="platform/external/golang-x-sync" revision="18b2cf5a6b4fea0f790d9d83186bac65fdb241a5" />
 
-  <project path="external/golang-x-sys" name="platform/external/golang-x-sys" revision="8ca91d32a2fadef4c7192a75d97926ea6ffc3f21" upstream="build-tools-release" />
+  <project path="external/golang-x-sys" name="platform/external/golang-x-sys" revision="198036681a8cdc4f3401d4dff9b09a9f56a62134" />
 
-  <project path="external/golang-x-tools" name="platform/external/golang-x-tools" revision="cd3c7908c2ca750b27d330b4d257edc6818c4a5d" upstream="build-tools-release" />
+  <project path="external/golang-x-tools" name="platform/external/golang-x-tools" revision="09c5a32afc5b66f28f166a68afe1fc71afbf9b73" />
 
-  <project path="external/google-java-format" name="platform/external/google-java-format" revision="7db5df8e97b4b8d3a6e7ed018cec01d3c16728b8" upstream="build-tools-release" />
+  <project path="external/google-java-format" name="platform/external/google-java-format" revision="10816b529e1d7005ca788e7b4c5efd1c72957e26" />
 
-  <project path="external/googletest" name="platform/external/googletest" revision="06930f14dfa9d1b360d0d983b5bd7d4cb37285fa" upstream="build-tools-release" />
+  <project path="external/googletest" name="platform/external/googletest" revision="dc81c03b5db576f5ab8a468b6eebf584b016fa5b" />
 
-  <project path="external/guava" name="platform/external/guava" revision="1eca4b854714b4f4c3297c7610c727f288a9827e" upstream="build-tools-release" />
+  <project path="external/guava" name="platform/external/guava" revision="f3c8051415f43d4b783a62616907ca1ef880baae" />
 
-  <project path="external/gson" name="platform/external/gson" groups="pdk" revision="0e66c1f829731adabeab1451ab0ec8e7c5c093e6" upstream="build-tools-release" />
+  <project path="external/gson" name="platform/external/gson" groups="pdk" revision="40aff86b4d52b6545cdb32c3997d960728ac4ecd" />
 
-  <project path="external/icu" name="platform/external/icu" revision="9e069df17db287875402d8fd487ef3eeb569b8c5" upstream="build-tools-release" />
+  <project path="external/icu" name="platform/external/icu" revision="aee88898a047d82f2b9433d61e3cd11f71e94a30" />
 
-  <project path="external/javapoet" name="platform/external/javapoet" revision="289035e372624e6b960a18d165ca1ab0bbf0f98b" upstream="build-tools-release" />
+  <project path="external/javapoet" name="platform/external/javapoet" revision="8faf3870697ede36e94c3be7fcd4a17b87a4bbab" />
 
-  <project path="external/jemalloc_new" name="platform/external/jemalloc_new" revision="5f412851a02ffcba7c734cc660e26a048f5faf56" upstream="build-tools-release" />
+  <project path="external/jemalloc_new" name="platform/external/jemalloc_new" revision="f877e3b5058980446c257920c2151e18fdec37e5" />
 
-  <project path="external/jsoncpp" name="platform/external/jsoncpp" revision="08ae12df6728c20797a24bffca7a4998b757d42d" upstream="build-tools-release" />
+  <project path="external/jsoncpp" name="platform/external/jsoncpp" revision="151a298928a7942052f93ada564088bf6e31ccbc" />
 
-  <project path="external/jsr305" name="platform/external/jsr305" revision="31f98fd242d3f3cb245a627e95d02079e25fccd7" upstream="build-tools-release" />
+  <project path="external/jspecify" name="platform/external/jspecify" revision="26e0965cca0679c76b42309f1e5cfb5bb85dcc5d" />
 
-  <project path="external/kythe" name="platform/external/kythe" revision="ece05728ed1289e68c65ea215276c4202880368d" upstream="build-tools-release" />
+  <project path="external/jsr305" name="platform/external/jsr305" revision="2ebd9e56351280f76834c7920ca1599d0e2e0830" />
 
-  <project path="external/libcap" name="platform/external/libcap" revision="29b9e116ba9a68c623ea48dc012f078e277b03ec" upstream="build-tools-release" />
+  <project path="external/kythe" name="platform/external/kythe" revision="fbaa0a7580d73253d994e3895195abd223e15eb9" />
 
-  <project path="external/libcxx" name="platform/external/libcxx" revision="fcdded994d18b111d55529c4fddcf0dcb00f57fc" upstream="build-tools-release" />
+  <project path="external/libcap" name="platform/external/libcap" revision="2810ac1b38eead2603277920c78344c84ddf3aff" />
 
-  <project path="external/libcxxabi" name="platform/external/libcxxabi" revision="e1473fe0350190977d49667e3dd60d08e57b27eb" upstream="build-tools-release" />
+  <project path="external/libcxx" name="platform/external/libcxx" revision="23b2f545661a5108e6ae1a2fc73307aa48486ec2" />
 
-  <project path="external/libffi" name="platform/external/libffi" revision="39804a6b1e5b59ae6649d14c89b56fa81652c175" upstream="build-tools-release" />
+  <project path="external/libcxxabi" name="platform/external/libcxxabi" revision="733af84caf6d5ed3f6933c738ead8425a21f5981" />
 
-  <project path="external/libnl" name="platform/external/libnl" revision="f8af9ee0bd79153533c02a3be9d52891b22aab11" upstream="build-tools-release" />
+  <project path="external/libffi" name="platform/external/libffi" revision="1fd5a2e1d639cd1ddf29dd0c484c123bbd850c21" />
 
-  <project path="external/libunwind" name="platform/external/libunwind" revision="003e4832d571cacfb8ca333daa6e99c22f6bf0da" upstream="build-tools-release" />
+  <project path="external/libnl" name="platform/external/libnl" revision="45949a8bc9b2d1e912210783c11d6aefc482fabc" />
 
-  <project path="external/licenseclassifier" name="platform/external/licenseclassifier" revision="b026bf8fcd09ba244487a18e754e3df1fbc06c67" upstream="build-tools-release" />
+  <project path="external/libunwind" name="platform/external/libunwind" revision="ec57b05e0acc7838d2a0f75551a18d28f670692e" />
 
-  <project path="external/libunwind_llvm" name="platform/external/libunwind_llvm" revision="fee7d0130129f8598b917133c890da370a74c605" upstream="build-tools-release" />
+  <project path="external/licenseclassifier" name="platform/external/licenseclassifier" revision="46c4c49da23cae783fa41bf46525a6505638499a" />
 
-  <project path="external/llvm" name="platform/external/llvm" revision="02053c94f8223b4aae0cc18ad22ffb6f10ff61ac" upstream="build-tools-release" />
+  <project path="external/libunwind_llvm" name="platform/external/libunwind_llvm" revision="b0da2a6ab983c43638eea6e70f46d8265cb29d3a" />
 
-  <project path="external/lzma" name="platform/external/lzma" revision="8731dd8e139af25689c7fd04aca61eba950278c1" upstream="build-tools-release" />
+  <project path="external/llvm" name="platform/external/llvm" revision="3211cac9a7028e90c47c18db94a5db0118f7b9f3" />
 
-  <project path="external/musl" name="platform/external/musl" revision="bf837380276d9701ef0e55b17fc09af2732090af" upstream="build-tools-release" />
+  <project path="external/lzma" name="platform/external/lzma" revision="3c8094288a7dab39f465316d4b14f39e3a3ace4b" />
 
-  <project path="external/ow2-asm" name="platform/external/ow2-asm" revision="95c87b2a12b521a67e7ff657791855682b0f5241" upstream="build-tools-release" />
+  <project path="external/musl" name="platform/external/musl" revision="843f4f28aa2f91b84a488af406a726f326e9497f" />
 
-  <project path="external/pcre" name="platform/external/pcre" revision="2b248ea9dc39e30cb2231ef9e62b827d90ac2130" upstream="build-tools-release" />
+  <project path="external/ow2-asm" name="platform/external/ow2-asm" revision="6b94b1e780d5ed52d9a8ff5f08adbe43edda24c3" />
 
-  <project path="external/protobuf" name="platform/external/protobuf" revision="5d10ee395630e5b4463700211012f9c3367d2bc7" upstream="build-tools-release" />
+  <project path="external/pcre" name="platform/external/pcre" revision="22dc650d8ae982c6770746019a6f94af92b0f024" />
 
-  <project path="external/python/six" name="platform/external/python/six" revision="e5d0f74fca804c508eabeefcbbf68b1123a37454" upstream="build-tools-release" />
+  <project path="external/protobuf" name="platform/external/protobuf" revision="ce18abaa76f21768bcdc3f90c02d0a475cbfc58c" />
 
-  <project path="external/python/watchdog" name="platform/external/python/watchdog" revision="7c26d4b5a8859c2b00f82938ee0b542f943023a1" upstream="build-tools-release" />
+  <project path="external/python/six" name="platform/external/python/six" revision="631726f13f26c1daea2fbc154d6083ffcd8cf8ea" />
 
-  <project path="external/safe-iop" name="platform/external/safe-iop" revision="b805514f31a231a0e78a18f296c0454fcadead1a" upstream="build-tools-release" />
+  <project path="external/python/watchdog" name="platform/external/python/watchdog" revision="b2f47979d7ab183d67ee446bca133f8cf3ef21c5" />
 
-  <project path="external/selinux" name="platform/external/selinux" revision="b7d824d0b10bbfd910e9deb36f039ca70b896960" upstream="build-tools-release" />
+  <project path="external/safe-iop" name="platform/external/safe-iop" revision="b805514f31a231a0e78a18f296c0454fcadead1a" />
 
-  <project path="external/spdx-tools" name="platform/external/spdx-tools" revision="d1ad02dacadbdc8dcb0ede4e05ba9568a675adbb" upstream="build-tools-release" />
+  <project path="external/selinux" name="platform/external/selinux" revision="30a85c36bf78fcf2e400c846e6d53c4a32e1a307" />
 
-  <project path="external/sqlite" name="platform/external/sqlite" revision="5ced839dfc604e87982d5d5513007c79688ef45b" upstream="build-tools-release" />
+  <project path="external/spdx-tools" name="platform/external/spdx-tools" revision="36976ffa6f4db4a105dfafafa616a8381a6761e8" />
 
-  <project path="external/starlark-go" name="platform/external/starlark-go" revision="54ba2fe5d553be77a4d9bfdf2d227c20a18d3008" upstream="build-tools-release" />
+  <project path="external/sqlite" name="platform/external/sqlite" revision="05d34b8ece66eff9cd96cdaa231a5fd345b4f92c" />
 
-  <project path="external/tinyxml2" name="platform/external/tinyxml2" revision="a74bd5ca06cb3ecc22ea3473526eb5fc07b59c25" upstream="build-tools-release" />
+  <project path="external/starlark-go" name="platform/external/starlark-go" revision="4947cdc739c985f6d86941e22894f5cefe7c9e9a" />
 
-  <project path="external/zlib" name="platform/external/zlib" revision="6aa416b97c772ab3f5705b74a0ff706abdf36ea9" upstream="build-tools-release" />
+  <project path="external/tinyxml2" name="platform/external/tinyxml2" revision="7485b22521f577cf944e5687361548d8993d8d2c" />
 
-  <project path="external/zopfli" name="platform/external/zopfli" revision="856ec2b1ea7fbb0f2915381f1d57b51b258af7bc" upstream="build-tools-release" />
+  <project path="external/zlib" name="platform/external/zlib" revision="78ba5208d59f78895f0806b3ec54debd1fbbc6e8" />
 
-  <project path="system/apex" name="platform/system/apex" groups="pdk" revision="0c8193567fa6a59620c17caf474932d1d807f86b" upstream="build-tools-release" />
+  <project path="external/zopfli" name="platform/external/zopfli" revision="e47783fd9ac7e78d0523d35be12ee382df490d63" />
 
-  <project path="system/core" name="platform/system/core" revision="293c7cfcd1c0c794ddbdda0b7881c3ffaa0be984" upstream="build-tools-release" />
+  <project path="system/apex" name="platform/system/apex" groups="pdk" revision="e4a8db5fcbdaa7332fedd3c74a4b83dceada7b98" />
 
-  <project path="system/libbase" name="platform/system/libbase" revision="fb336846d28a99f265e49e847efa5937123a01fa" upstream="build-tools-release" />
+  <project path="system/core" name="platform/system/core" revision="0b62c771d67bae08659adb18b7fd0b9ef01d4abc" />
 
-  <project path="system/libhwbinder" name="platform/system/libhwbinder" revision="0290ae56c250e399f453e7c1771204d3375c4a3d" upstream="build-tools-release" />
+  <project path="system/libbase" name="platform/system/libbase" revision="b53532a9c1ee644e2e95e6c631dd9088bf05c56c" />
 
-  <project path="system/libziparchive" name="platform/system/libziparchive" revision="c9d1e4a3f847e4d4d952e0481971ca5710dac7e1" upstream="build-tools-release" />
+  <project path="system/libhwbinder" name="platform/system/libhwbinder" revision="276bca9da8326c654a526961525e06743a103848" />
 
-  <project path="system/logging" name="platform/system/logging" revision="751ab8220f6ed7f90298559566f910847d5fa907" upstream="build-tools-release" />
+  <project path="system/libziparchive" name="platform/system/libziparchive" revision="586c6d4f81c4591354632a4a895afdddff79acf6" />
 
-  <project path="system/server_configurable_flags" name="platform/system/server_configurable_flags" revision="d5d01e8457ecfbf75f71802e22979502116f2143" upstream="build-tools-release" />
+  <project path="system/logging" name="platform/system/logging" revision="e41177e3a6cfe201cf60ced6c23d200ae714b915" />
 
-  <project path="system/tools/xsdc" name="platform/system/tools/xsdc" revision="e83600b694d50af8feb3a47b26dd57627e2b2539" upstream="build-tools-release" />
+  <project path="system/server_configurable_flags" name="platform/system/server_configurable_flags" revision="bb0d19967400efae393768b7f23d783582c5126f" />
 
-  <project path="system/unwinding" name="platform/system/unwinding" revision="d59aff9d1118f4f657f1cfbaa9c34a2ebbd96cee" upstream="build-tools-release" />
+  <project path="system/tools/xsdc" name="platform/system/tools/xsdc" revision="fe2b52cad232b5e8228c8e4f09cd9ba48a3b757f" />
 
-  <project path="test/app_compat/csuite" name="platform/test/app_compat/csuite" revision="e5181c6300b476dcd76d107cba1972a53a85294e" upstream="build-tools-release" />
+  <project path="system/unwinding" name="platform/system/unwinding" revision="7720b3ca2c598173d505ffbbbc5cf390e9c08918" />
 
-  <project path="tools/asuite" name="platform/tools/asuite" revision="7319f511630ee62a1899b9a3f2d216f99bfeb095" upstream="build-tools-release" />
+  <project path="test/app_compat/csuite" name="platform/test/app_compat/csuite" revision="2b6c1bc5dfc6c98f0b5f4862cad69697bb3908d7" />
 
-  <project path="art" name="platform/art" revision="3203f19f350e325e5333868930bc3bc152a9e72d" upstream="build-tools-release" />
+  <project path="tools/asuite" name="platform/tools/asuite" revision="66813da1ceefef8d2ab42da159e9c222a8168e97" />
 
-  <project path="build/kati" name="platform/build/kati" revision="91381cb733d1198eb2828f1c6bd9ca487764925e" upstream="build-tools-release" />
+  <project path="art" name="platform/art" revision="699a36d4c6797e4d9aaade9f1c29ba604d3d8f6d" />
 
-  <project path="dalvik" name="platform/dalvik" revision="1d3d32a9acd43044b2fb6719c949a3da274aac9e" upstream="build-tools-release" />
+  <project path="build/kati" name="platform/build/kati" revision="74af332b81f7b5d631b6b7ffdb870b6340324389" />
 
-  <project path="external/bc" name="platform/external/bc" revision="10a3d297dcefac1511d87219d7c71d63985cd618" upstream="build-tools-release" />
+  <project path="dalvik" name="platform/dalvik" revision="055d459012065f78d96b68be8421640240ddf631" />
 
-  <project path="external/bison" name="platform/external/bison" revision="a453e6dcb6f3efb5049d4118fc99b85f7c9a3a18" upstream="build-tools-release" />
+  <project path="external/bc" name="platform/external/bc" revision="0ecad1eb34a6eec0b4ea91f4063dea5eccd1719d" />
 
-  <project path="external/bloaty" name="platform/external/bloaty" revision="c878e25f08878d0581cd30baa4f0ba113a757736" upstream="build-tools-release" />
+  <project path="external/bison" name="platform/external/bison" revision="9d6b3cea352fd68d9bfb4782794593b352e49829" />
 
-  <project path="external/bzip2" name="platform/external/bzip2" revision="466db90a756a5ec4cb4a897004c13e57ab729fe0" upstream="build-tools-release" />
+  <project path="external/bloaty" name="platform/external/bloaty" revision="31cd51dc9e47fe8727b5e79fa484786d75338333" />
 
-  <project path="external/desugar" name="platform/external/desugar" revision="04c0f31343f928708d2ea91532f996b14638db95" upstream="build-tools-release" />
+  <project path="external/bzip2" name="platform/external/bzip2" revision="0ac9a9daea5cce2e775d5da949508593e2ee9206" />
 
-  <project path="external/flex" name="platform/external/flex" revision="e058c910354051d00ffa40f58df150a105fd31cb" upstream="build-tools-release" />
+  <project path="external/desugar" name="platform/external/desugar" revision="5f3a087c5077ccfaf6ca196ff99b0ef9f23874c6" />
 
-  <project path="external/kotlinc" name="platform/external/kotlinc" revision="6551447578a5da2ff98ccc88076298a1d198b103" upstream="build-tools-release" />
+  <project path="external/flex" name="platform/external/flex" revision="90a4022e091f39d3534a30bbb9d02986f2f5ad9b" />
 
-  <project path="external/kotlinx.metadata" name="platform/external/kotlinx.metadata" revision="0e0a504f544e5d0a2513fa25c17bd3fe20ad1fc4" upstream="build-tools-release" />
+  <project path="external/kotlinc" name="platform/external/kotlinc" revision="cfe77daa31a5c7af47852853d089978f65c25256" />
 
-  <project path="external/ktfmt" name="platform/external/ktfmt" revision="804a24ebcee9599a810048ffb377f13fdb1d03fd" upstream="build-tools-release" />
+  <project path="external/kotlinx.metadata" name="platform/external/kotlinx.metadata" revision="52e0beec911194013f724e2db20f8e4e67f2f297" />
 
-  <project path="external/n2" name="platform/external/n2" revision="3ecb0d086c8d16353afe55c089ef7da80e3e19d9" upstream="build-tools-release" />
+  <project path="external/ktfmt" name="platform/external/ktfmt" revision="3622096d3e9f10e0ab8c6389b8f7fe988ded20ce" />
 
-  <project path="external/ninja" name="platform/external/ninja" revision="a597503981221a9b4aec1082c2bc78777f13e3c6" upstream="build-tools-release" />
+  <project path="external/n2" name="platform/external/n2" revision="397b3fdf5bef2cc5537eb539b168865a7fc73599" />
 
-  <project path="external/nsjail" name="platform/external/nsjail" revision="52fd46b555cb427199d5d44e49287151244a4cd8" upstream="build-tools-release" />
+  <project path="external/ninja" name="platform/external/ninja" revision="a2a74cdee1b5f6344454ad23251720684a4de019" />
 
-  <project path="external/one-true-awk" name="platform/external/one-true-awk" revision="a272d42cb4b4a226ea252ab69e68716c0d8348d4" upstream="build-tools-release" />
+  <project path="external/nsjail" name="platform/external/nsjail" revision="e23b43f9f4d3810110070593aa6ff95ad1873cea" />
 
-  <project path="external/openssl" name="platform/external/openssl" revision="1fcb44724d9276e363100a07aad5ba29bdb4e960" upstream="build-tools-release" />
+  <project path="external/one-true-awk" name="platform/external/one-true-awk" revision="9a7741de182b2776d7b30d6355f2585c0780a51b" />
 
-  <project path="external/python/cpython2" name="platform/external/python/cpython2" revision="6a140a0d8a2c0980d531a662e9fe4f1b1664f767" upstream="build-tools-release" />
+  <project path="external/openssl" name="platform/external/openssl" revision="561e19f486a43ab2030e88cfbe832095ed5c5005" />
 
-  <project path="external/python/cpython3" name="platform/external/python/cpython3" revision="884de6e8af1194ff2fd94fb502829a6e7bd7218f" upstream="build-tools-release" />
+  <project path="external/python/cpython2" name="platform/external/python/cpython2" revision="f0b4202abcd416e8d0099583c309fbfa4ac516e5" />
 
-  <project path="external/toybox" name="platform/external/toybox" revision="db8d2b6b881965c89e22cd068445b11d423566b5" upstream="build-tools-release" />
+  <project path="external/python/cpython3" name="platform/external/python/cpython3" revision="773089949411142d6cbf665596ec5620e8359412" />
 
-  <project path="external/turbine" name="platform/external/turbine" revision="2693427e32c606c1a31890d27323702e9ac7fb47" upstream="build-tools-release" />
+  <project path="external/toybox" name="platform/external/toybox" revision="c94b4a7ff808510aba6d133659f228ee73dce830" />
 
-  <project path="libnativehelper" name="platform/libnativehelper" revision="c516c25f989b9f028bab51d9b8480bc40d1696bb" upstream="build-tools-release" />
+  <project path="external/turbine" name="platform/external/turbine" revision="279d30a0c301a7a4ac94a6b397fe37d7af970f5a" />
 
-  <project path="system/tools/aidl" name="platform/system/tools/aidl" revision="98bf2e2353401b26dc20ee440a155770068951d8" upstream="build-tools-release" />
+  <project path="libnativehelper" name="platform/libnativehelper" revision="a6418dc3c512af06275bd65016fadf21bc71c664" />
 
-  <project path="system/tools/hidl" name="platform/system/tools/hidl" revision="ebc38229590e2d3dcf62cbd1c3786ed5cd2bbf7e" upstream="build-tools-release" />
+  <project path="system/tools/aidl" name="platform/system/tools/aidl" revision="7e59aaa0bc2e473d4e493129975ac61c45898cfd" />
 
-  <project name="toolchain/go" revision="d19b3e301263693440227984c431053ea0cb5969" upstream="build-tools-release" />
+  <project path="system/tools/hidl" name="platform/system/tools/hidl" revision="c1e1b63817b448cce0cc341b76143a672065310c" />
 
-  <project name="toolchain/m4" revision="999e923272bc2cedab2abcd9206e449b91635e3e" upstream="build-tools-release" />
+  <project name="toolchain/go" revision="20472ab7875e368bbe07fd776682072ba06268dd" />
 
-  <project name="toolchain/make" revision="45431b36c96b769d19d8692a9baf769e53654d03" upstream="build-tools-release" />
+  <project name="toolchain/m4" revision="027f7afa228990e5f5c3c31833697a6f64e990fa" />
 
-  <project name="toolchain/xz" revision="e953aba95e0060876d5969cc9322cf2dbb5e2cf5" upstream="build-tools-release" />
+  <project name="toolchain/make" revision="44fc4fe66a484b91844c302f03eaa8438e065d17" />
 
-  <project path="external/rust/android-crates-io" name="platform/external/rust/android-crates-io" groups="pdk" revision="d3911385e46f2967ec4754f51eddc744a46c2855" upstream="build-tools-release" />
+  <project name="toolchain/xz" revision="47426872d1366c32538a8e9c8f559b03cb45b648" />
 
-  <project path="external/rust/crates/aarch64-paging" name="platform/external/rust/crates/aarch64-paging" groups="pdk" revision="0b264a1ce4b7237fac7aadff53381bc6d234aba7" upstream="build-tools-release" />
+  <project path="external/rust/android-crates-io" name="platform/external/rust/android-crates-io" groups="pdk" revision="c03c83a6492b6f0e7a0b317c6f8ae76d95ace4ca" />
 
-  <project path="external/rust/crates/ahash" name="platform/external/rust/crates/ahash" groups="pdk" revision="fb3b8c087425aee023ceb81a30a599bdb8ef5a50" upstream="build-tools-release" />
+  <project path="external/rust/crates/aarch64-paging" name="platform/external/rust/crates/aarch64-paging" groups="pdk" revision="160a8074c2d0015251496b1869e70ebcc9ca3c75" />
 
-  <project path="external/rust/crates/aho-corasick" name="platform/external/rust/crates/aho-corasick" groups="pdk" revision="8073c10d1f98a845b28dcffd0dbab54c68486e21" upstream="build-tools-release" />
+  <project path="external/rust/crates/ahash" name="platform/external/rust/crates/ahash" groups="pdk" revision="bd05b67cd966496f35c0c12194da2f871b560f59" />
 
-  <project path="external/rust/crates/android_logger" name="platform/external/rust/crates/android_logger" groups="pdk" revision="94985e6c1c55f32d8acca94fa1e2576741540a50" upstream="build-tools-release" />
+  <project path="external/rust/crates/aho-corasick" name="platform/external/rust/crates/aho-corasick" groups="pdk" revision="f69cf61e2c6ca474010bc2959aa70a054fb60cf3" />
 
-  <project path="external/rust/crates/android_log-sys" name="platform/external/rust/crates/android_log-sys" groups="pdk" revision="077154249cc25ddea8161ac3e6fba94cf0a4ee22" upstream="build-tools-release" />
+  <project path="external/rust/crates/android_logger" name="platform/external/rust/crates/android_logger" groups="pdk" revision="84ca365798229f30e857b7d9ff6177f9205c9c6d" />
 
-  <project path="external/rust/crates/anes" name="platform/external/rust/crates/anes" groups="pdk" revision="e808a4f42c0b1b5b3c7ec1e67e13c0fe9973f680" upstream="build-tools-release" />
+  <project path="external/rust/crates/android_log-sys" name="platform/external/rust/crates/android_log-sys" groups="pdk" revision="3b5f663d6c603ecbf2da70801b607b8c9dfd531e" />
 
-  <project path="external/rust/crates/annotate-snippets" name="platform/external/rust/crates/annotate-snippets" groups="pdk" revision="3b5bc8968b9fd149817e588188ba838da2c01044" upstream="build-tools-release" />
+  <project path="external/rust/crates/anes" name="platform/external/rust/crates/anes" groups="pdk" revision="127a2ec54edf25e6ff1071a8ed073a14ec4923ff" />
 
-  <project path="external/rust/crates/anyhow" name="platform/external/rust/crates/anyhow" groups="pdk" revision="c24f4ab1755800951aa1ab620d4cb04a94dc1eb9" upstream="build-tools-release" />
+  <project path="external/rust/crates/annotate-snippets" name="platform/external/rust/crates/annotate-snippets" groups="pdk" revision="eb850df9c5e83da843e8ed1def2e03f443aea325" />
 
-  <project path="external/rust/crates/arbitrary" name="platform/external/rust/crates/arbitrary" groups="pdk" revision="6e426ccf3a29fa9d1757b21813b7168a48abaf80" upstream="build-tools-release" />
+  <project path="external/rust/crates/anyhow" name="platform/external/rust/crates/anyhow" groups="pdk" revision="5f1fef18ff24eb22cbf2a9b6753a823bcb187b0b" />
 
-  <project path="external/rust/crates/argh" name="platform/external/rust/crates/argh" groups="pdk" revision="6a2fa885f291ae1f32b28517d3fc0903936f1849" upstream="build-tools-release" />
+  <project path="external/rust/crates/arbitrary" name="platform/external/rust/crates/arbitrary" groups="pdk" revision="0633e81f7d7074b549eca0c85fd18e75f90452d4" />
 
-  <project path="external/rust/crates/argh_derive" name="platform/external/rust/crates/argh_derive" groups="pdk" revision="b6f5be82105423db278ba496aeda7c2e96e61847" upstream="build-tools-release" />
+  <project path="external/rust/crates/argh" name="platform/external/rust/crates/argh" groups="pdk" revision="91ba4baa977c0f08dec582c1bdf7145f50626a7a" />
 
-  <project path="external/rust/crates/argh_shared" name="platform/external/rust/crates/argh_shared" groups="pdk" revision="b3aad601076b250f80e9798d3396e1227f3f70b4" upstream="build-tools-release" />
+  <project path="external/rust/crates/argh_derive" name="platform/external/rust/crates/argh_derive" groups="pdk" revision="01802d5b96b604eed18d62202bcd15474fe841ec" />
 
-  <project path="external/rust/crates/ash" name="platform/external/rust/crates/ash" groups="pdk" revision="d35b1a6692d930b932217fb0812d590925cd80d0" upstream="build-tools-release" />
+  <project path="external/rust/crates/argh_shared" name="platform/external/rust/crates/argh_shared" groups="pdk" revision="fbb9b9d07f674470402fc676c418f13ba42fce15" />
 
-  <project path="external/rust/crates/async-stream" name="platform/external/rust/crates/async-stream" groups="pdk" revision="2a7e1d50db4747f257f53ad84b14d97958867ce3" upstream="build-tools-release" />
+  <project path="external/rust/crates/ash" name="platform/external/rust/crates/ash" groups="pdk" revision="2d9aa1ab664c081e7e38e92d86572e8de0096e81" />
 
-  <project path="external/rust/crates/async-stream-impl" name="platform/external/rust/crates/async-stream-impl" groups="pdk" revision="55eecbc853caf452d92d14357bbd6f8bb0b086ee" upstream="build-tools-release" />
+  <project path="external/rust/crates/async-stream" name="platform/external/rust/crates/async-stream" groups="pdk" revision="571547c24bc60f22f66604565428c665c6394a30" />
 
-  <project path="external/rust/crates/async-task" name="platform/external/rust/crates/async-task" groups="pdk" revision="357d1ef8144212a279baf182441e40aef6c5af19" upstream="build-tools-release" />
+  <project path="external/rust/crates/async-stream-impl" name="platform/external/rust/crates/async-stream-impl" groups="pdk" revision="8fe09aadc61b6148fa332dd17934142eed9e73d1" />
 
-  <project path="external/rust/crates/async-trait" name="platform/external/rust/crates/async-trait" groups="pdk" revision="428d3d1fef2fad0b785193e79a3917934f4b53ec" upstream="build-tools-release" />
+  <project path="external/rust/crates/async-task" name="platform/external/rust/crates/async-task" groups="pdk" revision="3ef2df78cdc6bc7972271f0828624e3004349ffc" />
 
-  <project path="external/rust/crates/atomic" name="platform/external/rust/crates/atomic" groups="pdk" revision="d3238d5b10435386aa3c99a3f076a4b947bd3176" upstream="build-tools-release" />
+  <project path="external/rust/crates/async-trait" name="platform/external/rust/crates/async-trait" groups="pdk" revision="1b148e5f2f4a8d28bcd007de0d7107a46d6bc4e1" />
 
-  <project path="external/rust/crates/atty" name="platform/external/rust/crates/atty" groups="pdk" revision="4462323d6e3989cac1bc5c1fd4b88d9c8a73aff4" upstream="build-tools-release" />
+  <project path="external/rust/crates/atomic" name="platform/external/rust/crates/atomic" groups="pdk" revision="bb91851e2c478167c1ae632aea8c09e7a14283ef" />
 
-  <project path="external/rust/crates/base64" name="platform/external/rust/crates/base64" groups="pdk" revision="b2b6ad2d75289b1bed2aa3cb7795c044116d742c" upstream="build-tools-release" />
+  <project path="external/rust/crates/atty" name="platform/external/rust/crates/atty" groups="pdk" revision="cb0b7352d2e31254f0a1005137fea9b88e93b0f0" />
 
-  <project path="external/rust/crates/bencher" name="platform/external/rust/crates/bencher" groups="pdk" revision="e8ea0458feddff69a254338d2ebc59066272637b" upstream="build-tools-release" />
+  <project path="external/rust/crates/base64" name="platform/external/rust/crates/base64" groups="pdk" revision="dc60041964ca7c7ef582c08756256874e613476c" />
 
-  <project path="external/rust/crates/bindgen" name="platform/external/rust/crates/bindgen" groups="pdk" revision="92c6e3cce60da021b5271decbba87ae2a5b48e67" upstream="build-tools-release" />
+  <project path="external/rust/crates/bencher" name="platform/external/rust/crates/bencher" groups="pdk" revision="1e094c435fecb3fcc8595f4d503280511fb1a12e" />
 
-  <project path="external/rust/crates/bindgen-cli" name="platform/external/rust/crates/bindgen-cli" groups="pdk" revision="dcc8bd28284b8063c60a930c402db5d640dbfb42" upstream="build-tools-release" />
+  <project path="external/rust/crates/bindgen" name="platform/external/rust/crates/bindgen" groups="pdk" revision="0aeb63660600d3c6b7547b5638ab0d13986f5bee" />
 
-  <project path="external/rust/crates/bitflags" name="platform/external/rust/crates/bitflags" groups="pdk" revision="b1394782e1163ebfab8a782f95353c48c6897afd" upstream="build-tools-release" />
+  <project path="external/rust/crates/bindgen-cli" name="platform/external/rust/crates/bindgen-cli" groups="pdk" revision="9b3825e6e31b4dd90ccb247f27059422ec5d90a8" />
 
-  <project path="external/rust/crates/bitreader" name="platform/external/rust/crates/bitreader" groups="pdk" revision="bf5c551e8bd2d3aae7b4aa5436d25b1435651878" upstream="build-tools-release" />
+  <project path="external/rust/crates/bitflags" name="platform/external/rust/crates/bitflags" groups="pdk" revision="6757853fcfa0404a685527c40eac8a6fe92c5b7a" />
 
-  <project path="external/rust/crates/bstr" name="platform/external/rust/crates/bstr" groups="pdk" revision="402125120653d14beda775ac127824644327e365" upstream="build-tools-release" />
+  <project path="external/rust/crates/bitreader" name="platform/external/rust/crates/bitreader" groups="pdk" revision="f2ffe5b19d044f8a014110efd6cf51ad05943e6b" />
 
-  <project path="external/rust/crates/buddy_system_allocator" name="platform/external/rust/crates/buddy_system_allocator" groups="pdk" revision="d1ce968746e25c4ab1b6d8699d6e3234cd2e83af" upstream="build-tools-release" />
+  <project path="external/rust/crates/bstr" name="platform/external/rust/crates/bstr" groups="pdk" revision="9c3b78a0196e5110bc575619b3aaac8cca726a99" />
 
-  <project path="external/rust/crates/bytemuck" name="platform/external/rust/crates/bytemuck" groups="pdk" revision="01cb863df92c884304ca2320a6a42c36a80c056f" upstream="build-tools-release" />
+  <project path="external/rust/crates/buddy_system_allocator" name="platform/external/rust/crates/buddy_system_allocator" groups="pdk" revision="d4c4cf4dc60bbe253fd289246fd1f76fbdc3b216" />
 
-  <project path="external/rust/crates/bytemuck_derive" name="platform/external/rust/crates/bytemuck_derive" groups="pdk" revision="412656322f1f0c1b8eda986237577f2410d15544" upstream="build-tools-release" />
+  <project path="external/rust/crates/bytemuck" name="platform/external/rust/crates/bytemuck" groups="pdk" revision="37ed39027251feeea83aaefd0c80f2c75f2b97f8" />
 
-  <project path="external/rust/crates/byteorder" name="platform/external/rust/crates/byteorder" groups="pdk" revision="b3103044aa4e62ead9cecf3fc174d49c7947a57f" upstream="build-tools-release" />
+  <project path="external/rust/crates/bytemuck_derive" name="platform/external/rust/crates/bytemuck_derive" groups="pdk" revision="541445325a36db06fed83a70cb100a09295bfb78" />
 
-  <project path="external/rust/crates/bytes" name="platform/external/rust/crates/bytes" groups="pdk" revision="bf414e947907045dd470da37c4268ef3bc4e50ed" upstream="build-tools-release" />
+  <project path="external/rust/crates/byteorder" name="platform/external/rust/crates/byteorder" groups="pdk" revision="3c5d9a5298efd09e48a43b0ff4e931d5a20fb9a3" />
 
-  <project path="external/rust/crates/cast" name="platform/external/rust/crates/cast" groups="pdk" revision="2eca4534d91637bdc9575d3c6da74261a63c9b97" upstream="build-tools-release" />
+  <project path="external/rust/crates/bytes" name="platform/external/rust/crates/bytes" groups="pdk" revision="6c384248956493e6fef2d95b88332b3ffd89ed2e" />
 
-  <project path="external/rust/crates/cesu8" name="platform/external/rust/crates/cesu8" groups="pdk" revision="cf5d61c56c02d39a07a879fef726304a698be7cc" upstream="build-tools-release" />
+  <project path="external/rust/crates/cast" name="platform/external/rust/crates/cast" groups="pdk" revision="c83b0310de8faabd23970489c8a280d59db00204" />
 
-  <project path="external/rust/crates/cexpr" name="platform/external/rust/crates/cexpr" groups="pdk" revision="3c056475c5cabe088c68d67db50a92006c80d50a" upstream="build-tools-release" />
+  <project path="external/rust/crates/cesu8" name="platform/external/rust/crates/cesu8" groups="pdk" revision="9fdfd7d9f46b00519cccc0887b8f4e5c73f4cb3a" />
 
-  <project path="external/rust/crates/cfg-if" name="platform/external/rust/crates/cfg-if" groups="pdk" revision="18ad26379581f75450a045952efcb927c44e716a" upstream="build-tools-release" />
+  <project path="external/rust/crates/cexpr" name="platform/external/rust/crates/cexpr" groups="pdk" revision="f7772966d909a56f1976b7ff69a170a3fb43586c" />
 
-  <project path="external/rust/crates/chrono" name="platform/external/rust/crates/chrono" groups="pdk" revision="5bf258c49beefe844bfde01971dab6aeac93bb9b" upstream="build-tools-release" />
+  <project path="external/rust/crates/cfg-if" name="platform/external/rust/crates/cfg-if" groups="pdk" revision="3ebea032a3afdfe6d54f4b34d49569c4db33910c" />
 
-  <project path="external/rust/crates/ciborium" name="platform/external/rust/crates/ciborium" groups="pdk" revision="0363f7524b3432be9af7113cdfd7530ca4fe6a3f" upstream="build-tools-release" />
+  <project path="external/rust/crates/chrono" name="platform/external/rust/crates/chrono" groups="pdk" revision="87474cffdf75aff513ca71fa8dca9648bd943545" />
 
-  <project path="external/rust/crates/ciborium-io" name="platform/external/rust/crates/ciborium-io" groups="pdk" revision="c6f5c5ce1e01977e4ee2cc9ffb59e32b08e1e904" upstream="build-tools-release" />
+  <project path="external/rust/crates/ciborium" name="platform/external/rust/crates/ciborium" groups="pdk" revision="3fd04c375c779efca78c0711d363fb228f72a167" />
 
-  <project path="external/rust/crates/ciborium-ll" name="platform/external/rust/crates/ciborium-ll" groups="pdk" revision="ab5c7fd21ac5e82c3e392441be68cde23b185ca9" upstream="build-tools-release" />
+  <project path="external/rust/crates/ciborium-io" name="platform/external/rust/crates/ciborium-io" groups="pdk" revision="44c49e15c76ffd5d105a3bb6cd787e3442db0221" />
 
-  <project path="external/rust/crates/clang-sys" name="platform/external/rust/crates/clang-sys" groups="pdk" revision="a186107827843b25e4a91c95f82d0f0a98a8310a" upstream="build-tools-release" />
+  <project path="external/rust/crates/ciborium-ll" name="platform/external/rust/crates/ciborium-ll" groups="pdk" revision="7819af45eadfedf09c075ec25bbff9c28afc2f0d" />
 
-  <project path="external/rust/crates/clap" name="platform/external/rust/crates/clap" groups="pdk" revision="ce8c52f90d8cba9d00a7c2fc2fd8969cfd17fb34" upstream="build-tools-release" />
+  <project path="external/rust/crates/clang-sys" name="platform/external/rust/crates/clang-sys" groups="pdk" revision="dd9ada038d8686d2a4e9a99ee3baa586c6b7d507" />
 
-  <project path="external/rust/crates/clap_derive" name="platform/external/rust/crates/clap_derive" groups="pdk" revision="ca2654e2699e4439aefede456767c4dbd68ed682" upstream="build-tools-release" />
+  <project path="external/rust/crates/clap" name="platform/external/rust/crates/clap" groups="pdk" revision="771e700e06c833f4eb0d65954dc5d2b88551c2e8" />
 
-  <project path="external/rust/crates/clap_lex" name="platform/external/rust/crates/clap_lex" groups="pdk" revision="0662878fab187d5522b8a73c4e5d073b63e1316b" upstream="build-tools-release" />
+  <project path="external/rust/crates/clap_derive" name="platform/external/rust/crates/clap_derive" groups="pdk" revision="36e17f0eadf4fd5e0f3646fccd4109c7ff8d1ea9" />
 
-  <project path="external/rust/crates/codespan-reporting" name="platform/external/rust/crates/codespan-reporting" groups="pdk" revision="c8ba286b131de118266717db60859a5e2e7fb875" upstream="build-tools-release" />
+  <project path="external/rust/crates/clap_lex" name="platform/external/rust/crates/clap_lex" groups="pdk" revision="6e205bf6931f2cb7e3afbb0d116f55477e0afdba" />
 
-  <project path="external/rust/crates/combine" name="platform/external/rust/crates/combine" groups="pdk" revision="967dded77c4ce9afb90d39938d64299d91535ff3" upstream="build-tools-release" />
+  <project path="external/rust/crates/codespan-reporting" name="platform/external/rust/crates/codespan-reporting" groups="pdk" revision="801957341e3394b6dec07068045c855f7167eee6" />
 
-  <project path="external/rust/crates/command-fds" name="platform/external/rust/crates/command-fds" groups="pdk" revision="d211c22243f6e5c95833f9ffeab721f6290abed2" upstream="build-tools-release" />
+  <project path="external/rust/crates/combine" name="platform/external/rust/crates/combine" groups="pdk" revision="e40851c31ba284819975357ce11b0e834ed713c8" />
 
-  <project path="external/rust/crates/const-oid" name="platform/external/rust/crates/const-oid" groups="pdk" revision="1bc677f205d248c78b0f94d081b638ff5c2556c4" upstream="build-tools-release" />
+  <project path="external/rust/crates/command-fds" name="platform/external/rust/crates/command-fds" groups="pdk" revision="424dde9453b16d67df19887978f0e36db5fa1ae2" />
 
-  <project path="external/rust/crates/coset" name="platform/external/rust/crates/coset" groups="pdk" revision="6ce089d9348cf678980232f983507f42692c1f8a" upstream="build-tools-release" />
+  <project path="external/rust/crates/const-oid" name="platform/external/rust/crates/const-oid" groups="pdk" revision="255aac42743c8b6a0b489b69bb38219d0765200b" />
 
-  <project path="external/rust/crates/crc32fast" name="platform/external/rust/crates/crc32fast" groups="pdk" revision="8f2695cb5c4d69f566a79155e0611169f93e2cfd" upstream="build-tools-release" />
+  <project path="external/rust/crates/coset" name="platform/external/rust/crates/coset" groups="pdk" revision="abf8ce4caaf9bcd20a9550a7bb700e5fee86670a" />
 
-  <project path="external/rust/crates/criterion" name="platform/external/rust/crates/criterion" groups="pdk" revision="3cbca85c3e295a6245c17e226e77fb9a504361b1" upstream="build-tools-release" />
+  <project path="external/rust/crates/crc32fast" name="platform/external/rust/crates/crc32fast" groups="pdk" revision="96d5dcb56ed299551dfa564632ad88737405ec84" />
 
-  <project path="external/rust/crates/criterion-plot" name="platform/external/rust/crates/criterion-plot" groups="pdk" revision="1a081c9fe90c4e9426b2f29fb42f590e6adcb6ca" upstream="build-tools-release" />
+  <project path="external/rust/crates/criterion" name="platform/external/rust/crates/criterion" groups="pdk" revision="3c41bc3b8cf59e41d9ef327f0f3d7aac2d97c374" />
 
-  <project path="external/rust/crates/crossbeam-channel" name="platform/external/rust/crates/crossbeam-channel" groups="pdk" revision="0f85eb8f6fcd9b683ba5d7e6f6ec1f023f868b85" upstream="build-tools-release" />
+  <project path="external/rust/crates/criterion-plot" name="platform/external/rust/crates/criterion-plot" groups="pdk" revision="677f6e10b9ae08acbb604266e30e64daf99c1cdc" />
 
-  <project path="external/rust/crates/crossbeam-deque" name="platform/external/rust/crates/crossbeam-deque" groups="pdk" revision="1c1b37197fa20bac2aa83e996fc6dba23d846e06" upstream="build-tools-release" />
+  <project path="external/rust/crates/crossbeam-channel" name="platform/external/rust/crates/crossbeam-channel" groups="pdk" revision="192582b72763e0372c1f41e1319d8ebd7bfef6fe" />
 
-  <project path="external/rust/crates/crossbeam-epoch" name="platform/external/rust/crates/crossbeam-epoch" groups="pdk" revision="1879ee28bb8e9396b07162c164fbe1faf97b7e13" upstream="build-tools-release" />
+  <project path="external/rust/crates/crossbeam-deque" name="platform/external/rust/crates/crossbeam-deque" groups="pdk" revision="fb040a1dcdde1dbeacb28d652cc2f4b0caf8c185" />
 
-  <project path="external/rust/crates/crossbeam-queue" name="platform/external/rust/crates/crossbeam-queue" groups="pdk" revision="b52ee335823d7327833868b2e79495e634730f51" upstream="build-tools-release" />
+  <project path="external/rust/crates/crossbeam-epoch" name="platform/external/rust/crates/crossbeam-epoch" groups="pdk" revision="1961a7f989260dd2a848a5407fdecba4a768028e" />
 
-  <project path="external/rust/crates/crossbeam-utils" name="platform/external/rust/crates/crossbeam-utils" groups="pdk" revision="ca36c9ab228971cbf9e77ab4c0aa37a072aecdea" upstream="build-tools-release" />
+  <project path="external/rust/crates/crossbeam-queue" name="platform/external/rust/crates/crossbeam-queue" groups="pdk" revision="06395933a9c7a2f084e0a0e51947700cba22b6d9" />
 
-  <project path="external/rust/crates/csv" name="platform/external/rust/crates/csv" groups="pdk" revision="c09dd8dde99457dda34982c7012c83ae0646c6a8" upstream="build-tools-release" />
+  <project path="external/rust/crates/crossbeam-utils" name="platform/external/rust/crates/crossbeam-utils" groups="pdk" revision="23b63d941c63b8c2a13254198e943609cb48c5b8" />
 
-  <project path="external/rust/crates/csv-core" name="platform/external/rust/crates/csv-core" groups="pdk" revision="f65187cb134f7cfd0f35ef0f01d1eee785989871" upstream="build-tools-release" />
+  <project path="external/rust/crates/csv" name="platform/external/rust/crates/csv" groups="pdk" revision="fee7fbe24c39dfee750b2fc458b62ead59a34513" />
 
-  <project path="external/rust/crates/dashmap" name="platform/external/rust/crates/dashmap" groups="pdk" revision="c9a76b2f6b93840ec555a28da61cdbc4053c18c0" upstream="build-tools-release" />
+  <project path="external/rust/crates/csv-core" name="platform/external/rust/crates/csv-core" groups="pdk" revision="427f30c14149c7b8d3f5b84865fa193a61f0bcb7" />
 
-  <project path="external/rust/crates/data-encoding" name="platform/external/rust/crates/data-encoding" groups="pdk" revision="d202c5d15cca2aea82cf433dc1b94f6b03d971f3" upstream="build-tools-release" />
+  <project path="external/rust/crates/dashmap" name="platform/external/rust/crates/dashmap" groups="pdk" revision="2c427939b85e42b2ae7e29aef1b134d91fb5510c" />
 
-  <project path="external/rust/crates/der" name="platform/external/rust/crates/der" groups="pdk" revision="f7b2de1c430224d21aa05d63376fc2cdd8d2825a" upstream="build-tools-release" />
+  <project path="external/rust/crates/data-encoding" name="platform/external/rust/crates/data-encoding" groups="pdk" revision="fb7dd79098267fbfc0e054531f29144fd39fcaa5" />
 
-  <project path="external/rust/crates/der_derive" name="platform/external/rust/crates/der_derive" groups="pdk" revision="d2968f455d5e7b96403dacefc410a73f5e0aa7c4" upstream="build-tools-release" />
+  <project path="external/rust/crates/der" name="platform/external/rust/crates/der" groups="pdk" revision="1f48b23c1dbd72b02115927ce29b5e6ace612a43" />
 
-  <project path="external/rust/crates/der-oid-macro" name="platform/external/rust/crates/der-oid-macro" groups="pdk" revision="c355510fb596bb3d009d3e337b9f8f956790c375" upstream="build-tools-release" />
+  <project path="external/rust/crates/der_derive" name="platform/external/rust/crates/der_derive" groups="pdk" revision="fb85710a2a4237244c5686b990048207deb003e3" />
 
-  <project path="external/rust/crates/der-parser" name="platform/external/rust/crates/der-parser" groups="pdk" revision="2d8b4330f2f5ff1bd4f86cb8fe70881db62672ed" upstream="build-tools-release" />
+  <project path="external/rust/crates/der-oid-macro" name="platform/external/rust/crates/der-oid-macro" groups="pdk" revision="4ce36623e3513cda1e1b12ac0e8e480b7ed4a77c" />
 
-  <project path="external/rust/crates/derive_arbitrary" name="platform/external/rust/crates/derive_arbitrary" groups="pdk" revision="668ea3914b69cad897019be0f821e65057badd36" upstream="build-tools-release" />
+  <project path="external/rust/crates/der-parser" name="platform/external/rust/crates/der-parser" groups="pdk" revision="0baa9769fb183a5f904a8b8070899513f106d71c" />
 
-  <project path="external/rust/crates/derive-getters" name="platform/external/rust/crates/derive-getters" groups="pdk" revision="a7da5b529561b497ebb03afc8d10826180d6c2cc" upstream="build-tools-release" />
+  <project path="external/rust/crates/derive_arbitrary" name="platform/external/rust/crates/derive_arbitrary" groups="pdk" revision="49476d88ce4ad8bc7333a41088b6d58e0771388a" />
 
-  <project path="external/rust/crates/document-features" name="platform/external/rust/crates/document-features" groups="pdk" revision="6c3a8925537aa61c1f15728c61cf587c89c24c1a" upstream="build-tools-release" />
+  <project path="external/rust/crates/derive-getters" name="platform/external/rust/crates/derive-getters" groups="pdk" revision="d042cc7acc7ef1a7c7c702a860bb4d7a34d4250f" />
 
-  <project path="external/rust/crates/downcast-rs" name="platform/external/rust/crates/downcast-rs" groups="pdk" revision="f76036cffd6ae59ebb35ce66f3d41c7a678dd6cb" upstream="build-tools-release" />
+  <project path="external/rust/crates/document-features" name="platform/external/rust/crates/document-features" groups="pdk" revision="cf4af946c7cf89f7f3876ba77667e9051dde8fe7" />
 
-  <project path="external/rust/crates/either" name="platform/external/rust/crates/either" groups="pdk" revision="b65b0cedb4ef6a25a2337890752bb2bddf9c18d0" upstream="build-tools-release" />
+  <project path="external/rust/crates/downcast-rs" name="platform/external/rust/crates/downcast-rs" groups="pdk" revision="d49fba62e10d3d2ac805124a9039c20151bf306f" />
 
-  <project path="external/rust/crates/enumn" name="platform/external/rust/crates/enumn" groups="pdk" revision="4a6a6fbfd5a8d36220ffd007b8faca6a9ccada0c" upstream="build-tools-release" />
+  <project path="external/rust/crates/either" name="platform/external/rust/crates/either" groups="pdk" revision="76fbc19489b37db24a254f946a5f521668352ea4" />
 
-  <project path="external/rust/crates/env_logger" name="platform/external/rust/crates/env_logger" groups="pdk" revision="3027a57d14cc47d87aa0d3e0d93d416d71c2033e" upstream="build-tools-release" />
+  <project path="external/rust/crates/enumn" name="platform/external/rust/crates/enumn" groups="pdk" revision="c683662d9855d710db275cf1343f6d6d4bdf10d5" />
 
-  <project path="external/rust/crates/fallible-iterator" name="platform/external/rust/crates/fallible-iterator" groups="pdk" revision="9e88ebbcb5d9c9bf622b99a117cfe267362a9967" upstream="build-tools-release" />
+  <project path="external/rust/crates/env_logger" name="platform/external/rust/crates/env_logger" groups="pdk" revision="0b6d7d7cb889ef8acb4a343b04be6a4435f5039b" />
 
-  <project path="external/rust/crates/fallible-streaming-iterator" name="platform/external/rust/crates/fallible-streaming-iterator" groups="pdk" revision="02dd9856f69ee6611c06172dbc3ee2f6d095380c" upstream="build-tools-release" />
+  <project path="external/rust/crates/fallible-iterator" name="platform/external/rust/crates/fallible-iterator" groups="pdk" revision="c3122ef986f30ff82a0e82138f833febe3ea8d69" />
 
-  <project path="external/rust/crates/fastrand" name="platform/external/rust/crates/fastrand" groups="pdk" revision="9785004511fb506341df38890c20dbbdc525c210" upstream="build-tools-release" />
+  <project path="external/rust/crates/fallible-streaming-iterator" name="platform/external/rust/crates/fallible-streaming-iterator" groups="pdk" revision="7cc3fb4d536e996799fb91b7d2fa7faa9e54e89e" />
 
-  <project path="external/rust/crates/flagset" name="platform/external/rust/crates/flagset" groups="pdk" revision="3f54d19ad0b5c91553337faee86f598c29e1a885" upstream="build-tools-release" />
+  <project path="external/rust/crates/fastrand" name="platform/external/rust/crates/fastrand" groups="pdk" revision="955b1092545fe08ba36b6fa7f58b7d3a3aa61411" />
 
-  <project path="external/rust/crates/flate2" name="platform/external/rust/crates/flate2" groups="pdk" revision="ae23c8160e8397ad4712ad68a48ad56283865080" upstream="build-tools-release" />
+  <project path="external/rust/crates/flagset" name="platform/external/rust/crates/flagset" groups="pdk" revision="7668966f43d6ee55837740624cbdb6e6affb346a" />
 
-  <project path="external/rust/crates/fnv" name="platform/external/rust/crates/fnv" groups="pdk" revision="c40e117540ca1f48cbb7784b24b501727d25dbca" upstream="build-tools-release" />
+  <project path="external/rust/crates/flate2" name="platform/external/rust/crates/flate2" groups="pdk" revision="bbd7c969df838d33f57a402aed07fd9223d7a2e7" />
 
-  <project path="external/rust/crates/foreign-types" name="platform/external/rust/crates/foreign-types" groups="pdk" revision="cae6f0984fe6b54b7aefde5d98f3a6207271ffad" upstream="build-tools-release" />
+  <project path="external/rust/crates/fnv" name="platform/external/rust/crates/fnv" groups="pdk" revision="417cb30d0a6fd286e87fe1fbb349f45b2b63f330" />
 
-  <project path="external/rust/crates/foreign-types-shared" name="platform/external/rust/crates/foreign-types-shared" groups="pdk" revision="b560b2a1bfacec283d20f8caf54c033e8ee2bd45" upstream="build-tools-release" />
+  <project path="external/rust/crates/foreign-types" name="platform/external/rust/crates/foreign-types" groups="pdk" revision="827e7a8b55b10d9d4ea3ab714cd5c32d537a0435" />
 
-  <project path="external/rust/crates/form_urlencoded" name="platform/external/rust/crates/form_urlencoded" groups="pdk" revision="f853d5f3b6d9361c40bdd96014ed8285c11460ad" upstream="build-tools-release" />
+  <project path="external/rust/crates/foreign-types-shared" name="platform/external/rust/crates/foreign-types-shared" groups="pdk" revision="07fa3e761791984828ac61ad6834a98ffe0c44b3" />
 
-  <project path="external/rust/crates/futures" name="platform/external/rust/crates/futures" groups="pdk" revision="647bbcab9373a4b65ef384f028728100f88adbca" upstream="build-tools-release" />
+  <project path="external/rust/crates/form_urlencoded" name="platform/external/rust/crates/form_urlencoded" groups="pdk" revision="b3175f4228092a394e8173703894566dc51f447f" />
 
-  <project path="external/rust/crates/futures-channel" name="platform/external/rust/crates/futures-channel" groups="pdk" revision="5298717059b168121a90b4e626910301050c2e8f" upstream="build-tools-release" />
+  <project path="external/rust/crates/futures" name="platform/external/rust/crates/futures" groups="pdk" revision="b1cd329b8b7360a9835f85cc8407389418d17f87" />
 
-  <project path="external/rust/crates/futures-core" name="platform/external/rust/crates/futures-core" groups="pdk" revision="e45cc30b03da0b39e739eb7b8f726a0c9ef7a674" upstream="build-tools-release" />
+  <project path="external/rust/crates/futures-channel" name="platform/external/rust/crates/futures-channel" groups="pdk" revision="d82dbe12bf7fe587ff1aae33dff3073eee16ada9" />
 
-  <project path="external/rust/crates/futures-executor" name="platform/external/rust/crates/futures-executor" groups="pdk" revision="05cf52bfd49c6c1c41588d152106da9c5b3e2afe" upstream="build-tools-release" />
+  <project path="external/rust/crates/futures-core" name="platform/external/rust/crates/futures-core" groups="pdk" revision="ea3551432059a7e65af0152d4a2094a35390c034" />
 
-  <project path="external/rust/crates/futures-io" name="platform/external/rust/crates/futures-io" groups="pdk" revision="d4f643fec6cbb48f8a9717fdc4e84f29c79ad479" upstream="build-tools-release" />
+  <project path="external/rust/crates/futures-executor" name="platform/external/rust/crates/futures-executor" groups="pdk" revision="7c3f3caf363db980320f7242c2d45a5666d4a4e5" />
 
-  <project path="external/rust/crates/futures-macro" name="platform/external/rust/crates/futures-macro" groups="pdk" revision="85189511ad9bec405b24429e6bf124e96252b3bb" upstream="build-tools-release" />
+  <project path="external/rust/crates/futures-io" name="platform/external/rust/crates/futures-io" groups="pdk" revision="f9e81715fe36775967033767e1cdcf91ceab1eba" />
 
-  <project path="external/rust/crates/futures-sink" name="platform/external/rust/crates/futures-sink" groups="pdk" revision="4a19b96495cbdb7dea2461293a51326e5363ee17" upstream="build-tools-release" />
+  <project path="external/rust/crates/futures-macro" name="platform/external/rust/crates/futures-macro" groups="pdk" revision="754e9aef3e6eedcc13f0a2b70d5325f039e88fbd" />
 
-  <project path="external/rust/crates/futures-task" name="platform/external/rust/crates/futures-task" groups="pdk" revision="6867922ffbf61246682982dea72b9c81078aba8e" upstream="build-tools-release" />
+  <project path="external/rust/crates/futures-sink" name="platform/external/rust/crates/futures-sink" groups="pdk" revision="91a863a99174a85ff8ea236c2242d905dad1b796" />
 
-  <project path="external/rust/crates/futures-test" name="platform/external/rust/crates/futures-test" groups="pdk" revision="888d9eb9dc229732345341aa70aba54aafde5695" upstream="build-tools-release" />
+  <project path="external/rust/crates/futures-task" name="platform/external/rust/crates/futures-task" groups="pdk" revision="717d64d9eb32ebfcfb4acf56f7b3ce7bac1b334e" />
 
-  <project path="external/rust/crates/futures-util" name="platform/external/rust/crates/futures-util" groups="pdk" revision="f4d7d5b62770d3a447217c5d2433d23fb15a001a" upstream="build-tools-release" />
+  <project path="external/rust/crates/futures-test" name="platform/external/rust/crates/futures-test" groups="pdk" revision="569dd7a655b38a0e5cff3464e94c76ca8a7d85df" />
 
-  <project path="external/rust/crates/fxhash" name="platform/external/rust/crates/fxhash" groups="pdk" revision="e06f70257a0f46d86a3cafcfc8a42e7dc1cf5073" upstream="build-tools-release" />
+  <project path="external/rust/crates/futures-util" name="platform/external/rust/crates/futures-util" groups="pdk" revision="dfa0007fee72d1f513e6446fab6208c3489d09f2" />
 
-  <project path="external/rust/crates/gdbstub" name="platform/external/rust/crates/gdbstub" groups="pdk" revision="2c219e90069e90aaeb0c2fdd3f70d46a6a102a9a" upstream="build-tools-release" />
+  <project path="external/rust/crates/fxhash" name="platform/external/rust/crates/fxhash" groups="pdk" revision="f7863a4978b90e04f375ea8d14209af78bbcf100" />
 
-  <project path="external/rust/crates/gdbstub_arch" name="platform/external/rust/crates/gdbstub_arch" groups="pdk" revision="372ec18db87773b5dbb59854696466880de8f319" upstream="build-tools-release" />
+  <project path="external/rust/crates/gdbstub" name="platform/external/rust/crates/gdbstub" groups="pdk" revision="869755d131b32738435e219c23ecaea798c5b2b1" />
 
-  <project path="external/rust/crates/getrandom" name="platform/external/rust/crates/getrandom" groups="pdk" revision="1166b5a020e4363adff50001c4cb5dff8fe6979f" upstream="build-tools-release" />
+  <project path="external/rust/crates/gdbstub_arch" name="platform/external/rust/crates/gdbstub_arch" groups="pdk" revision="af25bfcba6d5b472bc7d6d61d510dc235220d827" />
 
-  <project path="external/rust/crates/glam" name="platform/external/rust/crates/glam" groups="pdk" revision="74e9eaf952e41f8ff3eb0d6e52c77577c15ffe98" upstream="build-tools-release" />
+  <project path="external/rust/crates/getrandom" name="platform/external/rust/crates/getrandom" groups="pdk" revision="aee94a77bde64725a272de621cb6945543a1b956" />
 
-  <project path="external/rust/crates/glob" name="platform/external/rust/crates/glob" groups="pdk" revision="7e9e3d6dabd3c6a73663a12c2c3985bbedd6c67b" upstream="build-tools-release" />
+  <project path="external/rust/crates/glam" name="platform/external/rust/crates/glam" groups="pdk" revision="f41c977758a54081a0ea2a2736b5432db14e67c6" />
 
-  <project path="external/rust/crates/googletest" name="platform/external/rust/crates/googletest" groups="pdk" revision="8ca7fe9cd510cdea0222b3efd835094969c71216" upstream="build-tools-release" />
+  <project path="external/rust/crates/glob" name="platform/external/rust/crates/glob" groups="pdk" revision="72a68b7de2590931b27aa49d10a01bcd3f3cb447" />
 
-  <project path="external/rust/crates/grpcio" name="platform/external/rust/crates/grpcio" groups="pdk" revision="2e204558eecb35808410126db7b802f769b93b46" upstream="build-tools-release" />
+  <project path="external/rust/crates/googletest" name="platform/external/rust/crates/googletest" groups="pdk" revision="b9ca530592671f1a59a16a89d0a3a78ec7075799" />
 
-  <project path="external/rust/crates/grpcio-compiler" name="platform/external/rust/crates/grpcio-compiler" groups="pdk" revision="dea50f5b6822f5b4d4951ded681458ba3df35fdc" upstream="build-tools-release" />
+  <project path="external/rust/crates/grpcio" name="platform/external/rust/crates/grpcio" groups="pdk" revision="41ad90943cf55b2050b3f95155c860cbac91902c" />
 
-  <project path="external/rust/crates/grpcio-sys" name="platform/external/rust/crates/grpcio-sys" groups="pdk" revision="7cb3d2ee13577760f931d89329be9169c3282384" upstream="build-tools-release" />
+  <project path="external/rust/crates/grpcio-compiler" name="platform/external/rust/crates/grpcio-compiler" groups="pdk" revision="84496fb9bbb74a1b6943679d35baa1e5467bf246" />
 
-  <project path="external/rust/crates/half" name="platform/external/rust/crates/half" groups="pdk" revision="007ac540c577e90b518eefc4a8dbb8ca73dfceb7" upstream="build-tools-release" />
+  <project path="external/rust/crates/grpcio-sys" name="platform/external/rust/crates/grpcio-sys" groups="pdk" revision="3897c96070e3c5b238cb144609bd288b3ded0107" />
 
-  <project path="external/rust/crates/hashbrown" name="platform/external/rust/crates/hashbrown" groups="pdk" revision="6972b78a5ba8daa58448fa854a8e1e57314765a1" upstream="build-tools-release" />
+  <project path="external/rust/crates/half" name="platform/external/rust/crates/half" groups="pdk" revision="dd212d6e138c20293dba50ffb5158b4621a9d21b" />
 
-  <project path="external/rust/crates/hashlink" name="platform/external/rust/crates/hashlink" groups="pdk" revision="684ad7fd7785dffe0e6f769be345a7bf6a17d5bb" upstream="build-tools-release" />
+  <project path="external/rust/crates/hashbrown" name="platform/external/rust/crates/hashbrown" groups="pdk" revision="eb8f853b5882803df2b5031e812eb42b7fe3fe71" />
 
-  <project path="external/rust/crates/heck" name="platform/external/rust/crates/heck" groups="pdk" revision="afc62d369652d50a3831150d181a4caebbbf649a" upstream="build-tools-release" />
+  <project path="external/rust/crates/hashlink" name="platform/external/rust/crates/hashlink" groups="pdk" revision="694461bc9f496ee157e282d81363708e80c0859a" />
 
-  <project path="external/rust/crates/hex" name="platform/external/rust/crates/hex" groups="pdk" revision="3d31c17c5bf15ad436dae313b4274c286a1c1650" upstream="build-tools-release" />
+  <project path="external/rust/crates/heck" name="platform/external/rust/crates/heck" groups="pdk" revision="c8658f1f426dc2b04de827b6eb05886223c1d8c5" />
 
-  <project path="external/rust/crates/http" name="platform/external/rust/crates/http" groups="pdk" revision="3bc195925988d92749ffbe1687b6fe88b2020388" upstream="build-tools-release" />
+  <project path="external/rust/crates/hex" name="platform/external/rust/crates/hex" groups="pdk" revision="2add8fd30fbadd1fbacdffba6d2990f1c94d295b" />
 
-  <project path="external/rust/crates/httparse" name="platform/external/rust/crates/httparse" groups="pdk" revision="d7eddc3813a92724b3ddb0a007abfc032ef99509" upstream="build-tools-release" />
+  <project path="external/rust/crates/http" name="platform/external/rust/crates/http" groups="pdk" revision="af7b9e046897ff82ab252b66f3b434da69982136" />
 
-  <project path="external/rust/crates/idna" name="platform/external/rust/crates/idna" groups="pdk" revision="84f36eb2ba529d65c0492c4f87a41bd396d8c516" upstream="build-tools-release" />
+  <project path="external/rust/crates/httparse" name="platform/external/rust/crates/httparse" groups="pdk" revision="ae57b29121632fc9654734ad5ea017fc93692498" />
 
-  <project path="external/rust/crates/indexmap" name="platform/external/rust/crates/indexmap" groups="pdk" revision="a21842341985d785558b5f282e75294163aa6607" upstream="build-tools-release" />
+  <project path="external/rust/crates/idna" name="platform/external/rust/crates/idna" groups="pdk" revision="7a7e2421f63ffb7b586547783eaec5fbc3216cef" />
 
-  <project path="external/rust/crates/instant" name="platform/external/rust/crates/instant" groups="pdk" revision="843e3eb56b59b5708ce7b29755d7156501f5aae5" upstream="build-tools-release" />
+  <project path="external/rust/crates/indexmap" name="platform/external/rust/crates/indexmap" groups="pdk" revision="56e9f07225265331ee2a48d3826936a2fae25476" />
 
-  <project path="external/rust/crates/intrusive-collections" name="platform/external/rust/crates/intrusive-collections" groups="pdk" revision="fc2380b919026ef2528e24b57760ecc83d7faf8c" upstream="build-tools-release" />
+  <project path="external/rust/crates/instant" name="platform/external/rust/crates/instant" groups="pdk" revision="bb0c2e847ec1ecbd5ee0b5d125676012b4c4016e" />
 
-  <project path="external/rust/crates/itertools" name="platform/external/rust/crates/itertools" groups="pdk" revision="f13249284dc938ceb35100a70f75316e03c5b2ad" upstream="build-tools-release" />
+  <project path="external/rust/crates/intrusive-collections" name="platform/external/rust/crates/intrusive-collections" groups="pdk" revision="2db437e1c023f850fc966334b8d11b06e130c9d9" />
 
-  <project path="external/rust/crates/itoa" name="platform/external/rust/crates/itoa" groups="pdk" revision="aba400804eac523a8863f6e0a54c4e55b7b04eb8" upstream="build-tools-release" />
+  <project path="external/rust/crates/itertools" name="platform/external/rust/crates/itertools" groups="pdk" revision="a6c6d18e2bf87ab642356e12dcae5014ffc0b70a" />
 
-  <project path="external/rust/crates/jni" name="platform/external/rust/crates/jni" groups="pdk" revision="280e75b288cd4371b8ac37b5f7e1d8bca6a5a82e" upstream="build-tools-release" />
+  <project path="external/rust/crates/itoa" name="platform/external/rust/crates/itoa" groups="pdk" revision="5068c0ddc14aeb3ed5c894cabc22b0d264af8f61" />
 
-  <project path="external/rust/crates/jni-sys" name="platform/external/rust/crates/jni-sys" groups="pdk" revision="0a20c3b738a189aa7174853f9aef27a6f9de0988" upstream="build-tools-release" />
+  <project path="external/rust/crates/jni" name="platform/external/rust/crates/jni" groups="pdk" revision="7f03d9546ea5f8e5122adee4bf9bf44c99f24dd2" />
 
-  <project path="external/rust/crates/kernlog" name="platform/external/rust/crates/kernlog" groups="pdk" revision="8cdf20fbb28e5eb49544e30d47e3a0d1d5647be8" upstream="build-tools-release" />
+  <project path="external/rust/crates/jni-sys" name="platform/external/rust/crates/jni-sys" groups="pdk" revision="4d8ba157f6b3c2c7725c98d700e2c86ce8ae0099" />
 
-  <project path="external/rust/crates/lazy_static" name="platform/external/rust/crates/lazy_static" groups="pdk" revision="9254acbbec0bad1310dc60dccb5b3d5256182a0a" upstream="build-tools-release" />
+  <project path="external/rust/crates/kernlog" name="platform/external/rust/crates/kernlog" groups="pdk" revision="52f94ca7086c0b9a4a6dc2d7a27cbe0d47cd6d9f" />
 
-  <project path="external/rust/crates/lazycell" name="platform/external/rust/crates/lazycell" groups="pdk" revision="774c3c03286b3a31c5e232d0512d8f79e4fbc1bf" upstream="build-tools-release" />
+  <project path="external/rust/crates/lazy_static" name="platform/external/rust/crates/lazy_static" groups="pdk" revision="0df65ef6ea4d10d08e9f790c29fdc7a1f55566bc" />
 
-  <project path="external/rust/crates/libc" name="platform/external/rust/crates/libc" groups="pdk" revision="910bdc605b0f9d1bdb17c75e17e7552d0522e6dd" upstream="build-tools-release" />
+  <project path="external/rust/crates/lazycell" name="platform/external/rust/crates/lazycell" groups="pdk" revision="aa4733b22957e7b30ac82f26fcd35937016cdd40" />
 
-  <project path="external/rust/crates/libfuzzer-sys" name="platform/external/rust/crates/libfuzzer-sys" groups="pdk" revision="37089b4fd4c60e8405e1c9151294a928832ea047" upstream="build-tools-release" />
+  <project path="external/rust/crates/libc" name="platform/external/rust/crates/libc" groups="pdk" revision="3867c0f6f416cc52c1ce762ca928eece914b56e9" />
 
-  <project path="external/rust/crates/libloading" name="platform/external/rust/crates/libloading" groups="pdk" revision="c093a9bf826bf2fc7e6814a1b48de3839c6e7268" upstream="build-tools-release" />
+  <project path="external/rust/crates/libfuzzer-sys" name="platform/external/rust/crates/libfuzzer-sys" groups="pdk" revision="fe224a6ea86551887589e3cd030090c37b088d7f" />
 
-  <project path="external/rust/crates/libm" name="platform/external/rust/crates/libm" groups="pdk" revision="b069224f45b08432df78eb0649d736fd25505c94" upstream="build-tools-release" />
+  <project path="external/rust/crates/libloading" name="platform/external/rust/crates/libloading" groups="pdk" revision="dae5fb0729cc7bd7ce8ca507d6aee323e40d7b5a" />
 
-  <project path="external/rust/crates/libsqlite3-sys" name="platform/external/rust/crates/libsqlite3-sys" groups="pdk" revision="5e54d02a33725ff2e9ba82a5ae6b5e3742b5a65b" upstream="build-tools-release" />
+  <project path="external/rust/crates/libm" name="platform/external/rust/crates/libm" groups="pdk" revision="b91b23d8cc8e16021cf56b0caf61ccf166377575" />
 
-  <project path="external/rust/crates/libtest-mimic" name="platform/external/rust/crates/libtest-mimic" groups="pdk" revision="5472eae63fc89cb6b7ce75770ead9a4009611ac0" upstream="build-tools-release" />
+  <project path="external/rust/crates/libsqlite3-sys" name="platform/external/rust/crates/libsqlite3-sys" groups="pdk" revision="16475c68547640fd545d6d20a7431f66a75c04bc" />
 
-  <project path="external/rust/crates/libz-sys" name="platform/external/rust/crates/libz-sys" groups="pdk" revision="69d31d146a378efb425482727cd66177581eee63" upstream="build-tools-release" />
+  <project path="external/rust/crates/libtest-mimic" name="platform/external/rust/crates/libtest-mimic" groups="pdk" revision="0c073afe756e03fced61b36f8618818390dd1225" />
 
-  <project path="external/rust/crates/linked-hash-map" name="platform/external/rust/crates/linked-hash-map" groups="pdk" revision="1cec4e0b795aeb71ebf99f0a0139ceaa955fab7d" upstream="build-tools-release" />
+  <project path="external/rust/crates/libz-sys" name="platform/external/rust/crates/libz-sys" groups="pdk" revision="4086f0ae0109a7edeef0b823d1f0fc077a5ec218" />
 
-  <project path="external/rust/crates/linkme" name="platform/external/rust/crates/linkme" groups="pdk" revision="81961b6be67a191566c9ab01c9c84bd76093fe8b" upstream="build-tools-release" />
+  <project path="external/rust/crates/linked-hash-map" name="platform/external/rust/crates/linked-hash-map" groups="pdk" revision="531878b3e34bdd40910556498ad5aa4792c3a540" />
 
-  <project path="external/rust/crates/linkme-impl" name="platform/external/rust/crates/linkme-impl" groups="pdk" revision="9a944b935def09cf318d73a51d8d03d58590775b" upstream="build-tools-release" />
+  <project path="external/rust/crates/linkme" name="platform/external/rust/crates/linkme" groups="pdk" revision="92bd1db33dff203fb872b70d43ec2023320b01ca" />
 
-  <project path="external/rust/crates/litrs" name="platform/external/rust/crates/litrs" groups="pdk" revision="aa988ee24fbbf16614be5235f870c49493107bfb" upstream="build-tools-release" />
+  <project path="external/rust/crates/linkme-impl" name="platform/external/rust/crates/linkme-impl" groups="pdk" revision="91683d97fa7d5259270fc996df31262df9d1f6b1" />
 
-  <project path="external/rust/crates/lock_api" name="platform/external/rust/crates/lock_api" groups="pdk" revision="2707cf1107c39e88b5d4de4714fea33fdd8b7277" upstream="build-tools-release" />
+  <project path="external/rust/crates/litrs" name="platform/external/rust/crates/litrs" groups="pdk" revision="2f42686fcf078d4411a99834acb11c98f132577f" />
 
-  <project path="external/rust/crates/log" name="platform/external/rust/crates/log" groups="pdk" revision="203e649a9fd516559a001761ae21bd4b3c8a5e01" upstream="build-tools-release" />
+  <project path="external/rust/crates/lock_api" name="platform/external/rust/crates/lock_api" groups="pdk" revision="971fc76cd163dc8016aab479988e464de65d8db3" />
 
-  <project path="external/rust/crates/lru-cache" name="platform/external/rust/crates/lru-cache" groups="pdk" revision="e503304b491d4acd13d5834194bc24c810359f28" upstream="build-tools-release" />
+  <project path="external/rust/crates/log" name="platform/external/rust/crates/log" groups="pdk" revision="79410405c91c1781fa6742cf5c01f5109601bc5d" />
 
-  <project path="external/rust/crates/macaddr" name="platform/external/rust/crates/macaddr" groups="pdk" revision="e0bfe07e6e79f728964757d6e7268203633592e5" upstream="build-tools-release" />
+  <project path="external/rust/crates/lru-cache" name="platform/external/rust/crates/lru-cache" groups="pdk" revision="0f760f78e61088d08853a34379441286ceebc124" />
 
-  <project path="external/rust/crates/managed" name="platform/external/rust/crates/managed" groups="pdk" revision="6b9dab83a466b0488f5f3c674f5defa9a6c973d7" upstream="build-tools-release" />
+  <project path="external/rust/crates/macaddr" name="platform/external/rust/crates/macaddr" groups="pdk" revision="62be257db90e7f85f8c687f8a3d7183c560a5626" />
 
-  <project path="external/rust/crates/memchr" name="platform/external/rust/crates/memchr" groups="pdk" revision="99f081a1310058e0820a6b85fc287829f9be0294" upstream="build-tools-release" />
+  <project path="external/rust/crates/managed" name="platform/external/rust/crates/managed" groups="pdk" revision="1974a8c41d2c4366a4973cbc7cf42e2c0c4c0127" />
 
-  <project path="external/rust/crates/memmap2" name="platform/external/rust/crates/memmap2" groups="pdk" revision="870ade2c96953f86a823c5a18a8451c5a9531ffd" upstream="build-tools-release" />
+  <project path="external/rust/crates/memchr" name="platform/external/rust/crates/memchr" groups="pdk" revision="f82ce74da545120ab61b1fd733a9af1f99ca10f2" />
 
-  <project path="external/rust/crates/memoffset" name="platform/external/rust/crates/memoffset" groups="pdk" revision="459da9fd049b1d85148566cf1e69362d59b4d07c" upstream="build-tools-release" />
+  <project path="external/rust/crates/memmap2" name="platform/external/rust/crates/memmap2" groups="pdk" revision="95e7c7efa08a19e2dfb8c31207d745686fe32c72" />
 
-  <project path="external/rust/crates/merge" name="platform/external/rust/crates/merge" groups="pdk" revision="7d087858059f7a36e0ce21abaeda85ee0c94fa9e" upstream="build-tools-release" />
+  <project path="external/rust/crates/memoffset" name="platform/external/rust/crates/memoffset" groups="pdk" revision="7b2a5df808fc7d80e02b9f86e9b4d467a45eb96c" />
 
-  <project path="external/rust/crates/merge_derive" name="platform/external/rust/crates/merge_derive" groups="pdk" revision="97031e89e754bf845edfb7cdc3ce22e561aebb9c" upstream="build-tools-release" />
+  <project path="external/rust/crates/merge" name="platform/external/rust/crates/merge" groups="pdk" revision="415d436d93b8c5745a180c2ea5ae601ea3b84f1d" />
 
-  <project path="external/rust/crates/miette" name="platform/external/rust/crates/miette" groups="pdk" revision="adff9da1d92c5d4c2cf38bcf5237cd3f541ec794" upstream="build-tools-release" />
+  <project path="external/rust/crates/merge_derive" name="platform/external/rust/crates/merge_derive" groups="pdk" revision="ec71520b9fce29650875e4d5d1eb5851f8b928b8" />
 
-  <project path="external/rust/crates/miette-derive" name="platform/external/rust/crates/miette-derive" groups="pdk" revision="6937b338cadc1cdae2ca45b21870638a7170e473" upstream="build-tools-release" />
+  <project path="external/rust/crates/miette" name="platform/external/rust/crates/miette" groups="pdk" revision="0f88b7fea5485b9526b8429e6a0ce5262864c78b" />
 
-  <project path="external/rust/crates/minimal-lexical" name="platform/external/rust/crates/minimal-lexical" groups="pdk" revision="656ad474f89ad3ad6e7f13a6b10eb94a6ea370c9" upstream="build-tools-release" />
+  <project path="external/rust/crates/miette-derive" name="platform/external/rust/crates/miette-derive" groups="pdk" revision="4856dd17589ce0d6da2266a6259ffa40457627a3" />
 
-  <project path="external/rust/crates/mio" name="platform/external/rust/crates/mio" groups="pdk" revision="1b0c1cf226482a1fbae9084cc9aab25e51fd73db" upstream="build-tools-release" />
+  <project path="external/rust/crates/minimal-lexical" name="platform/external/rust/crates/minimal-lexical" groups="pdk" revision="6339387246f5b720279edcedb7c6744766651eb7" />
 
-  <project path="external/rust/crates/moveit" name="platform/external/rust/crates/moveit" groups="pdk" revision="0a0990ecb3f014e4f594f627245c03c25ad4a58e" upstream="build-tools-release" />
+  <project path="external/rust/crates/mio" name="platform/external/rust/crates/mio" groups="pdk" revision="3550605968d062423b2d146a5df5ecbd1ac51367" />
 
-  <project path="external/rust/crates/named-lock" name="platform/external/rust/crates/named-lock" groups="pdk" revision="fd38d35251b4fcb0089e133a21185901a3cdbc40" upstream="build-tools-release" />
+  <project path="external/rust/crates/moveit" name="platform/external/rust/crates/moveit" groups="pdk" revision="6c87a19e214938c8c9d6e62f13d5f2c52769bc26" />
 
-  <project path="external/rust/crates/nix" name="platform/external/rust/crates/nix" groups="pdk" revision="6ff4f651462967eb9c02c54f770049350e3dac1a" upstream="build-tools-release" />
+  <project path="external/rust/crates/named-lock" name="platform/external/rust/crates/named-lock" groups="pdk" revision="e7b3982759e54ac2859ff94108b0a14390c5ff17" />
 
-  <project path="external/rust/crates/no-panic" name="platform/external/rust/crates/no-panic" groups="pdk" revision="6a23504f14b4f50c6bae184ae84460803396f509" upstream="build-tools-release" />
+  <project path="external/rust/crates/nix" name="platform/external/rust/crates/nix" groups="pdk" revision="675f4f597c594f89c7950a4b3cc804b567818fb5" />
 
-  <project path="external/rust/crates/nom" name="platform/external/rust/crates/nom" groups="pdk" revision="2aa3bebc08d143b4a8d6c6c33ee20b5fb983b937" upstream="build-tools-release" />
+  <project path="external/rust/crates/no-panic" name="platform/external/rust/crates/no-panic" groups="pdk" revision="96776d4684d041036024f0a2bee998d153ed59c6" />
 
-  <project path="external/rust/crates/num-bigint" name="platform/external/rust/crates/num-bigint" groups="pdk" revision="091ca442e463455cdeead820566d34d68e0e65c6" upstream="build-tools-release" />
+  <project path="external/rust/crates/nom" name="platform/external/rust/crates/nom" groups="pdk" revision="f870357765f1ba6a481c94795251a7839f0de6e7" />
 
-  <project path="external/rust/crates/num-derive" name="platform/external/rust/crates/num-derive" groups="pdk" revision="5c7f90ac870075ea7c9fb8fd27dbad1561546927" upstream="build-tools-release" />
+  <project path="external/rust/crates/num-bigint" name="platform/external/rust/crates/num-bigint" groups="pdk" revision="494f446c4450d9897f555e275aa25f5dfcc12b93" />
 
-  <project path="external/rust/crates/num-integer" name="platform/external/rust/crates/num-integer" groups="pdk" revision="59af9136214c50942d78c9439f6ecf9e63481029" upstream="build-tools-release" />
+  <project path="external/rust/crates/num-derive" name="platform/external/rust/crates/num-derive" groups="pdk" revision="ffaa3fed1608ce6849bb7c528bed8f99421da125" />
 
-  <project path="external/rust/crates/num-traits" name="platform/external/rust/crates/num-traits" groups="pdk" revision="1fd5a5186c4def1124c496244c6b432929751a99" upstream="build-tools-release" />
+  <project path="external/rust/crates/num-integer" name="platform/external/rust/crates/num-integer" groups="pdk" revision="47886d52080999ce89055287b4106d272d980b01" />
 
-  <project path="external/rust/crates/num_cpus" name="platform/external/rust/crates/num_cpus" groups="pdk" revision="7037d80b3df20e4ea47939349b52d7d55444547b" upstream="build-tools-release" />
+  <project path="external/rust/crates/num-traits" name="platform/external/rust/crates/num-traits" groups="pdk" revision="c3030dc5eff9fc16c05cf2d1e4b7badc3e76cff5" />
 
-  <project path="external/rust/crates/octets" name="platform/external/rust/crates/octets" groups="pdk" revision="e731d6f61e0926cf0ce42d222bed0c480c013553" upstream="build-tools-release" />
+  <project path="external/rust/crates/num_cpus" name="platform/external/rust/crates/num_cpus" groups="pdk" revision="07e8b1ecf987f935fd29b8695a9519a128b25a69" />
 
-  <project path="external/rust/crates/oid-registry" name="platform/external/rust/crates/oid-registry" groups="pdk" revision="0d864f82820674a2ed7c80b6d84ed886cf11fcce" upstream="build-tools-release" />
+  <project path="external/rust/crates/octets" name="platform/external/rust/crates/octets" groups="pdk" revision="1be1ec18adf286654ceaabdcd71de1db24a86336" />
 
-  <project path="external/rust/crates/once_cell" name="platform/external/rust/crates/once_cell" groups="pdk" revision="5f4d4224e6a925d203d3ad62b255afe0196d16d5" upstream="build-tools-release" />
+  <project path="external/rust/crates/oid-registry" name="platform/external/rust/crates/oid-registry" groups="pdk" revision="0c9bf2fe1896ef737e63fb69c84a4f92262d89db" />
 
-  <project path="external/rust/crates/oorandom" name="platform/external/rust/crates/oorandom" groups="pdk" revision="013d3a2f2ba81913be72597dc02ba2076aea9194" upstream="build-tools-release" />
+  <project path="external/rust/crates/once_cell" name="platform/external/rust/crates/once_cell" groups="pdk" revision="80c59ac8477ecb18e8bfc90c48ce0dc48d276cd3" />
 
-  <project path="external/rust/crates/openssl" name="platform/external/rust/crates/openssl" groups="pdk" revision="fccf7041d5a17fd9f7dcd2a5960f904101148a6f" upstream="build-tools-release" />
+  <project path="external/rust/crates/oorandom" name="platform/external/rust/crates/oorandom" groups="pdk" revision="d2603e10fbe87cbaf93b678c7f38ef1b6ff2aca5" />
 
-  <project path="external/rust/crates/openssl-macros" name="platform/external/rust/crates/openssl-macros" groups="pdk" revision="fbbb68e47785033b3a633f747ed3b512074820fb" upstream="build-tools-release" />
+  <project path="external/rust/crates/openssl" name="platform/external/rust/crates/openssl" groups="pdk" revision="b29021433903b08acdb8c44e598d5771f57498a0" />
 
-  <project path="external/rust/crates/os_str_bytes" name="platform/external/rust/crates/os_str_bytes" groups="pdk" revision="090aec926c154c44edbb63d9dc96f6dcc40f9ad7" upstream="build-tools-release" />
+  <project path="external/rust/crates/openssl-macros" name="platform/external/rust/crates/openssl-macros" groups="pdk" revision="f32dcbf81a5721a6dacb5a1afd0474e7e038d769" />
 
-  <project path="external/rust/crates/parking_lot" name="platform/external/rust/crates/parking_lot" groups="pdk" revision="1fb3c14894169f760f0ce5672ada8569b64b1917" upstream="build-tools-release" />
+  <project path="external/rust/crates/os_str_bytes" name="platform/external/rust/crates/os_str_bytes" groups="pdk" revision="244d7fd600857570e30f87b4a4dad4671d4db85b" />
 
-  <project path="external/rust/crates/parking_lot_core" name="platform/external/rust/crates/parking_lot_core" groups="pdk" revision="507a3f01fb20bc15b8ea8aba648335714d80d4c5" upstream="build-tools-release" />
+  <project path="external/rust/crates/parking_lot" name="platform/external/rust/crates/parking_lot" groups="pdk" revision="27093a2d81681db9aedfc51ea14315e65f909c7c" />
 
-  <project path="external/rust/crates/pathdiff" name="platform/external/rust/crates/pathdiff" groups="pdk" revision="536a23b7fca70eec02f51a9929023a3096c004aa" upstream="build-tools-release" />
+  <project path="external/rust/crates/parking_lot_core" name="platform/external/rust/crates/parking_lot_core" groups="pdk" revision="82aee0f3229b98a3da1a612ebbd2749c755fbf21" />
 
-  <project path="external/rust/crates/paste" name="platform/external/rust/crates/paste" groups="pdk" revision="af8fe38f395cc832df0ed94b2fbc783c76d9268a" upstream="build-tools-release" />
+  <project path="external/rust/crates/pathdiff" name="platform/external/rust/crates/pathdiff" groups="pdk" revision="67f7106ce85e5ed9ff3aa90e2ee215099857fc17" />
 
-  <project path="external/rust/crates/peeking_take_while" name="platform/external/rust/crates/peeking_take_while" groups="pdk" revision="36d356d014a2aeb3d9d0ec072331c04c26fae342" upstream="build-tools-release" />
+  <project path="external/rust/crates/paste" name="platform/external/rust/crates/paste" groups="pdk" revision="1a0eb8cb44153249e00c48360ae69ab88115e206" />
 
-  <project path="external/rust/crates/percent-encoding" name="platform/external/rust/crates/percent-encoding" groups="pdk" revision="a44903f90ecaa0d2ae075a7027bfe5901cc8058f" upstream="build-tools-release" />
+  <project path="external/rust/crates/peeking_take_while" name="platform/external/rust/crates/peeking_take_while" groups="pdk" revision="21397cd30c965197013ddff272452b7ad511fbf3" />
 
-  <project path="external/rust/crates/pest" name="platform/external/rust/crates/pest" groups="pdk" revision="20e8aec9d6fdb7897ba392a299ca09979f4a7c1c" upstream="build-tools-release" />
+  <project path="external/rust/crates/percent-encoding" name="platform/external/rust/crates/percent-encoding" groups="pdk" revision="80da7c66def28821bfacbacaabb398759911c597" />
 
-  <project path="external/rust/crates/pest_derive" name="platform/external/rust/crates/pest_derive" groups="pdk" revision="89eac12f20717f607828c7aface9f7f62f47a9dd" upstream="build-tools-release" />
+  <project path="external/rust/crates/pest" name="platform/external/rust/crates/pest" groups="pdk" revision="fc411f6931f3753bcc480c6c04d70b2158c76012" />
 
-  <project path="external/rust/crates/pest_generator" name="platform/external/rust/crates/pest_generator" groups="pdk" revision="f8c7e5cb1ef3adc199d06366f2be10008459f507" upstream="build-tools-release" />
+  <project path="external/rust/crates/pest_derive" name="platform/external/rust/crates/pest_derive" groups="pdk" revision="0227c807f8a49a828052745017a24dcad451314a" />
 
-  <project path="external/rust/crates/pest_meta" name="platform/external/rust/crates/pest_meta" groups="pdk" revision="786fcb8822e1c7f0faf6fcd12f962a4598e45647" upstream="build-tools-release" />
+  <project path="external/rust/crates/pest_generator" name="platform/external/rust/crates/pest_generator" groups="pdk" revision="16c13cfd5a732a4a2c54d7ac8fd4095054a704c4" />
 
-  <project path="external/rust/crates/pdl-compiler" name="platform/external/rust/crates/pdl-compiler" groups="pdk" revision="090e62178d75070f2fc09cfec322f4fe55c8b102" upstream="build-tools-release" />
+  <project path="external/rust/crates/pest_meta" name="platform/external/rust/crates/pest_meta" groups="pdk" revision="66cdca0824fb02e150d048ac9f7d157b94a68dfd" />
 
-  <project path="external/rust/crates/pin-project" name="platform/external/rust/crates/pin-project" groups="pdk" revision="cc8e8fa48c0e0a1f4ce6154710d420b535843ab1" upstream="build-tools-release" />
+  <project path="external/rust/crates/pdl-compiler" name="platform/external/rust/crates/pdl-compiler" groups="pdk" revision="6de3c25c3a5b06b73d2d558394a91f0540b00c8d" />
 
-  <project path="external/rust/crates/pin-project-internal" name="platform/external/rust/crates/pin-project-internal" groups="pdk" revision="e93e2a37fe64a1a5e9e083f2e8dbd7aa4b63d509" upstream="build-tools-release" />
+  <project path="external/rust/crates/pin-project" name="platform/external/rust/crates/pin-project" groups="pdk" revision="01940bbf280f9e9d60ca3ffda3daf2199da13f4f" />
 
-  <project path="external/rust/crates/pin-project-lite" name="platform/external/rust/crates/pin-project-lite" groups="pdk" revision="3f57c9969f28e192a43637920d06a781ffde802e" upstream="build-tools-release" />
+  <project path="external/rust/crates/pin-project-internal" name="platform/external/rust/crates/pin-project-internal" groups="pdk" revision="2e2be5bfe0d780b8e82f307006bd2f1f66346ac0" />
 
-  <project path="external/rust/crates/pin-utils" name="platform/external/rust/crates/pin-utils" groups="pdk" revision="629dfa2fdd4dd7a85b9f73471f0d03dcdc40b168" upstream="build-tools-release" />
+  <project path="external/rust/crates/pin-project-lite" name="platform/external/rust/crates/pin-project-lite" groups="pdk" revision="13dacd6170928717e9a62c86bd5c95341e755edb" />
 
-  <project path="external/rust/crates/pkcs1" name="platform/external/rust/crates/pkcs1" groups="pdk" revision="5dfc36db2bf39b2cf10fd95b9eed22f8327d431e" upstream="build-tools-release" />
+  <project path="external/rust/crates/pin-utils" name="platform/external/rust/crates/pin-utils" groups="pdk" revision="cff8a223e09232117b2f5667d2ec0cab4b92eb6f" />
 
-  <project path="external/rust/crates/pkcs8" name="platform/external/rust/crates/pkcs8" groups="pdk" revision="ae77e14c422e66c2db0b36128700a4ae5ba48a23" upstream="build-tools-release" />
+  <project path="external/rust/crates/pkcs1" name="platform/external/rust/crates/pkcs1" groups="pdk" revision="2986894979f8b5c3d2f49ae89b631d998c7f47cf" />
 
-  <project path="external/rust/crates/plotters" name="platform/external/rust/crates/plotters" groups="pdk" revision="cc6ff28b4f07beda875f4656eff83aefa287a7e8" upstream="build-tools-release" />
+  <project path="external/rust/crates/pkcs8" name="platform/external/rust/crates/pkcs8" groups="pdk" revision="2e2294c1da19b22cce2841bb92bfbb756546ea22" />
 
-  <project path="external/rust/crates/plotters-backend" name="platform/external/rust/crates/plotters-backend" groups="pdk" revision="697b56ff2fdb617b2cc5f0b59851ed58bc4a2320" upstream="build-tools-release" />
+  <project path="external/rust/crates/plotters" name="platform/external/rust/crates/plotters" groups="pdk" revision="23cf83963b21256b7a65069660194b4d3836a704" />
 
-  <project path="external/rust/crates/plotters-svg" name="platform/external/rust/crates/plotters-svg" groups="pdk" revision="0a1e869e1a08e55097391b8be179e7cfd2a07b02" upstream="build-tools-release" />
+  <project path="external/rust/crates/plotters-backend" name="platform/external/rust/crates/plotters-backend" groups="pdk" revision="79672c875c96377e22bd2775ee512d23ba7c1dd4" />
 
-  <project path="external/rust/crates/ppv-lite86" name="platform/external/rust/crates/ppv-lite86" groups="pdk" revision="9448ae814ea77db123f6ad78edcdf28a9a462000" upstream="build-tools-release" />
+  <project path="external/rust/crates/plotters-svg" name="platform/external/rust/crates/plotters-svg" groups="pdk" revision="0dff3f637b7d4c1656eb8270e126057bc21b8969" />
 
-  <project path="external/rust/crates/prettyplease" name="platform/external/rust/crates/prettyplease" groups="pdk" revision="1aa48364cec2882b7e28e05038400e186aa280ea" upstream="build-tools-release" />
+  <project path="external/rust/crates/ppv-lite86" name="platform/external/rust/crates/ppv-lite86" groups="pdk" revision="e0146499d5daa8fa3516216a36ea121d1c3359b8" />
 
-  <project path="external/rust/crates/proc-macro-error" name="platform/external/rust/crates/proc-macro-error" groups="pdk" revision="8f9ec033d94e9a2a00d27d73bda2701c47704cf4" upstream="build-tools-release" />
+  <project path="external/rust/crates/prettyplease" name="platform/external/rust/crates/prettyplease" groups="pdk" revision="32c97062a1fbb887e790d538120694747a7d5b54" />
 
-  <project path="external/rust/crates/proc-macro-error-attr" name="platform/external/rust/crates/proc-macro-error-attr" groups="pdk" revision="1e92ee9c234ac318514c55338e60bee38a7fa5d8" upstream="build-tools-release" />
+  <project path="external/rust/crates/proc-macro-error" name="platform/external/rust/crates/proc-macro-error" groups="pdk" revision="c30bfd0017f78f5b4a962a45cf448eb6a0e05f23" />
 
-  <project path="external/rust/crates/proc-macro-nested" name="platform/external/rust/crates/proc-macro-nested" groups="pdk" revision="10c4f44b9d656d5fa6c1996d8915046311a7609b" upstream="build-tools-release" />
+  <project path="external/rust/crates/proc-macro-error-attr" name="platform/external/rust/crates/proc-macro-error-attr" groups="pdk" revision="2415d991babd0fe23078829224c989d3d0f6f3c6" />
 
-  <project path="external/rust/crates/proc-macro2" name="platform/external/rust/crates/proc-macro2" groups="pdk" revision="bd1eeafba31ce1b7c6c298dd3372ed1263af7de5" upstream="build-tools-release" />
+  <project path="external/rust/crates/proc-macro-nested" name="platform/external/rust/crates/proc-macro-nested" groups="pdk" revision="4d5cfc066eeb8f55beb1e9c7b522d78a5486b272" />
 
-  <project path="external/rust/crates/protobuf" name="platform/external/rust/crates/protobuf" groups="pdk" revision="dcc2bd56e5305749686f3cc935451ae9b9484ec9" upstream="build-tools-release" />
+  <project path="external/rust/crates/proc-macro2" name="platform/external/rust/crates/proc-macro2" groups="pdk" revision="884816c18c7cc83e9cabf8685c75ff2abf797c38" />
 
-  <project path="external/rust/crates/protobuf-codegen" name="platform/external/rust/crates/protobuf-codegen" groups="pdk" revision="5d3ba4a633b256f5a78ccacd26434c59c3befca8" upstream="build-tools-release" />
+  <project path="external/rust/crates/protobuf" name="platform/external/rust/crates/protobuf" groups="pdk" revision="320376a3c5c9f886547cb7f4175e8f68f771d67a" />
 
-  <project path="external/rust/crates/protobuf-json-mapping" name="platform/external/rust/crates/protobuf-json-mapping" groups="pdk" revision="35945c0e455b8318c08f303fddeb5cb5fae12a55" upstream="build-tools-release" />
+  <project path="external/rust/crates/protobuf-codegen" name="platform/external/rust/crates/protobuf-codegen" groups="pdk" revision="94cadf806adfe92d1f10a229230e59d6767e0567" />
 
-  <project path="external/rust/crates/protobuf-parse" name="platform/external/rust/crates/protobuf-parse" groups="pdk" revision="ad30013698100936744c8a9f1cc51cae662a085c" upstream="build-tools-release" />
+  <project path="external/rust/crates/protobuf-json-mapping" name="platform/external/rust/crates/protobuf-json-mapping" groups="pdk" revision="ce234f6c75e40d48a8126a6b326fa6b18e5703a6" />
 
-  <project path="external/rust/crates/protobuf-support" name="platform/external/rust/crates/protobuf-support" groups="pdk" revision="39159b23b67b7faa86f6068ebf327e8231f07dce" upstream="build-tools-release" />
+  <project path="external/rust/crates/protobuf-parse" name="platform/external/rust/crates/protobuf-parse" groups="pdk" revision="11396e5f2266965f6a85114b0cc7818924864feb" />
 
-  <project path="external/rust/crates/quiche" name="platform/external/rust/crates/quiche" groups="pdk" revision="947b3e23999543abaee55b1940a8db23a02376c2" upstream="build-tools-release" />
+  <project path="external/rust/crates/protobuf-support" name="platform/external/rust/crates/protobuf-support" groups="pdk" revision="47eab78cf1065750e4f0520bd91c7cb7115abee6" />
 
-  <project path="external/rust/crates/quickcheck" name="platform/external/rust/crates/quickcheck" groups="pdk" revision="009f3a47d97f1d39572b638b0a819aa9a690beb0" upstream="build-tools-release" />
+  <project path="external/rust/crates/quiche" name="platform/external/rust/crates/quiche" groups="pdk" revision="29066af52575738794e477e5659a52ca36fc22d6" />
 
-  <project path="external/rust/crates/quote" name="platform/external/rust/crates/quote" groups="pdk" revision="454e4959cc357e0d4de18b76f275c6eb222b8085" upstream="build-tools-release" />
+  <project path="external/rust/crates/quickcheck" name="platform/external/rust/crates/quickcheck" groups="pdk" revision="c6ada43d98d73f839a9724e082f0c006884aa420" />
 
-  <project path="external/rust/crates/rand" name="platform/external/rust/crates/rand" groups="pdk" revision="c6d0dc99c476e1447e3e58962a06730f3fdb4026" upstream="build-tools-release" />
+  <project path="external/rust/crates/quote" name="platform/external/rust/crates/quote" groups="pdk" revision="2b30b0dc75bf62f95e4950773fa04944fb92035c" />
 
-  <project path="external/rust/crates/rand_chacha" name="platform/external/rust/crates/rand_chacha" groups="pdk" revision="d0f5ea410bf40260acb2602e1463cfb632181ce6" upstream="build-tools-release" />
+  <project path="external/rust/crates/rand" name="platform/external/rust/crates/rand" groups="pdk" revision="9e6a0a6fe41531a69be51215b80010b34cfaf165" />
 
-  <project path="external/rust/crates/rand_core" name="platform/external/rust/crates/rand_core" groups="pdk" revision="a7df25b0bb4cffecce3266cddef58547dc09d617" upstream="build-tools-release" />
+  <project path="external/rust/crates/rand_chacha" name="platform/external/rust/crates/rand_chacha" groups="pdk" revision="3c78343c47c85422f713e0106f3bca067a770f7c" />
 
-  <project path="external/rust/crates/rand_xorshift" name="platform/external/rust/crates/rand_xorshift" groups="pdk" revision="804210953b689a13c3f2e3d50e4489afa296e877" upstream="build-tools-release" />
+  <project path="external/rust/crates/rand_core" name="platform/external/rust/crates/rand_core" groups="pdk" revision="ba6aa30561b7145ecf11de2aee3e2a90ea2ab8f4" />
 
-  <project path="external/rust/crates/rayon" name="platform/external/rust/crates/rayon" groups="pdk" revision="b0ac5570d862507ee174ee21a8b58c17dad02b65" upstream="build-tools-release" />
+  <project path="external/rust/crates/rand_xorshift" name="platform/external/rust/crates/rand_xorshift" groups="pdk" revision="542afe2a86bc58d7423428f94dc17c1e7d11026e" />
 
-  <project path="external/rust/crates/rayon-core" name="platform/external/rust/crates/rayon-core" groups="pdk" revision="83f8e563bc97ccf11cd31b3d9f01579ae0e07df8" upstream="build-tools-release" />
+  <project path="external/rust/crates/rayon" name="platform/external/rust/crates/rayon" groups="pdk" revision="f4063c2db275563e9c4535959e19c76f44251997" />
 
-  <project path="external/rust/crates/regex" name="platform/external/rust/crates/regex" groups="pdk" revision="6e5511c45dcecb6fd217bdeaf094ec7cc466f8d1" upstream="build-tools-release" />
+  <project path="external/rust/crates/rayon-core" name="platform/external/rust/crates/rayon-core" groups="pdk" revision="3c7af9b9b906e3e7cea0c7b4f97a52b8c9d3f4d4" />
 
-  <project path="external/rust/crates/regex-automata" name="platform/external/rust/crates/regex-automata" groups="pdk" revision="bf925c42484105cb665787bd71ca67f860823cb3" upstream="build-tools-release" />
+  <project path="external/rust/crates/regex" name="platform/external/rust/crates/regex" groups="pdk" revision="62f8928bb0f5d89789001be4f2d8fc4bf90f6340" />
 
-  <project path="external/rust/crates/regex-syntax" name="platform/external/rust/crates/regex-syntax" groups="pdk" revision="07d56668b6029cf0297af59381cfef3a27b90b11" upstream="build-tools-release" />
+  <project path="external/rust/crates/regex-automata" name="platform/external/rust/crates/regex-automata" groups="pdk" revision="0ac269234b824477fe600007b2a213add9d5ca56" />
 
-  <project path="external/rust/crates/remain" name="platform/external/rust/crates/remain" groups="pdk" revision="d8d293f7e943a2206642277350139257738973b2" upstream="build-tools-release" />
+  <project path="external/rust/crates/regex-syntax" name="platform/external/rust/crates/regex-syntax" groups="pdk" revision="ead2cc45f6c819f05324724ad9f709647c5d5d91" />
 
-  <project path="external/rust/crates/remove_dir_all" name="platform/external/rust/crates/remove_dir_all" groups="pdk" revision="17df13738c7c52b4a139483b7518e6a163d1eccd" upstream="build-tools-release" />
+  <project path="external/rust/crates/remain" name="platform/external/rust/crates/remain" groups="pdk" revision="ca66bc41142014282f23ebfb967266329d98d1e6" />
 
-  <project path="external/rust/crates/ring" name="platform/external/rust/crates/ring" groups="pdk" revision="0b980904c764fce3e65de07bcfee3dc481d15f69" upstream="build-tools-release" />
+  <project path="external/rust/crates/remove_dir_all" name="platform/external/rust/crates/remove_dir_all" groups="pdk" revision="776e78f00a9227423bb5b99f8790c3403c65bc91" />
 
-  <project path="external/rust/crates/rusqlite" name="platform/external/rust/crates/rusqlite" groups="pdk" revision="60665be962138083b1f88fd5a8a8a1fdd73d5419" upstream="build-tools-release" />
+  <project path="external/rust/crates/ring" name="platform/external/rust/crates/ring" groups="pdk" revision="a562a0b0fedd47542a45408f923abdf1a7207320" />
 
-  <project path="external/rust/crates/rustc-hash" name="platform/external/rust/crates/rustc-hash" groups="pdk" revision="ed576d40fc07558c15cdee04373b4c8241a80a90" upstream="build-tools-release" />
+  <project path="external/rust/crates/rusqlite" name="platform/external/rust/crates/rusqlite" groups="pdk" revision="d6b147c15565cba87e8fc2236a5fc4f020972093" />
 
-  <project path="external/rust/crates/rustc-demangle" name="platform/external/rust/crates/rustc-demangle" groups="pdk" revision="1bb529bb24535c64ceffbc3a5adeeefb22a67c44" upstream="build-tools-release" />
+  <project path="external/rust/crates/rustc-hash" name="platform/external/rust/crates/rustc-hash" groups="pdk" revision="f1bf6477a94cd91d0ae731c982977bee137f19ac" />
 
-  <project path="external/rust/crates/rustc-demangle-capi" name="platform/external/rust/crates/rustc-demangle-capi" groups="pdk" revision="35644144154758352bafceac787ea736085a947c" upstream="build-tools-release" />
+  <project path="external/rust/crates/rustc-demangle" name="platform/external/rust/crates/rustc-demangle" groups="pdk" revision="e61836426d9d8bfcb49f5d4caf360fa9c0ce2a22" />
 
-  <project path="external/rust/crates/rusticata-macros" name="platform/external/rust/crates/rusticata-macros" groups="pdk" revision="7aa8661d998148277203e6e3b5b0e46ca402d5b1" upstream="build-tools-release" />
+  <project path="external/rust/crates/rustc-demangle-capi" name="platform/external/rust/crates/rustc-demangle-capi" groups="pdk" revision="7cbe91c8e4a27093abcba94a85259f3bda81e5d1" />
 
-  <project path="external/rust/crates/rustix" name="platform/external/rust/crates/rustix" groups="pdk" revision="1d5bca18aaa85909dafa9dca5a53ab1d96a81ecc" upstream="build-tools-release" />
+  <project path="external/rust/crates/rusticata-macros" name="platform/external/rust/crates/rusticata-macros" groups="pdk" revision="b92d58c3215a596bf289ca7b688dc3e9a774d783" />
 
-  <project path="external/rust/crates/rustversion" name="platform/external/rust/crates/rustversion" groups="pdk" revision="43b65cacfb7effb85a9c86e0d6d55ced78d18c15" upstream="build-tools-release" />
+  <project path="external/rust/crates/rustix" name="platform/external/rust/crates/rustix" groups="pdk" revision="dd1cfea1635f8743340e116b17d82f3b0964aa63" />
 
-  <project path="external/rust/crates/ryu" name="platform/external/rust/crates/ryu" groups="pdk" revision="da4de62b7444282ee80634d605d95bc98d37edfb" upstream="build-tools-release" />
+  <project path="external/rust/crates/rustversion" name="platform/external/rust/crates/rustversion" groups="pdk" revision="b6b1583723d88651b7d176a94b745f1dc91c359f" />
 
-  <project path="external/rust/crates/same-file" name="platform/external/rust/crates/same-file" groups="pdk" revision="0869df77a8f9b75d4860294fddcbf94ae6366502" upstream="build-tools-release" />
+  <project path="external/rust/crates/ryu" name="platform/external/rust/crates/ryu" groups="pdk" revision="d258c6a91921550e3434fe7d0da906bcee70f9cc" />
 
-  <project path="external/rust/crates/scopeguard" name="platform/external/rust/crates/scopeguard" groups="pdk" revision="ec0a6aed2ac9fdfaa38b2660af7897753763f9c0" upstream="build-tools-release" />
+  <project path="external/rust/crates/same-file" name="platform/external/rust/crates/same-file" groups="pdk" revision="8bff8c5b6defd60154ce327a1ab177995861cabf" />
 
-  <project path="external/rust/crates/sec1" name="platform/external/rust/crates/sec1" groups="pdk" revision="1925126b1e60acf5876add30f0b5bf4d9f4a171c" upstream="build-tools-release" />
+  <project path="external/rust/crates/scopeguard" name="platform/external/rust/crates/scopeguard" groups="pdk" revision="be8cbbf0472ce1441273860a8ffa47d5580eec88" />
 
-  <project path="external/rust/crates/semver" name="platform/external/rust/crates/semver" groups="pdk" revision="edb5bd606e4481f8bfc8e311a3e2064a92b53757" upstream="build-tools-release" />
+  <project path="external/rust/crates/sec1" name="platform/external/rust/crates/sec1" groups="pdk" revision="c6894eaa7fcb92d336427bf23bfbd54fa8062e6c" />
 
-  <project path="external/rust/crates/serde" name="platform/external/rust/crates/serde" groups="pdk" revision="c16d4fd45d734a00b02afc2b10e4c24e50b2caf2" upstream="build-tools-release" />
+  <project path="external/rust/crates/semver" name="platform/external/rust/crates/semver" groups="pdk" revision="15a4fed5e3ea28d6b9e57a9a29842694f797c54f" />
 
-  <project path="external/rust/crates/serde_cbor" name="platform/external/rust/crates/serde_cbor" groups="pdk" revision="0d7f0b5f7aa59cc76efe279989bebbc34ba551ee" upstream="build-tools-release" />
+  <project path="external/rust/crates/serde" name="platform/external/rust/crates/serde" groups="pdk" revision="a91bd636ac6d2b99aac0f251460e91f078b75977" />
 
-  <project path="external/rust/crates/serde_derive" name="platform/external/rust/crates/serde_derive" groups="pdk" revision="692aa854103a5e94af2a8a03aafd207bf4c8c9bc" upstream="build-tools-release" />
+  <project path="external/rust/crates/serde_cbor" name="platform/external/rust/crates/serde_cbor" groups="pdk" revision="c03d08c6fef411ad350627e0963f0a964d201746" />
 
-  <project path="external/rust/crates/serde_json" name="platform/external/rust/crates/serde_json" groups="pdk" revision="c7c9970d9601f370e4fcca0b7da8ffee3768e8e1" upstream="build-tools-release" />
+  <project path="external/rust/crates/serde_derive" name="platform/external/rust/crates/serde_derive" groups="pdk" revision="f39c1aeffb659519c44c80dd3dba175af1211239" />
 
-  <project path="external/rust/crates/serde_test" name="platform/external/rust/crates/serde_test" groups="pdk" revision="a3ebb4afab7da03063aefb669930a4b199a83293" upstream="build-tools-release" />
+  <project path="external/rust/crates/serde_json" name="platform/external/rust/crates/serde_json" groups="pdk" revision="d601754b69461b12ee91f2917c97943900f310cc" />
 
-  <project path="external/rust/crates/serde-xml-rs" name="platform/external/rust/crates/serde-xml-rs" groups="pdk" revision="fc6d40cb22f6e0a9ecbb7ebf4e9fefd29a3faed2" upstream="build-tools-release" />
+  <project path="external/rust/crates/serde_test" name="platform/external/rust/crates/serde_test" groups="pdk" revision="b3e45fa3b8ac5c1575f1c66fc7dddddb3519fa7d" />
 
-  <project path="external/rust/crates/shared_child" name="platform/external/rust/crates/shared_child" groups="pdk" revision="e3d65f5060875e126a0009740bed67c3493673d4" upstream="build-tools-release" />
+  <project path="external/rust/crates/serde-xml-rs" name="platform/external/rust/crates/serde-xml-rs" groups="pdk" revision="0ebb873bcaf9a4377a21a021e0c44079f1c9ea52" />
 
-  <project path="external/rust/crates/shared_library" name="platform/external/rust/crates/shared_library" groups="pdk" revision="87b0879d330829a909eb9fbd4f4c8e3b426873a4" upstream="build-tools-release" />
+  <project path="external/rust/crates/shared_child" name="platform/external/rust/crates/shared_child" groups="pdk" revision="0dd256a88351a330944b83d91c143fcdc3f01df9" />
 
-  <project path="external/rust/crates/shlex" name="platform/external/rust/crates/shlex" groups="pdk" revision="bbe04841334f93c61b8ea5bf4d8ba78101d2c1ff" upstream="build-tools-release" />
+  <project path="external/rust/crates/shared_library" name="platform/external/rust/crates/shared_library" groups="pdk" revision="4434f697de370a184cc6c37124e36022b98e9fc3" />
 
-  <project path="external/rust/crates/slab" name="platform/external/rust/crates/slab" groups="pdk" revision="ce48a78b8330a23b747e20cbb021c45ecd7d62bf" upstream="build-tools-release" />
+  <project path="external/rust/crates/shlex" name="platform/external/rust/crates/shlex" groups="pdk" revision="9ebbfde82cb6ab9b64650a16a68986f0e2c5c268" />
 
-  <project path="external/rust/crates/smallvec" name="platform/external/rust/crates/smallvec" groups="pdk" revision="987dcdf892952275ea5c2329b16975505166955d" upstream="build-tools-release" />
+  <project path="external/rust/crates/slab" name="platform/external/rust/crates/slab" groups="pdk" revision="6cf82263e138b713a241930bb675df94d67eb087" />
 
-  <project path="external/rust/crates/smccc" name="platform/external/rust/crates/smccc" groups="pdk" revision="eea25e2aa21594b789fa64b4b85553ad30de535d" upstream="build-tools-release" />
+  <project path="external/rust/crates/smallvec" name="platform/external/rust/crates/smallvec" groups="pdk" revision="2b2231c2c1a14660dcf8c08072cc1347287a2262" />
 
-  <project path="external/rust/crates/socket2" name="platform/external/rust/crates/socket2" groups="pdk" revision="36f14aa326c60b3ff3a14ee09c7159640b2e2a6c" upstream="build-tools-release" />
+  <project path="external/rust/crates/smccc" name="platform/external/rust/crates/smccc" groups="pdk" revision="3793238923b5b9a57623052085a7ce27cf666af8" />
 
-  <project path="external/rust/crates/spin" name="platform/external/rust/crates/spin" groups="pdk" revision="1d535a9abb3d0c636a3e438a21fc0e904600bdf7" upstream="build-tools-release" />
+  <project path="external/rust/crates/socket2" name="platform/external/rust/crates/socket2" groups="pdk" revision="a5dd810e3db9b37f3a72acedaba6852217d7f352" />
 
-  <project path="external/rust/crates/spki" name="platform/external/rust/crates/spki" groups="pdk" revision="60b09dd065f8f4818c3c4845e6998d1d500afa2d" upstream="build-tools-release" />
+  <project path="external/rust/crates/spin" name="platform/external/rust/crates/spin" groups="pdk" revision="ad51b040d17278ea5911c88fec11457627d06661" />
 
-  <project path="external/rust/crates/static_assertions" name="platform/external/rust/crates/static_assertions" groups="pdk" revision="5a49ca62b1eda8b7aca7e9cdc58f1551cb8f3874" upstream="build-tools-release" />
+  <project path="external/rust/crates/spki" name="platform/external/rust/crates/spki" groups="pdk" revision="cfc7920dfc8bd304059632b32c270d5639a9109b" />
 
-  <project path="external/rust/crates/syn" name="platform/external/rust/crates/syn" groups="pdk" revision="c8ab0c70a0fafa6c8e14b2583af07ecd908ae1c3" upstream="build-tools-release" />
+  <project path="external/rust/crates/static_assertions" name="platform/external/rust/crates/static_assertions" groups="pdk" revision="b722fa3f1760d449ef59cc12b86f72af860a8f89" />
 
-  <project path="external/rust/crates/synstructure" name="platform/external/rust/crates/synstructure" groups="pdk" revision="3f7c1d426f7b88fe4ad66be8e6b09654ec27ddee" upstream="build-tools-release" />
+  <project path="external/rust/crates/syn" name="platform/external/rust/crates/syn" groups="pdk" revision="f66845f60f40d87297c646e23511c9331635930a" />
 
-  <project path="external/rust/crates/syn-mid" name="platform/external/rust/crates/syn-mid" groups="pdk" revision="4b7a0d81c2f73793db61a02ace367ca96af08e58" upstream="build-tools-release" />
+  <project path="external/rust/crates/synstructure" name="platform/external/rust/crates/synstructure" groups="pdk" revision="7a0c0898ad7f3af34936e2fc424b53a245909011" />
 
-  <project path="external/rust/crates/tempfile" name="platform/external/rust/crates/tempfile" groups="pdk" revision="ae58b20f8657554b55093ef2160fe85eaa3d1946" upstream="build-tools-release" />
+  <project path="external/rust/crates/syn-mid" name="platform/external/rust/crates/syn-mid" groups="pdk" revision="7b22660c30e969f2a72197bb2f2ea1f9ce38361f" />
 
-  <project path="external/rust/crates/termcolor" name="platform/external/rust/crates/termcolor" groups="pdk" revision="de9d33982472047cc158ecff6118947ca4ea25e0" upstream="build-tools-release" />
+  <project path="external/rust/crates/tempfile" name="platform/external/rust/crates/tempfile" groups="pdk" revision="2e20d6ca2304acc1f48719ebe61f9d6e01f9ba87" />
 
-  <project path="external/rust/crates/textwrap" name="platform/external/rust/crates/textwrap" groups="pdk" revision="139fa00838ccd0e62bb88f5a021828c235b7331a" upstream="build-tools-release" />
+  <project path="external/rust/crates/termcolor" name="platform/external/rust/crates/termcolor" groups="pdk" revision="c9a2d2b5d9818221fa1d3e109cb11a992951e586" />
 
-  <project path="external/rust/crates/thiserror" name="platform/external/rust/crates/thiserror" groups="pdk" revision="83a416b9c12bb36e3a6cd8c4bb3e01de0e3d7834" upstream="build-tools-release" />
+  <project path="external/rust/crates/textwrap" name="platform/external/rust/crates/textwrap" groups="pdk" revision="4e41bb8bd897ac32da8a09a084f73bd4637eb325" />
 
-  <project path="external/rust/crates/thiserror-impl" name="platform/external/rust/crates/thiserror-impl" groups="pdk" revision="fefba6acac417875bd123c028d4ee1538880df80" upstream="build-tools-release" />
+  <project path="external/rust/crates/thiserror" name="platform/external/rust/crates/thiserror" groups="pdk" revision="9ac59c1e328c12e12b0c1c8f24ae14387fa3d77c" />
 
-  <project path="external/rust/crates/thread_local" name="platform/external/rust/crates/thread_local" groups="pdk" revision="5c6aa0594ac6f7eebda9f1d8ff794294754d3ce8" upstream="build-tools-release" />
+  <project path="external/rust/crates/thiserror-impl" name="platform/external/rust/crates/thiserror-impl" groups="pdk" revision="adf4409ab05b09b8edcf5704fa675074b280e44b" />
 
-  <project path="external/rust/crates/threadpool" name="platform/external/rust/crates/threadpool" groups="pdk" revision="f8995a7da01c0cc59e70842314bb4cd6ba2b8e75" upstream="build-tools-release" />
+  <project path="external/rust/crates/thread_local" name="platform/external/rust/crates/thread_local" groups="pdk" revision="4e514b5079b540beb2ea224cd1114bb88a9eebe1" />
 
-  <project path="external/rust/crates/tikv-jemalloc-sys" name="platform/external/rust/crates/tikv-jemalloc-sys" groups="pdk" revision="02f37a45361aec63a2200ef89b16cceab281d7fa" upstream="build-tools-release" />
+  <project path="external/rust/crates/threadpool" name="platform/external/rust/crates/threadpool" groups="pdk" revision="f6a74cee6d25f5a912f160b55725fb6c13fc4f25" />
 
-  <project path="external/rust/crates/tikv-jemallocator" name="platform/external/rust/crates/tikv-jemallocator" groups="pdk" revision="61be4186e6ff6e9942356271d0406eb3277ad44c" upstream="build-tools-release" />
+  <project path="external/rust/crates/tikv-jemalloc-sys" name="platform/external/rust/crates/tikv-jemalloc-sys" groups="pdk" revision="1c954ee6692569d6fbc52420633b5190fc3cf416" />
 
-  <project path="external/rust/crates/tinytemplate" name="platform/external/rust/crates/tinytemplate" groups="pdk" revision="64772ff8a297f267fab829cd4eca8c60253ebd69" upstream="build-tools-release" />
+  <project path="external/rust/crates/tikv-jemallocator" name="platform/external/rust/crates/tikv-jemallocator" groups="pdk" revision="867983e0496a82c8bb988b501970fdfb2804edc0" />
 
-  <project path="external/rust/crates/tinyvec" name="platform/external/rust/crates/tinyvec" groups="pdk" revision="44bdc11fd7846a0cb29e7ba7e8fc70f5375e8dd1" upstream="build-tools-release" />
+  <project path="external/rust/crates/tinytemplate" name="platform/external/rust/crates/tinytemplate" groups="pdk" revision="72fc7a62d841269472a25cafc1abf7792bb5cdbd" />
 
-  <project path="external/rust/crates/tinyvec_macros" name="platform/external/rust/crates/tinyvec_macros" groups="pdk" revision="a92a676ed0b28435607dad3e286627c888563b96" upstream="build-tools-release" />
+  <project path="external/rust/crates/tinyvec" name="platform/external/rust/crates/tinyvec" groups="pdk" revision="95cb4d5e3bfcf4e4a4a1fe2f9da1690f265c55cb" />
 
-  <project path="external/rust/crates/tokio" name="platform/external/rust/crates/tokio" groups="pdk" revision="3954161ec1e1f8e3a71c9ce65fd98f36ab51669e" upstream="build-tools-release" />
+  <project path="external/rust/crates/tinyvec_macros" name="platform/external/rust/crates/tinyvec_macros" groups="pdk" revision="1ce2aa5766ce218335829d4661cd73a5aa23adde" />
 
-  <project path="external/rust/crates/tokio-macros" name="platform/external/rust/crates/tokio-macros" groups="pdk" revision="d7638cdfc268fcb694f8d4cb4ca9825fafb37317" upstream="build-tools-release" />
+  <project path="external/rust/crates/tokio" name="platform/external/rust/crates/tokio" groups="pdk" revision="585ee1e574790b2f84f0b1525ce0319db165fc80" />
 
-  <project path="external/rust/crates/tokio-stream" name="platform/external/rust/crates/tokio-stream" groups="pdk" revision="00ee51a2bc52301a3627241c95f343456bac9c36" upstream="build-tools-release" />
+  <project path="external/rust/crates/tokio-macros" name="platform/external/rust/crates/tokio-macros" groups="pdk" revision="5440d69f826b06b828417272b1dcdac05ea43d17" />
 
-  <project path="external/rust/crates/tokio-test" name="platform/external/rust/crates/tokio-test" groups="pdk" revision="4e3a54e8d957dc61a1ff76c5ad82e7c181ac6c12" upstream="build-tools-release" />
+  <project path="external/rust/crates/tokio-stream" name="platform/external/rust/crates/tokio-stream" groups="pdk" revision="682a1e4d073d9bc79b7c47c5594f25424906f11e" />
 
-  <project path="external/rust/crates/tokio-util" name="platform/external/rust/crates/tokio-util" groups="pdk" revision="70081ce94ee66b62d5d88532a2deefc91daf4a02" upstream="build-tools-release" />
+  <project path="external/rust/crates/tokio-test" name="platform/external/rust/crates/tokio-test" groups="pdk" revision="7c42ab78f691280aeb99b4542b31c9da1bdc916a" />
 
-  <project path="external/rust/crates/tracing" name="platform/external/rust/crates/tracing" groups="pdk" revision="e4eddda2c5f3096f6dd1772e6b73695326988319" upstream="build-tools-release" />
+  <project path="external/rust/crates/tokio-util" name="platform/external/rust/crates/tokio-util" groups="pdk" revision="a15641b257db333812c6c970982c1d6e5b04671c" />
 
-  <project path="external/rust/crates/tracing-core" name="platform/external/rust/crates/tracing-core" groups="pdk" revision="7b15a0be964dee29c66e01ec77badf27e62c6328" upstream="build-tools-release" />
+  <project path="external/rust/crates/tracing" name="platform/external/rust/crates/tracing" groups="pdk" revision="a6d04c3b2ac063ec736599ec2873769a0eca755d" />
 
-  <project path="external/rust/crates/tracing-attributes" name="platform/external/rust/crates/tracing-attributes" groups="pdk" revision="e77973c8abe39cbc2ef82eafb7e9bc34ef7680b7" upstream="build-tools-release" />
+  <project path="external/rust/crates/tracing-core" name="platform/external/rust/crates/tracing-core" groups="pdk" revision="132d7385536483b2726f06e655e5ee27e61501c8" />
 
-  <project path="external/rust/crates/tungstenite" name="platform/external/rust/crates/tungstenite" groups="pdk" revision="f31d8d97a064bc1817a311208c327a8597bc58a3" upstream="build-tools-release" />
+  <project path="external/rust/crates/tracing-attributes" name="platform/external/rust/crates/tracing-attributes" groups="pdk" revision="c02937eb5bafb2df6fb9e952555ab4b5fe4673f3" />
 
-  <project path="external/rust/crates/ucd-trie" name="platform/external/rust/crates/ucd-trie" groups="pdk" revision="40115316295d025a224e63a52f207c04d334daa0" upstream="build-tools-release" />
+  <project path="external/rust/crates/tungstenite" name="platform/external/rust/crates/tungstenite" groups="pdk" revision="bcaddfcfd5ec582847986e107c8593253e34806c" />
 
-  <project path="external/rust/crates/unicode-bidi" name="platform/external/rust/crates/unicode-bidi" groups="pdk" revision="35cb9fcf1b1475b27cad9b181b9a3211f58bec62" upstream="build-tools-release" />
+  <project path="external/rust/crates/ucd-trie" name="platform/external/rust/crates/ucd-trie" groups="pdk" revision="0a9032f7b2bf7618ffccddcb8fb3128fefc4d9c9" />
 
-  <project path="external/rust/crates/unicode-ident" name="platform/external/rust/crates/unicode-ident" groups="pdk" revision="d6069d1a8b44a2278b3aecd9db97684c5dcab088" upstream="build-tools-release" />
+  <project path="external/rust/crates/unicode-bidi" name="platform/external/rust/crates/unicode-bidi" groups="pdk" revision="bcc20445b211f9a6d9c96e49b14d46542881be6d" />
 
-  <project path="external/rust/crates/unicode-normalization" name="platform/external/rust/crates/unicode-normalization" groups="pdk" revision="10bf031d040c655b875c1f1412710b1e562776cd" upstream="build-tools-release" />
+  <project path="external/rust/crates/unicode-ident" name="platform/external/rust/crates/unicode-ident" groups="pdk" revision="2aeee9c89099ce32b49efc9142783980d9f46b2d" />
 
-  <project path="external/rust/crates/unicode-segmentation" name="platform/external/rust/crates/unicode-segmentation" groups="pdk" revision="7c15b75174662cfd332d0df47f5cd0c9deaf6aca" upstream="build-tools-release" />
+  <project path="external/rust/crates/unicode-normalization" name="platform/external/rust/crates/unicode-normalization" groups="pdk" revision="a8e3db96a2ba75fd9a0d47ef09e9f0efed1ac460" />
 
-  <project path="external/rust/crates/unicode-width" name="platform/external/rust/crates/unicode-width" groups="pdk" revision="ac688c393a0df3b8ef9da3fd0d6c9855547a58e8" upstream="build-tools-release" />
+  <project path="external/rust/crates/unicode-segmentation" name="platform/external/rust/crates/unicode-segmentation" groups="pdk" revision="e66381d42467b6e46b8f265bb28f518ae508259c" />
 
-  <project path="external/rust/crates/unicode-xid" name="platform/external/rust/crates/unicode-xid" groups="pdk" revision="20e069de234a4b54ff5115a7f8fe3dd2c31202e8" upstream="build-tools-release" />
+  <project path="external/rust/crates/unicode-width" name="platform/external/rust/crates/unicode-width" groups="pdk" revision="53959d2c0c721d1de6459e4d17028abc595cff3f" />
 
-  <project path="external/rust/crates/untrusted" name="platform/external/rust/crates/untrusted" groups="pdk" revision="bf60ab57da3fd6371288a3c16d5b9c1c87d43587" upstream="build-tools-release" />
+  <project path="external/rust/crates/unicode-xid" name="platform/external/rust/crates/unicode-xid" groups="pdk" revision="227e36dc005eabe0a450cd454e7db743db248096" />
 
-  <project path="external/rust/crates/url" name="platform/external/rust/crates/url" groups="pdk" revision="391e45fbf0f1c14eaec320803cea0a2dbc884711" upstream="build-tools-release" />
+  <project path="external/rust/crates/untrusted" name="platform/external/rust/crates/untrusted" groups="pdk" revision="420e1f4fb5e76103f13116b64033b12f512390c5" />
 
-  <project path="external/rust/crates/userfaultfd" name="platform/external/rust/crates/userfaultfd" groups="pdk" revision="c93827790eef1b2352c172a86de49aac6d6ba395" upstream="build-tools-release" />
+  <project path="external/rust/crates/url" name="platform/external/rust/crates/url" groups="pdk" revision="c2a0643d3f4794d80d448a3ea8de1b5ddd2431d6" />
 
-  <project path="external/rust/crates/userfaultfd-sys" name="platform/external/rust/crates/userfaultfd-sys" groups="pdk" revision="5822c8f31e424589fbdef35e6e72df6cfeec1776" upstream="build-tools-release" />
+  <project path="external/rust/crates/userfaultfd" name="platform/external/rust/crates/userfaultfd" groups="pdk" revision="907a2fa69c0b4d90d2e6a434aa7810a00b15d1bf" />
 
-  <project path="external/rust/crates/utf-8" name="platform/external/rust/crates/utf-8" groups="pdk" revision="8b7e4b508c9109bd79bf9ef6c0d519231ba118ad" upstream="build-tools-release" />
+  <project path="external/rust/crates/userfaultfd-sys" name="platform/external/rust/crates/userfaultfd-sys" groups="pdk" revision="3a50ae6c26520614cbcc71953a83ca1acd768a52" />
 
-  <project path="external/rust/crates/uuid" name="platform/external/rust/crates/uuid" groups="pdk" revision="93acd3301e9870bca5333a61c786174796000d61" upstream="build-tools-release" />
+  <project path="external/rust/crates/utf-8" name="platform/external/rust/crates/utf-8" groups="pdk" revision="304a2582bc6e045bc0235d7dedd475653abe59ed" />
 
-  <project path="external/rust/crates/vhost-device-vsock" name="platform/external/rust/crates/vhost-device-vsock" groups="pdk" revision="77106fd384099c382a861ba0c22ef3faa35e935b" upstream="build-tools-release" />
+  <project path="external/rust/crates/uuid" name="platform/external/rust/crates/uuid" groups="pdk" revision="cf5d9caf4f69ac67d0dfd7a0ff28873e62abf5f9" />
 
-  <project path="external/rust/crates/virtio-drivers" name="platform/external/rust/crates/virtio-drivers" groups="pdk" revision="e073c8f399c87b861be459843288bf0416f7967e" upstream="build-tools-release" />
+  <project path="external/rust/crates/vhost-device-vsock" name="platform/external/rust/crates/vhost-device-vsock" groups="pdk" revision="846b33076b05bd1e2c68e9e9db5a5396ae365c9c" />
 
-  <project path="external/rust/crates/vsock" name="platform/external/rust/crates/vsock" groups="pdk" revision="86f3e323826fa94187db33f1716a2d32be6cd6df" upstream="build-tools-release" />
+  <project path="external/rust/crates/virtio-drivers" name="platform/external/rust/crates/virtio-drivers" groups="pdk" revision="adb770590f7b3e5bbcb530bbecd1c928cbdd3618" />
 
-  <project path="external/rust/crates/vulkano" name="platform/external/rust/crates/vulkano" groups="pdk" revision="e04ae3b439bf87047fbb0098ab744d38ad5927d6" upstream="build-tools-release" />
+  <project path="external/rust/crates/vsock" name="platform/external/rust/crates/vsock" groups="pdk" revision="2f374177611fdac763bc00578a647998c778177c" />
 
-  <project path="external/rust/crates/walkdir" name="platform/external/rust/crates/walkdir" groups="pdk" revision="0e8fbd02430321909f759dce76dabfbe9582ea23" upstream="build-tools-release" />
+  <project path="external/rust/crates/vulkano" name="platform/external/rust/crates/vulkano" groups="pdk" revision="c18afef363ff187592a9d9a15fed6cdf5826b455" />
 
-  <project path="external/rust/crates/weak-table" name="platform/external/rust/crates/weak-table" groups="pdk" revision="bcf78240a3a6413b48a6ade276a8044674306285" upstream="build-tools-release" />
+  <project path="external/rust/crates/walkdir" name="platform/external/rust/crates/walkdir" groups="pdk" revision="83700a8f23e411632f1e01015f43ca9b6ff634e3" />
 
-  <project path="external/rust/crates/webpki" name="platform/external/rust/crates/webpki" groups="pdk" revision="71920064bdb5da755caa46c0ebf9cf6bac0b6767" upstream="build-tools-release" />
+  <project path="external/rust/crates/weak-table" name="platform/external/rust/crates/weak-table" groups="pdk" revision="127e16d338f7532478aac785ef70987ab5ef2c95" />
 
-  <project path="external/rust/crates/which" name="platform/external/rust/crates/which" groups="pdk" revision="8c3194214f87e6cbe8a997c4354e83af53f86bf4" upstream="build-tools-release" />
+  <project path="external/rust/crates/webpki" name="platform/external/rust/crates/webpki" groups="pdk" revision="daff092d0fd94d9576cd1f577ee0bbf12451b6e8" />
 
-  <project path="external/rust/crates/x509-cert" name="platform/external/rust/crates/x509-cert" groups="pdk" revision="f8bd012e1ec1bee8524f14b090de9f93745c60f5" upstream="build-tools-release" />
+  <project path="external/rust/crates/which" name="platform/external/rust/crates/which" groups="pdk" revision="186abdd35f90214bd161c658e1a9c717b4fd25fd" />
 
-  <project path="external/rust/crates/x509-parser" name="platform/external/rust/crates/x509-parser" groups="pdk" revision="99efee4c50a235fcfdefcac83bd9e282e4bd52e7" upstream="build-tools-release" />
+  <project path="external/rust/crates/x509-cert" name="platform/external/rust/crates/x509-cert" groups="pdk" revision="137184c8b21089390c8b0f04ac831901fc8177f2" />
 
-  <project path="external/rust/crates/xml-rs" name="platform/external/rust/crates/xml-rs" groups="pdk" revision="3f75eb8443c20a7343730527df57874940491856" upstream="build-tools-release" />
+  <project path="external/rust/crates/x509-parser" name="platform/external/rust/crates/x509-parser" groups="pdk" revision="41e6ac22cc8d51fc8c1a5f447225d5bbffa41c51" />
 
-  <project path="external/rust/crates/zerocopy" name="platform/external/rust/crates/zerocopy" groups="pdk" revision="82cd4537a14dad8b3eb956938af3f4ff41b6c3cc" upstream="build-tools-release" />
+  <project path="external/rust/crates/xml-rs" name="platform/external/rust/crates/xml-rs" groups="pdk" revision="f75103e18ab1c3c9c19d23b12ac0c8a6545d0ae8" />
 
-  <project path="external/rust/crates/zerocopy-derive" name="platform/external/rust/crates/zerocopy-derive" groups="pdk" revision="636bc006b25fbf7ab156cbe6007d0f9390c95629" upstream="build-tools-release" />
+  <project path="external/rust/crates/zerocopy" name="platform/external/rust/crates/zerocopy" groups="pdk" revision="a46d8d5ec2ea8767cd4c68fe5ca6883dfe951529" />
 
-  <project path="external/rust/crates/zeroize" name="platform/external/rust/crates/zeroize" groups="pdk" revision="7a0df58674f724f557a919f24d8f7183e226b033" upstream="build-tools-release" />
+  <project path="external/rust/crates/zerocopy-derive" name="platform/external/rust/crates/zerocopy-derive" groups="pdk" revision="e38bc4e83795d72de1b0baea24a5930e4ec9fd26" />
 
-  <project path="external/rust/crates/zeroize_derive" name="platform/external/rust/crates/zeroize_derive" groups="pdk" revision="d343f770310396ed6e33e76439f5ac32ad34adc4" upstream="build-tools-release" />
+  <project path="external/rust/crates/zeroize" name="platform/external/rust/crates/zeroize" groups="pdk" revision="bae1fbd091e506c2eceb2088c4e944656b07e35f" />
 
-  <project path="external/rust/crates/zip" name="platform/external/rust/crates/zip" groups="pdk" revision="9362922683725d8f216096d8f542c9df1edb35d7" upstream="build-tools-release" />
+  <project path="external/rust/crates/zeroize_derive" name="platform/external/rust/crates/zeroize_derive" groups="pdk" revision="5302fd879ffd20997b262212d422cc0b143fb0ea" />
 
-  <project path="external/rust/cxx" name="platform/external/rust/cxx" groups="pdk" revision="9819659d4c634a6323c770d86479f5f21b3b8e36" upstream="build-tools-release" />
+  <project path="external/rust/crates/zip" name="platform/external/rust/crates/zip" groups="pdk" revision="bdab0bfab8e84486d3631d44a7f09928ffd77c9e" />
 
-  <project path="external/rust/autocxx" name="platform/external/rust/autocxx" groups="pdk" revision="07cee73ed86e736981a806f6d1354935963e1529" upstream="build-tools-release" />
+  <project path="external/rust/cxx" name="platform/external/rust/cxx" groups="pdk" revision="686b428d8a630aecfd8328389cd8e6ef304e6f72" />
 
-  <project path="external/rust/pica" name="platform/external/rust/pica" groups="pdk" revision="cf136679d93716487c939587780e0db31c39bb49" upstream="build-tools-release" />
+  <project path="external/rust/autocxx" name="platform/external/rust/autocxx" groups="pdk" revision="07cee73ed86e736981a806f6d1354935963e1529" />
 
-  <project path="packages/modules/adb" name="platform/packages/modules/adb" groups="pdk" revision="ddefe51b075c014897f4564c2c3ee02bac2f0907" upstream="build-tools-release" />
+  <project path="external/rust/pica" name="platform/external/rust/pica" groups="pdk" revision="9ae235498e8698a5bdc7c7d8226b9d693241e154" />
 
-  <project path="prebuilts/rust" name="platform/prebuilts/rust" groups="pdk" clone-depth="1" revision="b6d2548e2fd4fc3038107cc81092df87c8e0f3e1" upstream="build-tools-release" />
+  <project path="packages/modules/adb" name="platform/packages/modules/adb" groups="pdk" revision="c38e1a01a27c67efcb9e159ce75d4801bc23eee7" />
+
+  <project path="prebuilts/rust" name="platform/prebuilts/rust" groups="pdk" clone-depth="1" revision="537043c208cb2a58312335f016e66fd9e381d175" />
 </manifest>
