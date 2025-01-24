@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "04cdb6e6_9f570a95",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2025-01-24T01:15:32Z",
+      "side": 1,
+      "message": "ABTD run of build that failed before: https://android-build.corp.google.com/builds/abtd/run/L88100030009120761",
+      "revId": "e3e1de08a76c1d974c146e3aad47c6c2a7ad79bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
