@@ -1,4 +1,15 @@
+<<<<<<< HEAD   (5c0b50 Remove BUILD_BROKEN_DISABLE_BAZEL)
 load("@bazel_tools//tools/python:toolchain.bzl", "py_runtime_pair")
+||||||| BASE
+load("@rules_python//python:py_exec_tools_toolchain.bzl", "py_exec_tools_toolchain")
+load("@rules_python//python:py_runtime_pair.bzl", "py_runtime_pair")
+load(":prebuilt_tool.bzl", "prebuilt_tool")
+=======
+load("@rules_python//python:defs.bzl", "py_runtime")
+load("@rules_python//python:py_exec_tools_toolchain.bzl", "py_exec_tools_toolchain")
+load("@rules_python//python:py_runtime_pair.bzl", "py_runtime_pair")
+load(":prebuilt_tool.bzl", "prebuilt_tool")
+>>>>>>> CHANGE (26902a Kleaf: Fix linter warning about global functions)
 
 package(default_visibility = ["//visibility:public"])
 
