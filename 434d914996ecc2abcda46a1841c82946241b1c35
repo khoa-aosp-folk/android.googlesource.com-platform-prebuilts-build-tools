@@ -16,6 +16,24 @@
       "message": "please cp to android15 as well",
       "revId": "434d914996ecc2abcda46a1841c82946241b1c35",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a861dcfc_b2eefa09",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1961395
+      },
+      "writtenOn": "2025-02-05T18:21:08Z",
+      "side": 1,
+      "message": "By looking at the cherry-pick for the parent CL (CL:3477975) I\u0027m not sure this is relevant for Android15, wdyt?",
+      "parentUuid": "cdd525c4_3a6b4ffb",
+      "revId": "434d914996ecc2abcda46a1841c82946241b1c35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
