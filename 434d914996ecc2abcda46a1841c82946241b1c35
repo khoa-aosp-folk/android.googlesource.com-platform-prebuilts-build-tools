@@ -52,6 +52,24 @@
       "parentUuid": "a861dcfc_b2eefa09",
       "revId": "434d914996ecc2abcda46a1841c82946241b1c35",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0f6ca6e8_3082bd6c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2025-02-05T18:27:44Z",
+      "side": 1,
+      "message": "But the parent CL shouldn\u0027t be cherry-picked anyways",
+      "parentUuid": "923b7f7c_ecbafcb7",
+      "revId": "434d914996ecc2abcda46a1841c82946241b1c35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
