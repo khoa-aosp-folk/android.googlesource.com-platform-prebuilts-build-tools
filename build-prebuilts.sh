@@ -293,12 +293,24 @@ EOF
         cp -R ${SOONG_HOST_ARM_OUT}/lib* ${SOONG_OUT}/dist-arm64/
     fi
 
+<<<<<<< PATCH SET (2837cb Copy python headers into prebuilts)
+    # Copy jars and wrappers
+    mkdir -p ${SOONG_OUT}/dist-common/{bin,flex,framework,py3-stdlib,py3-headers}
+    cp ${wrappers} ${SOONG_OUT}/dist-common/bin
+    cp ${jars} ${SOONG_OUT}/dist-common/framework
+||||||| BASE
+    # Copy jars and wrappers
+    mkdir -p ${SOONG_OUT}/dist-common/{bin,flex,framework,py3-stdlib}
+    cp ${wrappers} ${SOONG_OUT}/dist-common/bin
+    cp ${jars} ${SOONG_OUT}/dist-common/framework
+=======
     if [ -n "${build_java}" ]; then
         # Copy jars and wrappers
         mkdir -p ${SOONG_OUT}/dist-common/{bin,flex,framework,py3-stdlib}
         cp ${wrappers} ${SOONG_OUT}/dist-common/bin
         cp ${jars} ${SOONG_OUT}/dist-common/framework
     fi
+>>>>>>> BASE      (15ff20 Build Go tools for arm am: 762a7b15cd)
 
     if [ -n "${build_native}" ]; then
         cp -r external/bison/data ${SOONG_OUT}/dist-common/bison
@@ -310,7 +322,27 @@ EOF
         cp external/python/cpython3/LICENSE ${SOONG_OUT}/dist-common/py3-stdlib/
     fi
 
+<<<<<<< PATCH SET (2837cb Copy python headers into prebuilts)
+    py3_headers=(
+        ${TOP}/external/python/cpython3/Include
+        ${TOP}/external/python/cpython3/android/linux_x86_64/pyconfig
+        ${TOP}/external/python/cpython3/android/bionic/pyconfig
+        ${TOP}/external/python/cpython3/android/darwin/pyconfig
+    )
+    for py3_header in ${py3_headers[@]}; do
+        REL_SUBDIR=${py3_header#*/cpython3/}
+        REL_SUBDIR=$(dirname ${REL_SUBDIR})
+        mkdir -p ${SOONG_OUT}/dist-common/py3-headers/${REL_SUBDIR} || true
+        cp -r ${py3_header} ${SOONG_OUT}/dist-common/py3-headers/${REL_SUBDIR}/
+    done
+    rm -rf ${SOONG_OUT}/dist-common/py3-headers/Include/internal
+
+    if [[ ${use_musl} = "true" ]]; then
+||||||| BASE
+    if [[ ${use_musl} = "true" ]]; then
+=======
     if [[ "${use_musl}" = "true" && -n "${build_arm64_cross_musl}" ]]; then
+>>>>>>> BASE      (15ff20 Build Go tools for arm am: 762a7b15cd)
         cp ${musl_x86_64_sysroot} ${SOONG_OUT}/musl-sysroot-x86_64-unknown-linux-musl.zip
         cp ${musl_x86_sysroot} ${SOONG_OUT}/musl-sysroot-i686-unknown-linux-musl.zip
         cp ${musl_arm_sysroot} ${SOONG_OUT}/musl-sysroot-arm-unknown-linux-musleabihf.zip
