@@ -255,7 +255,7 @@ EOF
     fi
 
     # Copy jars and wrappers
-    mkdir -p ${SOONG_OUT}/dist-common/{bin,flex,framework,py3-stdlib}
+    mkdir -p ${SOONG_OUT}/dist-common/{bin,flex,framework,py3-stdlib,py3-headers}
     cp ${wrappers} ${SOONG_OUT}/dist-common/bin
     cp ${jars} ${SOONG_OUT}/dist-common/framework
 
@@ -266,6 +266,20 @@ EOF
 
     unzip -q -d ${SOONG_OUT}/dist-common/py3-stdlib ${py3_stdlib_zip}
     cp external/python/cpython3/LICENSE ${SOONG_OUT}/dist-common/py3-stdlib/
+
+    py3_headers=(
+        ${TOP}/external/python/cpython3/Include
+        ${TOP}/external/python/cpython3/android/linux_x86_64/pyconfig
+        ${TOP}/external/python/cpython3/android/bionic/pyconfig
+        ${TOP}/external/python/cpython3/android/darwin/pyconfig
+    )
+    for py3_header in ${py3_headers[@]}; do
+        REL_SUBDIR=${py3_header#*/cpython3/}
+        REL_SUBDIR=$(dirname ${REL_SUBDIR})
+        mkdir -p ${SOONG_OUT}/dist-common/py3-headers/${REL_SUBDIR} || true
+        cp -r ${py3_header} ${SOONG_OUT}/dist-common/py3-headers/${REL_SUBDIR}/
+    done
+    rm -rf ${SOONG_OUT}/dist-common/py3-headers/Include/internal
 
     if [[ ${use_musl} = "true" ]]; then
         cp ${musl_x86_64_sysroot} ${SOONG_OUT}/musl-sysroot-x86_64-unknown-linux-musl.zip
