@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ba3f7c4e_1842a267",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 352,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2025-02-27T19:10:48Z",
+      "side": 1,
+      "message": "Just `rm ${GO_OUT}/update_prebuilts.sh` somewhere above this?",
+      "range": {
+        "startLine": 352,
+        "startChar": 83,
+        "endLine": 352,
+        "endChar": 121
+      },
+      "revId": "cc173b12bc372c465ecab814ef46c85024e5b6ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
