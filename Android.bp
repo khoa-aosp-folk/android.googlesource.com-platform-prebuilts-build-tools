@@ -264,6 +264,31 @@ cc_prebuilt_binary {
     }),
 }
 
+cc_library_headers {
+    name: "py3-headers",
+    host_supported: true,
+    device_supported: false,
+    export_include_dirs: ["common/py3-headers/Include"],
+    target: {
+        darwin: {
+            export_include_dirs: ["common/py3-headers/android/darwin/pyconfig"],
+        },
+        linux_bionic: {
+            export_include_dirs: ["common/py3-headers/android/bionic/pyconfig"],
+        },
+        linux_glibc_x86_64: {
+            export_include_dirs: ["common/py3-headers/android/linux_x86_64/pyconfig"],
+        },
+        linux_musl_x86_64: {
+            export_include_dirs: ["common/py3-headers/android/linux_x86_64/pyconfig"],
+        },
+        linux_musl_arm64: {
+            export_include_dirs: ["common/py3-headers/android/linux_arm64/pyconfig"],
+        },
+    },
+    visibility: ["//visibility:public"],
+}
+
 filegroup {
     name: "py3-stdlib-prebuilt-srcs",
     visibility: ["//visibility:private"],
