@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e42581d2_915c6e81",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2025-03-11T22:19:41Z",
+      "side": 1,
+      "message": "It\u0027s surprising to see this much increase in binary size, did something change?",
+      "revId": "ca34d129b04df79dc91c11d52d540707201304fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
