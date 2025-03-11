@@ -16,6 +16,24 @@
       "message": "It\u0027s surprising to see this much increase in binary size, did something change?",
       "revId": "ca34d129b04df79dc91c11d52d540707201304fb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "defa4427_f96acc53",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2025-03-11T22:29:27Z",
+      "side": 1,
+      "message": "Based on the number of projects that changed in the manifest dump, I\u0027m not that surprised. It\u0027s quite a lot of changes since the build last month: https://android-build.corp.google.com/range_search/cls/from_id/13196859/to_id/13196859/?selectedFromTarget\u003dlinux",
+      "parentUuid": "e42581d2_915c6e81",
+      "revId": "ca34d129b04df79dc91c11d52d540707201304fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
