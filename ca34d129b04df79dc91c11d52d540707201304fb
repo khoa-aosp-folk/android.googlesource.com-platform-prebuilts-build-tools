@@ -34,6 +34,24 @@
       "parentUuid": "e42581d2_915c6e81",
       "revId": "ca34d129b04df79dc91c11d52d540707201304fb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b0a8da55_d5cce6b1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2025-03-11T23:03:22Z",
+      "side": 1,
+      "message": "Ah the manifest dump would explain a lot. But even still, the linux py3-cmd is doubling in size, and it should have no source code changes from the manifest dump because it\u0027s updated in aosp.",
+      "parentUuid": "defa4427_f96acc53",
+      "revId": "ca34d129b04df79dc91c11d52d540707201304fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
