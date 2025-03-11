@@ -88,6 +88,24 @@
       "parentUuid": "0da39daf_6d85ba98",
       "revId": "ca34d129b04df79dc91c11d52d540707201304fb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "160baffd_c20be98b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2025-03-11T23:23:01Z",
+      "side": 1,
+      "message": "Yeah, this is introduced by https://r.android.com/3530072. strip was enabled for the host tools previously via `ctx.KatiEnabled()`. This conditional caused issues when switching between `m --no-soong-only` and `m --soong-only` since the former would use the unstripped host tools, while the latter would use the stripped host tools. This would retrigger a rebuild of the all rdeps when switching between builds.\n\nTo prevent this bloat, maybe we should introduce a new environment variable that we can use to condition `NeedsStrip` and set this environment var to true in `prebuilts/build-tools/build-prebuilts.sh`?",
+      "parentUuid": "1ae1994b_1af97cc4",
+      "revId": "ca34d129b04df79dc91c11d52d540707201304fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
