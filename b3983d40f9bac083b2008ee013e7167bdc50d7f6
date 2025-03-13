@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "609b7056_e20f85a2",
+        "filename": "Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2025-03-13T17:29:37Z",
+      "side": 1,
+      "message": "Why is it a header library? Do we not need the implementations as well? Or is it because you build python extensions as shared libraries, they get the symbols from the python interpreter at runtime?",
+      "revId": "b3983d40f9bac083b2008ee013e7167bdc50d7f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b746cb88_41aea4a4",
+        "filename": "Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 289,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2025-03-13T17:29:37Z",
+      "side": 1,
+      "message": "Could you reduce the visibility?",
+      "revId": "b3983d40f9bac083b2008ee013e7167bdc50d7f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
