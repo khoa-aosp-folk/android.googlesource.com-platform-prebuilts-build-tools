@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c010d644_3814e869",
+        "filename": "Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 3285260
+      },
+      "writtenOn": "2025-03-13T18:35:23Z",
+      "side": 1,
+      "message": "Yes, the headers are only needed since the symbols are staticlly linked to the interpreter, validated this with aosp/3495380",
+      "parentUuid": "609b7056_e20f85a2",
+      "revId": "b3983d40f9bac083b2008ee013e7167bdc50d7f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b746cb88_41aea4a4",
@@ -31,6 +49,24 @@
       "writtenOn": "2025-03-13T17:29:37Z",
       "side": 1,
       "message": "Could you reduce the visibility?",
+      "revId": "b3983d40f9bac083b2008ee013e7167bdc50d7f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "98cf8e63_b69b4112",
+        "filename": "Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 289,
+      "author": {
+        "id": 3285260
+      },
+      "writtenOn": "2025-03-13T18:35:23Z",
+      "side": 1,
+      "message": "Done, will limit vis on a per package basis.",
+      "parentUuid": "b746cb88_41aea4a4",
       "revId": "b3983d40f9bac083b2008ee013e7167bdc50d7f6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
