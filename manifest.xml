@@ -5,7 +5,7 @@
 
   <default revision="build-tools-release" remote="aosp" sync-j="4" />
 
-  <project path="build/make" name="platform/build" revision="b13d78640b22ae3314d293dda36bdd0ad0ce5431" upstream="build-tools-release">
+  <project path="build/make" name="platform/build" revision="9853bbedd310c905cb1b30fa097e6d05f28ba06a" upstream="build-tools-release">
     <linkfile dest="build/tools" src="tools" />
 </project>
 
@@ -19,7 +19,7 @@
 
   <project path="build/blueprint" name="platform/build/blueprint" revision="41d17edfcfcc8e31bbd5d04a4dcce946a80a434d" upstream="build-tools-release" />
 
-  <project path="build/soong" name="platform/build/soong" revision="07a1639a79945dd0bb0446d09c4bf57ec2e52668" upstream="build-tools-release">
+  <project path="build/soong" name="platform/build/soong" revision="129e1e50686bdcb1c78c0121cb9410fd45ad076a" upstream="build-tools-release">
     <linkfile dest="Android.bp" src="root.bp" />
 
     <linkfile dest="bootstrap.bash" src="bootstrap.bash" />
@@ -37,7 +37,7 @@
 
   <project path="prebuilts/bazel/linux-x86_64" name="platform/prebuilts/bazel/linux-x86_64" groups="linux,pdk" clone-depth="1" revision="9c66d08770b0d0c91670b41f1e192d82a2f2ad33" upstream="build-tools-release" />
 
-  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="812db37f7136c15f3fafaeffae0fa0223d4f9e59" upstream="build-tools-release" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="2245f68fc68db1a8b5ad1b2219d9f55f67f3b575" upstream="build-tools-release" />
 
   <project path="prebuilts/remoteexecution-client" name="platform/prebuilts/remoteexecution-client" groups="pdk" clone-depth="1" revision="d1df6b93aa44b5c8d08502939e707fc8cee6aa8b" upstream="build-tools-release" />
 
@@ -65,7 +65,7 @@
 
   <project path="prebuilts/sdk" name="platform/prebuilts/sdk" clone-depth="1" revision="11efe38b062e2c27fd2d83c9762e20c3ecd2f0c5" upstream="build-tools-release" />
 
-  <project path="bionic" name="platform/bionic" revision="ad25578aaebc85e325a38b53de4ab3af72120614" upstream="build-tools-release" />
+  <project path="bionic" name="platform/bionic" revision="2db45e5fed9d727c47482f88a844bb58782dde03" upstream="build-tools-release" />
 
   <project path="development" name="platform/development" revision="d6ddc3856a9067a4547e2f5cfc068c4cd5cc5b83" upstream="build-tools-release" />
 
@@ -73,7 +73,7 @@
 
   <project path="external/auto" name="platform/external/auto" revision="3d31bd341990f2fa53780aed5ff945d570260010" upstream="build-tools-release" />
 
-  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" revision="46f4d96dd51481ef8b323b19f2964f13a0f8170b" upstream="build-tools-release" />
+  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" revision="29865f1384bfa7e7d9aca4b4c3c064bd17000b22" upstream="build-tools-release" />
 
   <project path="external/bazelbuild-rules_license" name="platform/external/bazelbuild-rules_license" revision="baa2f0208be43f4ac6ee3a8e564822873c3cd98b" upstream="build-tools-release" />
 
@@ -169,7 +169,7 @@
 
   <project path="external/python/watchdog" name="platform/external/python/watchdog" revision="7b01eaa3ca2e539f2233a2afaf80be13fdefd159" upstream="build-tools-release" />
 
-  <project path="external/selinux" name="platform/external/selinux" revision="d128af98f6d113126041d0bb6e7496809fe3d27b" upstream="build-tools-release" />
+  <project path="external/selinux" name="platform/external/selinux" revision="8bc39ddd5a6f313f24dd07a46c44fc01d6f999a1" upstream="build-tools-release" />
 
   <project path="external/spdx-tools" name="platform/external/spdx-tools" revision="c2fc56d6a2eff29220b5cebb9f75cdbfd245d281" upstream="build-tools-release" />
 
@@ -187,7 +187,7 @@
 
   <project path="system/apex" name="platform/system/apex" groups="pdk" revision="38f6c32c6cc054848d6d9cd991bd7a743a2611b4" upstream="build-tools-release" />
 
-  <project path="system/core" name="platform/system/core" revision="5299884d18c65d4e0933d384d6830d16113c772e" upstream="build-tools-release" />
+  <project path="system/core" name="platform/system/core" revision="b25d41f7f72707acc11dede85cf44b3fc96e6c3a" upstream="build-tools-release" />
 
   <project path="system/libbase" name="platform/system/libbase" revision="41d88a1a6f33c0a2b888e03ebafcaddcc47a725c" upstream="build-tools-release" />
 
@@ -241,7 +241,7 @@
 
   <project path="external/openssl" name="platform/external/openssl" revision="1fcb44724d9276e363100a07aad5ba29bdb4e960" upstream="build-tools-release" />
 
-  <project path="external/python/cpython3" name="platform/external/python/cpython3" revision="5e64d863b0218bb96d02e71dd1cd842e269f8be3" upstream="build-tools-release" />
+  <project path="external/python/cpython3" name="platform/external/python/cpython3" revision="e66bd7b37d643e5ad02fe379c74bf737393fbb2b" upstream="build-tools-release" />
 
   <project path="external/toybox" name="platform/external/toybox" revision="321baabe3e3831e199aad497a3ae6d9a1bd3f04f" upstream="build-tools-release" />
 
@@ -255,7 +255,7 @@
 
   <project name="toolchain/go" revision="274e1cf5f2efb84faa1dddac38b9d0cd1365ec8b" upstream="build-tools-release" />
 
-  <project name="toolchain/m4" revision="999e923272bc2cedab2abcd9206e449b91635e3e" upstream="build-tools-release" />
+  <project name="toolchain/m4" revision="9a9984710ec0c62a78c4e92e40d5db89263b27d5" upstream="build-tools-release" />
 
   <project name="toolchain/make" revision="45431b36c96b769d19d8692a9baf769e53654d03" upstream="build-tools-release" />
 
@@ -273,7 +273,7 @@
 
   <project path="external/rust/pica" name="platform/external/rust/pica" groups="pdk" revision="cf136679d93716487c939587780e0db31c39bb49" upstream="build-tools-release" />
 
-  <project path="packages/modules/adb" name="platform/packages/modules/adb" groups="pdk" revision="c3dd504b3a6ba2b937179c1aa6981b244ce07a0a" upstream="build-tools-release" />
+  <project path="packages/modules/adb" name="platform/packages/modules/adb" groups="pdk" revision="4df1b24d96e6b8a3b5532aba230ea0b40706a2ee" upstream="build-tools-release" />
 
   <project path="prebuilts/rust" name="platform/prebuilts/rust" groups="pdk" clone-depth="1" revision="1aa73ebf9c950043fe95f8c1a8db08792dff2070" upstream="build-tools-release" />
 </manifest>
