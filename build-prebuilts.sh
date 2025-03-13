@@ -311,6 +311,7 @@ EOF
         py3_headers=(
             ${TOP}/external/python/cpython3/Include
             ${TOP}/external/python/cpython3/android/linux_x86_64/pyconfig
+            ${TOP}/external/python/cpython3/android/linux_arm64/pyconfig
             ${TOP}/external/python/cpython3/android/bionic/pyconfig
             ${TOP}/external/python/cpython3/android/darwin/pyconfig
         )
