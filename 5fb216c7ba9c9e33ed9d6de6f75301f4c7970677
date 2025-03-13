@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a58539ed_b457971c",
+        "filename": "build-prebuilts.sh",
+        "patchSetId": 10
+      },
+      "lineNbr": 313,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2025-03-13T00:12:37Z",
+      "side": 1,
+      "message": "We\u0027ll want linux_arm64 eventually too, and you\u0027ve got it listed in your other CLs 😊",
+      "range": {
+        "startLine": 313,
+        "startChar": 52,
+        "endLine": 313,
+        "endChar": 64
+      },
+      "revId": "5fb216c7ba9c9e33ed9d6de6f75301f4c7970677",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
