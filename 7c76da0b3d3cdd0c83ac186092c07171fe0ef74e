@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eded4320_b701fe57",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3285260
+      },
+      "writtenOn": "2025-03-14T13:21:42Z",
+      "side": 1,
+      "message": "I had been testing with no-prebuild py3-headers in my local workspace and doing a final test realized that internal/* part of python headers are needed will post a new CL and abandon this.\n\nNeed to land aosp/3544239",
+      "revId": "7c76da0b3d3cdd0c83ac186092c07171fe0ef74e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
