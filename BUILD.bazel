@@ -10,7 +10,7 @@ package(default_visibility = ["//visibility:public"])
         "%s/lib64/*" % platform,
         "path/%s/*" % platform,
     ]),
-) for platform in ("linux-x86", "darwin")]
+) for platform in ("linux-x86", "darwin-x86")]
 
 py_runtime(
     name = "python2",
