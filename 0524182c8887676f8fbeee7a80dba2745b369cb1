@@ -34,6 +34,24 @@
       "parentUuid": "3ef410cf_ddd76786",
       "revId": "0524182c8887676f8fbeee7a80dba2745b369cb1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e9d5f54_c8959547",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2025-06-06T20:08:07Z",
+      "side": 1,
+      "message": "And please cherry-pick this to main-kernel-2025 if you are submitting it on main-kernel-build-2024 (don\u0027t delete the target on main-kernel-2025 for backwards compatibility)",
+      "parentUuid": "559d3680_3a2f7119",
+      "revId": "0524182c8887676f8fbeee7a80dba2745b369cb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
