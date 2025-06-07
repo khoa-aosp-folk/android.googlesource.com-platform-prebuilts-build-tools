@@ -52,6 +52,24 @@
       "parentUuid": "559d3680_3a2f7119",
       "revId": "0524182c8887676f8fbeee7a80dba2745b369cb1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c9cda8a1_672a0149",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1786377
+      },
+      "writtenOn": "2025-06-07T03:14:10Z",
+      "side": 1,
+      "message": "It has been fixed by aosp/3205979 on main-kernel-2025. Cherry-pick that instead.",
+      "parentUuid": "4e9d5f54_c8959547",
+      "revId": "0524182c8887676f8fbeee7a80dba2745b369cb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
