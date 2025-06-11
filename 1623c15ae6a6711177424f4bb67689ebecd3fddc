@@ -51,6 +51,23 @@
       "message": "@dwillemsen@google.com Could you give give owners approval? Or do you know someone who is the owner? \"Suggest owners\" shows no one.",
       "revId": "1623c15ae6a6711177424f4bb67689ebecd3fddc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cbb137ae_30aed8bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2025-06-11T18:30:02Z",
+      "side": 1,
+      "message": "need CL:3659820 to update the OWNERS properly",
+      "revId": "1623c15ae6a6711177424f4bb67689ebecd3fddc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
