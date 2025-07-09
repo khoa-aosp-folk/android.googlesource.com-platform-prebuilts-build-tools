@@ -14,7 +14,7 @@
 
 """Declares a tool that fits multiple platforms/config settings."""
 
-load("@bazel_skylib//rules:native_binary.bzl", "native_binary")
+load("//build/kernel/kleaf/impl:native_binary.bzl", "native_binary")
 
 visibility("private")
 
